@@ -1588,6 +1588,9 @@ merita di essere divertente!</value>
     <data name="Home_UserLists_PanelTitle_Header" xml:space="preserve">
     <value>ELENCHI</value>
   </data>
+  <data name="Home_UserLists_Code_BuiltInLists" xml:space="preserve">
+    <value>ELENCHI INTEGRATI</value>
+  </data>
     <data name="Home_UserLists_Code_OwnLists" xml:space="preserve">
     <value>I TUOI ELENCHI</value>
   </data>
@@ -5901,6 +5904,9 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
   </data>
   <data name="SortChooser_ListsTitle" xml:space="preserve">
     <value>CLASSIFICAZIONE DELLE LISTE</value>
+  </data>
+  <data name="SortChooser_Lists_Subtitle" xml:space="preserve">
+    <value>Ordina i tuoi elenchi e quelli che ti piacciono. Gli elenchi integrati restano in cima.</value>
   </data>
   <data name="SortChooser_Criterion_WatchlistRank" xml:space="preserve">
     <value>Posizione nella watchlist</value>

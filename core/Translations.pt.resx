@@ -3926,6 +3926,9 @@ Se ainda não conseguir acessar sua conta após o login, entre em contato Trakt 
   <data name="Startup_ConnectionLegacyModeButton" xml:space="preserve">
         <value>Solução alternativa 2: faça login no seu navegador</value>
     </data>
+  <data name="Home_UserLists_Code_BuiltInLists" xml:space="preserve">
+    <value>LISTAS INTEGRADAS</value>
+  </data>
   <data name="Home_UserLists_Code_OwnLists" xml:space="preserve">
         <value>LISTAS DE VOS</value>
     </data>
@@ -7218,6 +7221,9 @@ Se depois disso continuar a faltar, pode avisar a equipa do Trakt. O e-mail já 
   </data>
   <data name="SortChooser_ListsTitle" xml:space="preserve">
     <value>CLASSIFICAÇÃO DAS LISTAS</value>
+  </data>
+  <data name="SortChooser_Lists_Subtitle" xml:space="preserve">
+    <value>Ordena as suas listas e aquelas de que gosta. As listas integradas ficam no topo.</value>
   </data>
   <data name="SortChooser_Criterion_WatchlistRank" xml:space="preserve">
     <value>Posição na watchlist</value>

@@ -1153,6 +1153,9 @@ Normas: Más de 5 palabras, no hacer peticiones de soporte, avisar de los spoile
     <data name="Home_UserLists_Code_NumberOfElementPlural" xml:space="preserve">
     <value>{0} elementos en esta lista</value>
   </data>
+  <data name="Home_UserLists_Code_BuiltInLists" xml:space="preserve">
+    <value>LISTAS INTEGRADAS</value>
+  </data>
     <data name="Home_UserLists_Code_OwnLists" xml:space="preserve">
     <value>TUS LISTAS</value>
   </data>
@@ -5927,6 +5930,9 @@ Si después sigue sin aparecer, puede avisar al equipo de Trakt. El correo ya es
   </data>
   <data name="SortChooser_ListsTitle" xml:space="preserve">
     <value>ORDEN DE LAS LISTAS</value>
+  </data>
+  <data name="SortChooser_Lists_Subtitle" xml:space="preserve">
+    <value>Ordena tus listas y las que te gustan. Las listas integradas se quedan arriba.</value>
   </data>
   <data name="SortChooser_Criterion_WatchlistRank" xml:space="preserve">
     <value>Posición en la watchlist</value>
