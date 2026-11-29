@@ -1786,6 +1786,12 @@ y tendencias mundiales!</value>
     <data name="SetAsSeenAtAGivenDate_NeverAskAgainForMovies" xml:space="preserve">
     <value>No volver a preguntar para las próximas películas: usar la fecha y hora actuales (se puede cambiar en cualquier momento en ajustes)</value>
   </data>
+  <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons" xml:space="preserve">
+    <value>No volver a preguntar para las próximas temporadas: usar la fecha y hora actuales (se puede cambiar en cualquier momento en ajustes)</value>
+  </data>
+  <data name="Settings_SeasonSetAsSeenBehavior_Text" xml:space="preserve">
+    <value>Cuando marque una temporada entera como vista</value>
+  </data>
   <data name="SetAsSeenAtAGivenDate_Option_ReleaseDate" xml:space="preserve">
     <value>Usar la fecha de estreno: {0}</value>
   </data>

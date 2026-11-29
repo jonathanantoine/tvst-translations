@@ -1774,6 +1774,12 @@ merita di essere divertente!</value>
     <data name="SetAsSeenAtAGivenDate_NeverAskAgainForMovies" xml:space="preserve">
     <value>Non chiedere più per i prossimi film: usa la data e l'ora attuali (modificabile in qualsiasi momento nelle impostazioni)</value>
   </data>
+  <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons" xml:space="preserve">
+    <value>Non chiedere più per le prossime stagioni: usa la data e l'ora attuali (modificabile in qualsiasi momento nelle impostazioni)</value>
+  </data>
+  <data name="Settings_SeasonSetAsSeenBehavior_Text" xml:space="preserve">
+    <value>Quando un'intera stagione è contrassegnata come vista</value>
+  </data>
   <data name="SetAsSeenAtAGivenDate_Option_ReleaseDate" xml:space="preserve">
     <value>Usa la data di uscita: {0}</value>
   </data>

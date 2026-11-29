@@ -2772,6 +2772,12 @@ d'être pleine de surprises !</value>
   <data name="SetAsSeenAtAGivenDate_NeverAskAgainForMovies" xml:space="preserve">
     <value>Ne plus me le demander pour les prochains films : utiliser la date et l'heure actuelles (modifiable à tout moment dans les paramètres)</value>
   </data>
+  <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons" xml:space="preserve">
+    <value>Ne plus me le demander pour les prochaines saisons : utiliser la date et l'heure actuelles (modifiable à tout moment dans les paramètres)</value>
+  </data>
+  <data name="Settings_SeasonSetAsSeenBehavior_Text" xml:space="preserve">
+    <value>Lorsqu'une saison entière est marquée comme vue</value>
+  </data>
   <data name="SetAsSeenAtAGivenDate_Option_ReleaseDate" xml:space="preserve">
     <value>Utiliser la date de sortie : {0}</value>
   </data><data
