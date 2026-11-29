@@ -7855,6 +7855,30 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   <data name="ShowDetails_Trailers_Teaser" xml:space="preserve">
     <value>Teaser</value>
   </data>
+  <data name="ShowDetails_Trailers_Recap" xml:space="preserve">
+    <value>Récap</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapSingle" xml:space="preserve">
+    <value>Voir le récap</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapPluralFormat" xml:space="preserve">
+    <value>Voir les {0} récaps</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_TrailersAndRecapsFormat" xml:space="preserve">
+    <value>Voir {0} et {1}</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_Single" xml:space="preserve">
+    <value>1 bande-annonce</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_PluralFormat" xml:space="preserve">
+    <value>{0} bandes-annonces</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_Single" xml:space="preserve">
+    <value>1 récap</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_PluralFormat" xml:space="preserve">
+    <value>{0} récaps</value>
+  </data>
   <data name="ShowDetails_Trailers_SeasonAction_Single" xml:space="preserve">
     <value>Voir la bande-annonce</value>
   </data>

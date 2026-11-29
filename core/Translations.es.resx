@@ -6651,6 +6651,30 @@ Si después sigue sin aparecer, puede avisar al equipo de Trakt. El correo ya es
   <data name="ShowDetails_Trailers_Teaser" xml:space="preserve">
     <value>Teaser</value>
   </data>
+  <data name="ShowDetails_Trailers_Recap" xml:space="preserve">
+    <value>Resumen</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapSingle" xml:space="preserve">
+    <value>Ver el resumen</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapPluralFormat" xml:space="preserve">
+    <value>Ver los {0} resúmenes</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_TrailersAndRecapsFormat" xml:space="preserve">
+    <value>Ver {0} y {1}</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_Single" xml:space="preserve">
+    <value>1 tráiler</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_PluralFormat" xml:space="preserve">
+    <value>{0} tráileres</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_Single" xml:space="preserve">
+    <value>1 resumen</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_PluralFormat" xml:space="preserve">
+    <value>{0} resúmenes</value>
+  </data>
   <data name="ShowDetails_Trailers_SeasonAction_Single" xml:space="preserve">
     <value>Ver el tráiler</value>
   </data>

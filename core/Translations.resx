@@ -6614,6 +6614,30 @@ If it is still missing after that, you can let the Trakt team know. The email is
   <data name="ShowDetails_Trailers_Teaser" xml:space="preserve">
     <value>Teaser</value>
   </data>
+  <data name="ShowDetails_Trailers_Recap" xml:space="preserve">
+    <value>Recap</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapSingle" xml:space="preserve">
+    <value>Watch the recap</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapPluralFormat" xml:space="preserve">
+    <value>Watch the {0} recaps</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_TrailersAndRecapsFormat" xml:space="preserve">
+    <value>Watch {0} and {1}</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_Single" xml:space="preserve">
+    <value>1 trailer</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_PluralFormat" xml:space="preserve">
+    <value>{0} trailers</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_Single" xml:space="preserve">
+    <value>1 recap</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_PluralFormat" xml:space="preserve">
+    <value>{0} recaps</value>
+  </data>
   <data name="ShowDetails_Trailers_SeasonAction_Single" xml:space="preserve">
     <value>Watch the trailer</value>
   </data>

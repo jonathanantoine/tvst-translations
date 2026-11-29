@@ -6625,6 +6625,30 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
   <data name="ShowDetails_Trailers_Teaser" xml:space="preserve">
     <value>Teaser</value>
   </data>
+  <data name="ShowDetails_Trailers_Recap" xml:space="preserve">
+    <value>Riassunto</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapSingle" xml:space="preserve">
+    <value>Guarda il riassunto</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_RecapPluralFormat" xml:space="preserve">
+    <value>Guarda i {0} riassunti</value>
+  </data>
+  <data name="ShowDetails_Trailers_SeasonAction_TrailersAndRecapsFormat" xml:space="preserve">
+    <value>Guarda {0} e {1}</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_Single" xml:space="preserve">
+    <value>1 trailer</value>
+  </data>
+  <data name="ShowDetails_Trailers_TrailerCount_PluralFormat" xml:space="preserve">
+    <value>{0} trailer</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_Single" xml:space="preserve">
+    <value>1 riassunto</value>
+  </data>
+  <data name="ShowDetails_Trailers_RecapCount_PluralFormat" xml:space="preserve">
+    <value>{0} riassunti</value>
+  </data>
   <data name="ShowDetails_Trailers_SeasonAction_Single" xml:space="preserve">
     <value>Guarda il trailer</value>
   </data>
