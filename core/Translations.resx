@@ -7025,4 +7025,19 @@ If it is still missing after that, you can let the Trakt team know. The email is
   <data name="ShowDetailsStartupPage_Tab_ExplanationFormat" xml:space="preserve">
     <value>The show opens on the {0} tab.</value>
   </data>
+  <data name="Home_Code_FavoriteShowsGroupHeader_Plural" xml:space="preserve">
+    <value>{0} favorite shows</value>
+  </data>
+  <data name="Home_Code_FavoriteShowsGroupHeader_Single" xml:space="preserve">
+    <value>{0} favorite show</value>
+  </data>
+  <data name="Settings_SortHeaderForFavoriteShows_Text" xml:space="preserve">
+    <value>Favorite shows</value>
+  </data>
+  <data name="Home_MoviesGroup_Favorites_Plural" xml:space="preserve">
+    <value>{0} favorite movies</value>
+  </data>
+  <data name="Home_MoviesGroup_Favorites_Single" xml:space="preserve">
+    <value>{0} favorite movie</value>
+  </data>
 </root>

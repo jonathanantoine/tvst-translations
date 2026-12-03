@@ -8353,4 +8353,19 @@ Se depois disso continuar a faltar, pode avisar a equipa do Trakt. O e-mail já 
   <data name="ShowDetailsStartupPage_Tab_ExplanationFormat" xml:space="preserve">
     <value>A série abre no separador {0}.</value>
   </data>
+  <data name="Home_Code_FavoriteShowsGroupHeader_Plural" xml:space="preserve">
+    <value>{0} séries favoritas</value>
+  </data>
+  <data name="Home_Code_FavoriteShowsGroupHeader_Single" xml:space="preserve">
+    <value>{0} série favorita</value>
+  </data>
+  <data name="Settings_SortHeaderForFavoriteShows_Text" xml:space="preserve">
+    <value>Séries favoritas</value>
+  </data>
+  <data name="Home_MoviesGroup_Favorites_Plural" xml:space="preserve">
+    <value>{0} filmes favoritos</value>
+  </data>
+  <data name="Home_MoviesGroup_Favorites_Single" xml:space="preserve">
+    <value>{0} filme favorito</value>
+  </data>
 </root>
