@@ -3375,9 +3375,6 @@ Recordatorio: tu código es {0}.</value>
   <data name="Drawer_Section_QuickAccess" xml:space="preserve">
     <value>Acceso rápido</value>
   </data>
-  <data name="Drawer_Section_App" xml:space="preserve">
-    <value>App</value>
-  </data>
   <data name="Drawer_Section_Help" xml:space="preserve">
     <value>Ayuda</value>
   </data>
@@ -3751,7 +3748,7 @@ Recordatorio: tu código es {0}.</value>
     <value>Bajar un puesto en la lista de seguimiento</value>
   </data>
   <data name="PendingOperations_PageTitle" xml:space="preserve">
-    <value>Acciones pendientes</value>
+    <value>Por enviar a Trakt</value>
   </data>
   <data name="PendingOperations_EmptyPlaceholder" xml:space="preserve">
     <value>No hay nada esperando a enviarse a Trakt.</value>
@@ -3781,7 +3778,7 @@ Recordatorio: tu código es {0}.</value>
     <value>Abandonadas</value>
   </data>
   <data name="PendingOperations_Settings_Text" xml:space="preserve">
-    <value>Acciones pendientes</value>
+    <value>Por enviar a Trakt</value>
   </data>
   <data name="PendingOperations_Settings_Subtitle" xml:space="preserve">
     <value>Consulte los cambios ya aplicados en este dispositivo y aún no enviados a Trakt.</value>
@@ -3922,7 +3919,7 @@ Recordatorio: tu código es {0}.</value>
     <value>La sincronización de las notas personales con Trakt está reservada a los miembros Trakt VIP. Su nota sigue guardada en este dispositivo.</value>
   </data>
   <data name="PendingActions_ErrorPopup_Several_Body" xml:space="preserve">
-    <value>{0} cambios no se han podido enviar a Trakt y requieren su atención. Puede consultarlos en la pantalla de acciones pendientes, en los ajustes.</value>
+    <value>{0} cambios no se han podido enviar a Trakt y requieren su atención. Puede consultarlos en «Por enviar a Trakt», en el menú.</value>
   </data>
   <data name="PendingOperations_RetryNow_Button" xml:space="preserve">
     <value>Reintentar el envío a Trakt</value>

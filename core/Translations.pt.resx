@@ -4636,9 +4636,6 @@ Lembrete: o seu código é {0}.</value>
   <data name="Drawer_Section_QuickAccess" xml:space="preserve">
     <value>Acesso rápido</value>
   </data>
-  <data name="Drawer_Section_App" xml:space="preserve">
-    <value>App</value>
-  </data>
   <data name="Drawer_Section_Help" xml:space="preserve">
     <value>Ajuda</value>
   </data>
@@ -5012,7 +5009,7 @@ Você quer que o aplicativo desative essa opção na sua conta Trakt? A partir d
     <value>Descer uma posição na watchlist</value>
   </data>
   <data name="PendingOperations_PageTitle" xml:space="preserve">
-    <value>Ações pendentes</value>
+    <value>A enviar para o Trakt</value>
   </data>
   <data name="PendingOperations_EmptyPlaceholder" xml:space="preserve">
     <value>Não há nada à espera de ser enviado para o Trakt.</value>
@@ -5042,7 +5039,7 @@ Você quer que o aplicativo desative essa opção na sua conta Trakt? A partir d
     <value>Abandonadas</value>
   </data>
   <data name="PendingOperations_Settings_Text" xml:space="preserve">
-    <value>Ações pendentes</value>
+    <value>A enviar para o Trakt</value>
   </data>
   <data name="PendingOperations_Settings_Subtitle" xml:space="preserve">
     <value>Consulte as alterações já aplicadas neste dispositivo e ainda não enviadas para o Trakt.</value>
@@ -5183,7 +5180,7 @@ Você quer que o aplicativo desative essa opção na sua conta Trakt? A partir d
     <value>A sincronização das notas pessoais com o Trakt está reservada aos membros Trakt VIP. A sua nota continua guardada neste dispositivo.</value>
   </data>
   <data name="PendingActions_ErrorPopup_Several_Body" xml:space="preserve">
-    <value>{0} alterações não puderam ser enviadas para o Trakt e precisam da sua atenção. Pode consultá-las no ecrã das ações pendentes, nas definições.</value>
+    <value>{0} alterações não puderam ser enviadas para o Trakt e precisam da sua atenção. Pode consultá-las em “A enviar para o Trakt”, no menu.</value>
   </data>
   <data name="PendingOperations_RetryNow_Button" xml:space="preserve">
     <value>Tentar enviar ao Trakt de novo</value>

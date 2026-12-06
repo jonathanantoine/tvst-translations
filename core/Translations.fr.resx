@@ -4609,9 +4609,6 @@ Rappel : votre code est {0}.</value>
   <data name="Drawer_Section_QuickAccess" xml:space="preserve">
     <value>Accès rapide</value>
   </data>
-  <data name="Drawer_Section_App" xml:space="preserve">
-    <value>App</value>
-  </data>
   <data name="Drawer_Section_Help" xml:space="preserve">
     <value>Aide</value>
   </data>
@@ -4985,7 +4982,7 @@ Voulez-vous que l'application désactive ce réglage sur votre compte Trakt ? V
     <value>Descendre d'une place dans la watchlist</value>
   </data>
   <data name="PendingOperations_PageTitle" xml:space="preserve">
-    <value>Actions en attente</value>
+    <value>À envoyer à Trakt</value>
   </data>
   <data name="PendingOperations_EmptyPlaceholder" xml:space="preserve">
     <value>Rien n'attend d'être envoyé à Trakt.</value>
@@ -5015,7 +5012,7 @@ Voulez-vous que l'application désactive ce réglage sur votre compte Trakt ? V
     <value>Abandonnées</value>
   </data>
   <data name="PendingOperations_Settings_Text" xml:space="preserve">
-    <value>Actions en attente</value>
+    <value>À envoyer à Trakt</value>
   </data>
   <data name="PendingOperations_Settings_Subtitle" xml:space="preserve">
     <value>Voir les modifications déjà appliquées sur cet appareil et pas encore envoyées à Trakt.</value>
@@ -5156,7 +5153,7 @@ Voulez-vous que l'application désactive ce réglage sur votre compte Trakt ? V
     <value>La synchronisation des notes personnelles avec Trakt est réservée aux membres Trakt VIP. Votre note reste enregistrée sur cet appareil.</value>
   </data>
   <data name="PendingActions_ErrorPopup_Several_Body" xml:space="preserve">
-    <value>{0} modifications n’ont pas pu être envoyées à Trakt et demandent votre attention. Vous pouvez les consulter dans l’écran des actions en attente, dans les paramètres.</value>
+    <value>{0} modifications n’ont pas pu être envoyées à Trakt et demandent votre attention. Vous pouvez les consulter dans « À envoyer à Trakt », dans le menu.</value>
   </data>
   <data name="PendingOperations_RetryNow_Button" xml:space="preserve">
     <value>Réessayer d'envoyer à Trakt</value>

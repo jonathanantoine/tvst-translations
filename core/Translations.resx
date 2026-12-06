@@ -3374,9 +3374,6 @@ Do you confirm?</value>
   <data name="Drawer_Section_QuickAccess" xml:space="preserve">
     <value>Quick access</value>
   </data>
-  <data name="Drawer_Section_App" xml:space="preserve">
-    <value>App</value>
-  </data>
   <data name="Drawer_Section_Help" xml:space="preserve">
     <value>Help</value>
   </data>
@@ -3747,7 +3744,7 @@ Would you like the app to turn that setting off on your Trakt account? Your view
     <value>Move down one place in the watchlist</value>
   </data>
   <data name="PendingOperations_PageTitle" xml:space="preserve">
-    <value>Pending actions</value>
+    <value>To send to Trakt</value>
   </data>
   <data name="PendingOperations_EmptyPlaceholder" xml:space="preserve">
     <value>Nothing is waiting to be sent to Trakt.</value>
@@ -3777,7 +3774,7 @@ Would you like the app to turn that setting off on your Trakt account? Your view
     <value>Given up on</value>
   </data>
   <data name="PendingOperations_Settings_Text" xml:space="preserve">
-    <value>Pending actions</value>
+    <value>To send to Trakt</value>
   </data>
   <data name="PendingOperations_Settings_Subtitle" xml:space="preserve">
     <value>See the changes already applied on this device and not yet sent to Trakt.</value>
@@ -3918,7 +3915,7 @@ Would you like the app to turn that setting off on your Trakt account? Your view
     <value>Syncing personal notes with Trakt is reserved for Trakt VIP members. Your note is still saved on this device.</value>
   </data>
   <data name="PendingActions_ErrorPopup_Several_Body" xml:space="preserve">
-    <value>{0} changes could not be sent to Trakt and need your attention. You can review them in the pending actions screen, in the settings.</value>
+    <value>{0} changes could not be sent to Trakt and need your attention. You can review them in “To send to Trakt”, in the menu.</value>
   </data>
   <data name="PendingOperations_RetryNow_Button" xml:space="preserve">
     <value>Try sending to Trakt again</value>

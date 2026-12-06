@@ -3690,7 +3690,7 @@ Você quer que o aplicativo desative essa opção na sua conta Trakt? A partir d
     <value>Descer uma posição na watchlist</value>
   </data>
   <data name="PendingOperations_PageTitle" xml:space="preserve">
-    <value>Ações pendentes</value>
+    <value>A enviar ao Trakt</value>
   </data>
   <data name="PendingOperations_EmptyPlaceholder" xml:space="preserve">
     <value>Não há nada esperando para ser enviado ao Trakt.</value>
@@ -3720,7 +3720,7 @@ Você quer que o aplicativo desative essa opção na sua conta Trakt? A partir d
     <value>Abandonadas</value>
   </data>
   <data name="PendingOperations_Settings_Text" xml:space="preserve">
-    <value>Ações pendentes</value>
+    <value>A enviar ao Trakt</value>
   </data>
   <data name="PendingOperations_Settings_Subtitle" xml:space="preserve">
     <value>Veja as alterações já aplicadas neste dispositivo e ainda não enviadas ao Trakt.</value>
@@ -3861,7 +3861,7 @@ Você quer que o aplicativo desative essa opção na sua conta Trakt? A partir d
     <value>A sincronização das notas pessoais com o Trakt é exclusiva para membros Trakt VIP. Sua nota continua salva neste dispositivo.</value>
   </data>
   <data name="PendingActions_ErrorPopup_Several_Body" xml:space="preserve">
-    <value>{0} alterações não puderam ser enviadas ao Trakt e precisam da sua atenção. Você pode consultá-las na tela de ações pendentes, nas configurações.</value>
+    <value>{0} alterações não puderam ser enviadas ao Trakt e precisam da sua atenção. Você pode consultá-las em “A enviar ao Trakt”, no menu.</value>
   </data>
   <data name="PendingOperations_RetryNow_Button" xml:space="preserve">
     <value>Tentar enviar para o Trakt de novo</value>
@@ -4204,9 +4204,6 @@ Você quer que o aplicativo desative essa opção na sua conta Trakt? A partir d
   </data>
   <data name="Drawer_Header_AppSubtitle" xml:space="preserve">
     <value>TV Show &amp; Movie Tracker</value>
-  </data>
-  <data name="Drawer_Section_App" xml:space="preserve">
-    <value>App</value>
   </data>
   <data name="Drawer_Section_Help" xml:space="preserve">
     <value>Ajuda</value>

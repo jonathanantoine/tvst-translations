@@ -3376,9 +3376,6 @@ t  <data name="Settings_Modern_Badge_Premium" xml:space="preserve">
   <data name="Drawer_Section_QuickAccess" xml:space="preserve">
     <value>Accesso rapido</value>
   </data>
-  <data name="Drawer_Section_App" xml:space="preserve">
-    <value>App</value>
-  </data>
   <data name="Drawer_Section_Help" xml:space="preserve">
     <value>Aiuto</value>
   </data>
@@ -3752,7 +3749,7 @@ Vuoi che l'app disattivi questa impostazione sul tuo account Trakt? Da ora in po
     <value>Scendere di una posizione nella watchlist</value>
   </data>
   <data name="PendingOperations_PageTitle" xml:space="preserve">
-    <value>Azioni in sospeso</value>
+    <value>Da inviare a Trakt</value>
   </data>
   <data name="PendingOperations_EmptyPlaceholder" xml:space="preserve">
     <value>Non c'è nulla in attesa di essere inviato a Trakt.</value>
@@ -3782,7 +3779,7 @@ Vuoi che l'app disattivi questa impostazione sul tuo account Trakt? Da ora in po
     <value>Abbandonate</value>
   </data>
   <data name="PendingOperations_Settings_Text" xml:space="preserve">
-    <value>Azioni in sospeso</value>
+    <value>Da inviare a Trakt</value>
   </data>
   <data name="PendingOperations_Settings_Subtitle" xml:space="preserve">
     <value>Consulta le modifiche già applicate su questo dispositivo e non ancora inviate a Trakt.</value>
@@ -3923,7 +3920,7 @@ Vuoi che l'app disattivi questa impostazione sul tuo account Trakt? Da ora in po
     <value>La sincronizzazione delle note personali con Trakt è riservata ai membri Trakt VIP. La sua nota resta salvata su questo dispositivo.</value>
   </data>
   <data name="PendingActions_ErrorPopup_Several_Body" xml:space="preserve">
-    <value>{0} modifiche non sono state inviate a Trakt e richiedono la sua attenzione. Può consultarle nella schermata delle azioni in attesa, nelle impostazioni.</value>
+    <value>{0} modifiche non sono state inviate a Trakt e richiedono la sua attenzione. Può consultarle in “Da inviare a Trakt”, nel menu.</value>
   </data>
   <data name="PendingOperations_RetryNow_Button" xml:space="preserve">
     <value>Riprova a inviare a Trakt</value>
