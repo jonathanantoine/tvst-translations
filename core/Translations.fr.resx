@@ -5135,7 +5135,7 @@ Voulez-vous que l'application désactive ce réglage sur votre compte Trakt ? V
     <value>Masquer</value>
   </data>
   <data name="PendingActions_Menu_Entry" xml:space="preserve">
-    <value>Actions en attente</value>
+    <value>À envoyer à Trakt</value>
   </data>
   <data name="PendingActions_ErrorPopup_Title" xml:space="preserve">
     <value>Certaines modifications n’ont pas pu être synchronisées</value>
@@ -8280,5 +8280,38 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   </data>
   <data name="Home_MoviesGroup_Favorites_Single" xml:space="preserve">
     <value>{0} film favori</value>
+  </data>
+  <data name="Drawer_Section_Shows" xml:space="preserve">
+    <value>Séries</value>
+  </data>
+  <data name="Drawer_Shows_Recommended" xml:space="preserve">
+    <value>Conseillées pour vous</value>
+  </data>
+  <data name="Drawer_Shows_WhereToStart" xml:space="preserve">
+    <value>Laquelle commencer ?</value>
+  </data>
+  <data name="Drawer_Shows_StatusChanges" xml:space="preserve">
+    <value>Annulées ou renouvelées</value>
+  </data>
+  <data name="Drawer_Help_WhatsNew" xml:space="preserve">
+    <value>Nouveautés de l'app</value>
+  </data>
+  <data name="Drawer_RemoveAds" xml:space="preserve">
+    <value>Enlever les pubs</value>
+  </data>
+  <data name="Drawer_Stats_EpisodesWatched_Plural" xml:space="preserve">
+    <value>épisodes vus</value>
+  </data>
+  <data name="Drawer_Stats_EpisodesWatched_Single" xml:space="preserve">
+    <value>épisode vu</value>
+  </data>
+  <data name="Drawer_Stats_MoviesWatched_Plural" xml:space="preserve">
+    <value>films vus</value>
+  </data>
+  <data name="Drawer_Stats_MoviesWatched_Single" xml:space="preserve">
+    <value>film vu</value>
+  </data>
+  <data name="Drawer_Stats_ScreenTime" xml:space="preserve">
+    <value>d'écran</value>
   </data>
 </root>

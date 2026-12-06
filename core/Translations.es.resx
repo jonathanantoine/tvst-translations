@@ -3901,7 +3901,7 @@ Recordatorio: tu código es {0}.</value>
     <value>Ocultar</value>
   </data>
   <data name="PendingActions_Menu_Entry" xml:space="preserve">
-    <value>Acciones pendientes</value>
+    <value>Por enviar a Trakt</value>
   </data>
   <data name="PendingActions_ErrorPopup_Title" xml:space="preserve">
     <value>Algunos cambios no se han podido sincronizar</value>
@@ -7076,5 +7076,38 @@ Si después sigue sin aparecer, puede avisar al equipo de Trakt. El correo ya es
   </data>
   <data name="Home_MoviesGroup_Favorites_Single" xml:space="preserve">
     <value>{0} película favorita</value>
+  </data>
+  <data name="Drawer_Section_Shows" xml:space="preserve">
+    <value>Series</value>
+  </data>
+  <data name="Drawer_Shows_Recommended" xml:space="preserve">
+    <value>Recomendadas para ti</value>
+  </data>
+  <data name="Drawer_Shows_WhereToStart" xml:space="preserve">
+    <value>¿Cuál empezar?</value>
+  </data>
+  <data name="Drawer_Shows_StatusChanges" xml:space="preserve">
+    <value>Canceladas o renovadas</value>
+  </data>
+  <data name="Drawer_Help_WhatsNew" xml:space="preserve">
+    <value>Novedades de la app</value>
+  </data>
+  <data name="Drawer_RemoveAds" xml:space="preserve">
+    <value>Quitar anuncios</value>
+  </data>
+  <data name="Drawer_Stats_EpisodesWatched_Plural" xml:space="preserve">
+    <value>episodios vistos</value>
+  </data>
+  <data name="Drawer_Stats_EpisodesWatched_Single" xml:space="preserve">
+    <value>episodio visto</value>
+  </data>
+  <data name="Drawer_Stats_MoviesWatched_Plural" xml:space="preserve">
+    <value>películas vistas</value>
+  </data>
+  <data name="Drawer_Stats_MoviesWatched_Single" xml:space="preserve">
+    <value>película vista</value>
+  </data>
+  <data name="Drawer_Stats_ScreenTime" xml:space="preserve">
+    <value>de pantalla</value>
   </data>
 </root>

@@ -3897,7 +3897,7 @@ Would you like the app to turn that setting off on your Trakt account? Your view
     <value>Hide</value>
   </data>
   <data name="PendingActions_Menu_Entry" xml:space="preserve">
-    <value>Pending actions</value>
+    <value>To send to Trakt</value>
   </data>
   <data name="PendingActions_ErrorPopup_Title" xml:space="preserve">
     <value>Some changes could not be synced</value>
@@ -7039,5 +7039,38 @@ If it is still missing after that, you can let the Trakt team know. The email is
   </data>
   <data name="Home_MoviesGroup_Favorites_Single" xml:space="preserve">
     <value>{0} favorite movie</value>
+  </data>
+  <data name="Drawer_Section_Shows" xml:space="preserve">
+    <value>Shows</value>
+  </data>
+  <data name="Drawer_Shows_Recommended" xml:space="preserve">
+    <value>Recommended for you</value>
+  </data>
+  <data name="Drawer_Shows_WhereToStart" xml:space="preserve">
+    <value>Which one to start?</value>
+  </data>
+  <data name="Drawer_Shows_StatusChanges" xml:space="preserve">
+    <value>Canceled or renewed</value>
+  </data>
+  <data name="Drawer_Help_WhatsNew" xml:space="preserve">
+    <value>What's new in the app</value>
+  </data>
+  <data name="Drawer_RemoveAds" xml:space="preserve">
+    <value>Remove ads</value>
+  </data>
+  <data name="Drawer_Stats_EpisodesWatched_Plural" xml:space="preserve">
+    <value>episodes watched</value>
+  </data>
+  <data name="Drawer_Stats_EpisodesWatched_Single" xml:space="preserve">
+    <value>episode watched</value>
+  </data>
+  <data name="Drawer_Stats_MoviesWatched_Plural" xml:space="preserve">
+    <value>movies watched</value>
+  </data>
+  <data name="Drawer_Stats_MoviesWatched_Single" xml:space="preserve">
+    <value>movie watched</value>
+  </data>
+  <data name="Drawer_Stats_ScreenTime" xml:space="preserve">
+    <value>screen time</value>
   </data>
 </root>
