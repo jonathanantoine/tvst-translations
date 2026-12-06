@@ -6718,6 +6718,9 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   <data name="EpisodeDetails_Rate" xml:space="preserve">
     <value>Noter</value>
   </data>
+  <data name="HomeCard_MarkAsRewatched" xml:space="preserve">
+    <value>Marquer comme revu</value>
+  </data>
   <data name="EpisodeDetails_OtherDate" xml:space="preserve">
     <value>Autre date</value>
   </data>

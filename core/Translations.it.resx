@@ -5488,6 +5488,9 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
   <data name="EpisodeDetails_Rate" xml:space="preserve">
     <value>Valuta</value>
   </data>
+  <data name="HomeCard_MarkAsRewatched" xml:space="preserve">
+    <value>Segna come rivisto</value>
+  </data>
   <data name="EpisodeDetails_OtherDate" xml:space="preserve">
     <value>Altra data</value>
   </data>

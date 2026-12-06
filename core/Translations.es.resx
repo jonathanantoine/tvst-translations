@@ -5514,6 +5514,9 @@ Si después sigue sin aparecer, puede avisar al equipo de Trakt. El correo ya es
   <data name="EpisodeDetails_Rate" xml:space="preserve">
     <value>Valorar</value>
   </data>
+  <data name="HomeCard_MarkAsRewatched" xml:space="preserve">
+    <value>Marcar como revisto</value>
+  </data>
   <data name="EpisodeDetails_OtherDate" xml:space="preserve">
     <value>Otra fecha</value>
   </data>

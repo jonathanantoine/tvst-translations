@@ -5477,6 +5477,10 @@ If it is still missing after that, you can let the Trakt team know. The email is
   <data name="EpisodeDetails_Rate" xml:space="preserve">
     <value>Rate</value>
   </data>
+  <data name="HomeCard_MarkAsRewatched" xml:space="preserve">
+    <value>Mark as watched again</value>
+    <comment>Button of a show card on the home page, while the user rewatches the show: marks the next episode as watched again.</comment>
+  </data>
   <data name="EpisodeDetails_OtherDate" xml:space="preserve">
     <value>Other date</value>
   </data>
