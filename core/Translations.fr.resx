@@ -4822,6 +4822,9 @@ Rappel : votre code est {0}.</value>
   <data name="NewVersion_VersionChipFormat" xml:space="preserve">
     <value>Version {0}</value>
   </data>
+  <data name="NewVersion_SeeOlderVersions" xml:space="preserve">
+    <value>Voir les anciennes versions</value>
+  </data>
   <data name="NewVersion_TitleFormat" xml:space="preserve">
     <value>Version {0} installée !</value>
   </data>

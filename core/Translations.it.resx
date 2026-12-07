@@ -3589,6 +3589,9 @@ t  <data name="Settings_Modern_Badge_Premium" xml:space="preserve">
   <data name="NewVersion_VersionChipFormat" xml:space="preserve">
     <value>Versione {0}</value>
   </data>
+  <data name="NewVersion_SeeOlderVersions" xml:space="preserve">
+    <value>Vedi le versioni precedenti</value>
+  </data>
   <data name="NewVersion_TitleFormat" xml:space="preserve">
     <value>Versione {0} installata!</value>
   </data>
