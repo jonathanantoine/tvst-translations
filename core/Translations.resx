@@ -3531,7 +3531,7 @@ Do you confirm?</value>
     <value>Up next: {0} — {1}</value>
   </data>
   <data name="Home_ShowActions_MarkAsSeenFormat" xml:space="preserve">
-    <value>Mark {0} as seen</value>
+    <value>Mark {0} as watched</value>
   </data>
   <data name="Home_ShowActions_AiredOnFormat" xml:space="preserve">
     <value>Aired on {0} - {1}</value>
@@ -7067,5 +7067,14 @@ If it is still missing after that, you can let the Trakt team know. The email is
   </data>
   <data name="Drawer_Stats_ScreenTime" xml:space="preserve">
     <value>screen time</value>
+  </data>
+  <data name="Home_Badge_SeasonComplete_Format" xml:space="preserve">
+    <value>S{0:00} COMPLETE</value>
+  </data>
+  <data name="HomeCard_LastWatchedFormat" xml:space="preserve">
+    <value>Watched {0}</value>
+  </data>
+  <data name="HomeCard_NextEpisodeFormat" xml:space="preserve">
+    <value>Next: {0}</value>
   </data>
 </root>

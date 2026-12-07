@@ -7106,4 +7106,13 @@ Se depois disso ele ainda estiver faltando, você pode avisar a equipe do Trakt.
   <data name="Drawer_Stats_ScreenTime" xml:space="preserve">
     <value>de tela</value>
   </data>
+  <data name="Home_Badge_SeasonComplete_Format" xml:space="preserve">
+    <value>T{0:00} COMPLETA</value>
+  </data>
+  <data name="HomeCard_LastWatchedFormat" xml:space="preserve">
+    <value>Visto {0}</value>
+  </data>
+  <data name="HomeCard_NextEpisodeFormat" xml:space="preserve">
+    <value>Próximo: {0}</value>
+  </data>
 </root>

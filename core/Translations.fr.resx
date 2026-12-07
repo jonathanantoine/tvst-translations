@@ -8308,4 +8308,13 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   <data name="Drawer_Stats_ScreenTime" xml:space="preserve">
     <value>d'écran</value>
   </data>
+  <data name="Home_Badge_SeasonComplete_Format" xml:space="preserve">
+    <value>S{0:00} COMPLÈTE</value>
+  </data>
+  <data name="HomeCard_LastWatchedFormat" xml:space="preserve">
+    <value>Vu {0}</value>
+  </data>
+  <data name="HomeCard_NextEpisodeFormat" xml:space="preserve">
+    <value>Prochain : {0}</value>
+  </data>
 </root>
