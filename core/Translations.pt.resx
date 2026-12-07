@@ -8407,4 +8407,25 @@ Se depois disso continuar a faltar, pode avisar a equipa do Trakt. O e-mail já 
   <data name="HomeCard_NextEpisodeFormat" xml:space="preserve">
     <value>Próximo: {0}</value>
   </data>
+  <data name="UnmarkLastPlay_Show_KeepQuestionTitleFormat" xml:space="preserve">
+    <value>Manter {0} nas séries por começar?</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_KeepQuestionContent" xml:space="preserve">
+    <value>Nenhum episódio desta série ficará marcado como visto.</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_Keep" xml:space="preserve">
+    <value>Mantê-la nas séries por começar</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_Remove" xml:space="preserve">
+    <value>Retirá-la das minhas séries</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_KeepQuestionTitleFormat" xml:space="preserve">
+    <value>Manter {0} na watchlist?</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_Keep" xml:space="preserve">
+    <value>Mantê-lo na watchlist</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_Remove" xml:space="preserve">
+    <value>Retirá-lo dos meus filmes</value>
+  </data>
 </root>

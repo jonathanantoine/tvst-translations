@@ -8320,4 +8320,25 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   <data name="HomeCard_NextEpisodeFormat" xml:space="preserve">
     <value>Prochain : {0}</value>
   </data>
+  <data name="UnmarkLastPlay_Show_KeepQuestionTitleFormat" xml:space="preserve">
+    <value>Garder {0} dans vos séries à commencer ?</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_KeepQuestionContent" xml:space="preserve">
+    <value>Plus aucun épisode de cette série ne sera marqué comme vu.</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_Keep" xml:space="preserve">
+    <value>La garder dans mes séries à commencer</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_Remove" xml:space="preserve">
+    <value>La retirer de mes séries</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_KeepQuestionTitleFormat" xml:space="preserve">
+    <value>Garder {0} dans vos films à voir ?</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_Keep" xml:space="preserve">
+    <value>Le garder dans mes films à voir</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_Remove" xml:space="preserve">
+    <value>Le retirer de mes films</value>
+  </data>
 </root>

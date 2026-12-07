@@ -7080,4 +7080,25 @@ If it is still missing after that, you can let the Trakt team know. The email is
   <data name="HomeCard_NextEpisodeFormat" xml:space="preserve">
     <value>Next: {0}</value>
   </data>
+  <data name="UnmarkLastPlay_Show_KeepQuestionTitleFormat" xml:space="preserve">
+    <value>Keep {0} in your shows to start?</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_KeepQuestionContent" xml:space="preserve">
+    <value>No episode of this show will be marked as watched anymore.</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_Keep" xml:space="preserve">
+    <value>Keep it in my shows to start</value>
+  </data>
+  <data name="UnmarkLastPlay_Show_Remove" xml:space="preserve">
+    <value>Remove it from my shows</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_KeepQuestionTitleFormat" xml:space="preserve">
+    <value>Keep {0} in your watchlist?</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_Keep" xml:space="preserve">
+    <value>Keep it in my watchlist</value>
+  </data>
+  <data name="UnmarkLastPlay_Movie_Remove" xml:space="preserve">
+    <value>Remove it from my movies</value>
+  </data>
 </root>
