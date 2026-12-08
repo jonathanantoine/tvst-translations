@@ -312,7 +312,7 @@ Cliquez-ici pour faire une donation !</value>
   <data
       name     ="Donation_Button_Combo_Text"
       xml:space="preserve">
-    <value>PACK TOUT EN UN ! </value>
+    <value>PACK TOUT EN UN !</value>
   </data>
   <data
       name     ="CalendarSyncEnabledQuestion"
@@ -718,7 +718,7 @@ femme et mes enfants.</value>
   <data
       name     ="Home_Incoming_EmptyPlaceHolder_Text"
       xml:space="preserve">
-    <value>Il n'y a pas d'épisodes à venir. </value>
+    <value>Il n'y a pas d'épisodes à venir.</value>
   </data>
 
   <data
@@ -2751,6 +2751,12 @@ d'être pleine de surprises !</value>
       name     ="Settings_Display_HideSeenEpFromPastEpisodesTab_Text"
       xml:space="preserve">
         <value>Masquer les épisodes et films vus de la page "calendrier" ?</value>
+    </data>
+    <data name="Settings_Calendar_HighlightEvents_Title" xml:space="preserve">
+        <value>Faire ressortir les débuts de saison et derniers épisodes dans le calendrier</value>
+    </data>
+    <data name="Settings_Calendar_HighlightEvents_Subtitle" xml:space="preserve">
+        <value>Les nouvelles séries et les premiers et derniers épisodes de saison ressortent en couleur.</value>
     </data><data
       name     ="Settings_AppSection_Text"
       xml:space="preserve">
@@ -3856,11 +3862,10 @@ Si vous ne pouvez toujours pas accéder à votre compte après la connexion, veu
         <value>Les séries et films que j'ai ajoutés à mes favoris.</value>
     </data>
   <data name="InAppPurchasePaymentPending_Message" xml:space="preserve">
-        <value>Merci, vous aurez accès à cette fonctionnalité une fois le paiement terminé.
-</value>
+        <value>Merci, vous aurez accès à cette fonctionnalité une fois le paiement terminé.</value>
     </data>
   <data name="InAppPurchasePayment_Thanks_Message" xml:space="preserve">
-        <value>Merci, cela signifie beaucoup pour moi d'avoir votre soutien!</value>
+        <value>Merci, cela signifie beaucoup pour moi d'avoir votre soutien !</value>
     </data>
   <data name="MediaItem_DoNotRecommendThisAnymore" xml:space="preserve">
         <value>Retirer de mes favoris</value>
@@ -3887,11 +3892,10 @@ Si vous ne pouvez toujours pas accéder à votre compte après la connexion, veu
     <value>sorti</value>
   </data>
   <data name="Settings_Various_SetAsWatchedAtCurrentDateForMovie" xml:space="preserve">
-      <value>Utiliser la date et l'heure courante lorsque je marque un film comme vu ?
-</value>
+      <value>Utiliser la date et l'heure courante lorsque je marque un film comme vu ?</value>
   </data>
   <data name="SearchView_Network_All" xml:space="preserve">
-        <value>Tous les  réseaux</value>
+        <value>Tous les réseaux</value>
     </data>
   <data name="ShowStatusChangesPageTitle" xml:space="preserve">
         <value>Derniers changements</value>
@@ -3902,8 +3906,7 @@ Il semble qu'il n'y en ait pas pour l'instant.
 Revenez plus tard !</value>
   </data>
   <data name="PersonalRecomendation_TooMuchExplanation" xml:space="preserve">
-        <value>Vous ne pouvez ajouter que 50 favoris. Supprimez-en un avant d'ajouter celui-ci !
-</value>
+        <value>Vous ne pouvez ajouter que 50 favoris. Supprimez-en un avant d'ajouter celui-ci !</value>
     </data>
   <data name="Home_Menu_ContactMe_Reason_WhatIsThunderbolt" xml:space="preserve">
         <value>Mais que fait le bouton "favori" ?</value>
@@ -3962,7 +3965,7 @@ Ces données nous aident à améliorer l'application et à résoudre les problè
         <value>AJOUTER UN FILM</value>
     </data>
   <data name="Android_FixNotificationActionLabel" xml:space="preserve">
-        <value>FIXER</value>
+        <value>ACTIVER</value>
     </data>
   <data name="Android_FixNotificationConfirmQuestion" xml:space="preserve">
         <value>Les notifications sont désactivées par défaut et vous devez les activer explicitement.
@@ -3979,7 +3982,7 @@ Voulez-vous le faire maintenant ?</value>
     </data>
   <data name="Donation_SubscriptionExplanation" xml:space="preserve">
         <value>Accédez à TOUTES les fonctionnalités listées ci-dessus.
-        
+
 {0}, annulation possible à tout moment.
 7 jours d'essai gratuit converti ensuite en souscription payante.
 
@@ -4127,8 +4130,7 @@ Si vous souhaitez donner un coup de pouce supplémentaire, le lien de donation e
       <value>et</value>
   </data>
   <data name="Home_UserStats_WatchTime_EpSeenInSingular_Text" xml:space="preserve">
-      <value>épisode vu en
-</value>
+      <value>épisode vu en</value>
   </data>
   <data name="Global_UI_HintOfPinchPossibleContent" xml:space="preserve">
       <value>Écartez ou rapprochez deux doigts sur les images pour changer leur taille</value>
@@ -4202,7 +4204,7 @@ Si vous souhaitez donner un coup de pouce supplémentaire, le lien de donation e
     <value>film vu dans les 6 derniers mois en</value>
   </data>
   <data name="History_Filters_CurrentValue_OnlyYours" xml:space="preserve">
-      <value>Le vôtre seul</value>
+      <value>Uniquement le vôtre</value>
   </data>
   <data name="History_Filters_CurrentValue_YoursAndFriends" xml:space="preserve">
       <value>Le vôtre + amis</value>
@@ -6540,6 +6542,9 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   </data>
   <data name="Home_DisplayMenu_SimpleTitles" xml:space="preserve">
     <value>Titres sur une ligne</value>
+  </data>
+  <data name="Calendar_DisplayMenu_EventColors" xml:space="preserve">
+    <value>Débuts et derniers épisodes en couleur</value>
   </data>
   <data name="Settings_HomeGroups_SimpleTitles_Subtitle" xml:space="preserve">
     <value>Le nombre en taille normale, sans la ligne grise en dessous. Séries et films.</value>

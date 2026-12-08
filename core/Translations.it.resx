@@ -310,7 +310,7 @@ per i miei figli e mia moglie.</value>
   </data>
     <data name="Episode_Code_Add_QuestionContent" xml:space="preserve">
     <value>Contrassegnando questo episodio come visto, aggiungerai questa serie alla tua raccolta.
-    Confermi?</value>
+Confermi?</value>
   </data>
     <data name="Episode_Code_Add_QuestionTitle" xml:space="preserve">
     <value>AGGIUNGERE LA SERIE?</value>
@@ -1761,6 +1761,12 @@ merita di essere divertente!</value>
     <data name="Settings_Display_HideSeenEpFromPastEpisodesTab_Text" xml:space="preserve">
         <value>Nascondi gli episodi e film visti dalla pagina del calendario.</value>
     </data>
+    <data name="Settings_Calendar_HighlightEvents_Title" xml:space="preserve">
+        <value>Evidenzia inizi e finali di stagione nel calendario</value>
+    </data>
+    <data name="Settings_Calendar_HighlightEvents_Subtitle" xml:space="preserve">
+        <value>Le nuove serie e il primo e l'ultimo episodio di ogni stagione risaltano a colori.</value>
+    </data>
     <data name="Settings_AppSection_Text" xml:space="preserve">
     <value>Home e schede</value>
   </data>
@@ -2078,7 +2084,7 @@ Confermi?</value>
     <value>Alfabetico invertito</value>
   </data>
     <data name="ListContent_SortChoice_SortOption_Rank" xml:space="preserve">
-        <value>Classificazione  - valore predefinito</value>
+        <value>Classificazione - valore predefinito</value>
     </data>
     <data name="ListContent_SortChoice_SortOption_RankReverse" xml:space="preserve">
     <value>Classificazione invertita</value>
@@ -2390,8 +2396,7 @@ Se non riesci ancora ad accedere al tuo account dopo l'accesso, contattaci Trakt
         <value>Mostra consigli sulle serie</value>
     </data>
     <data name="Settings_DisplayUserRatingOnMainList" xml:space="preserve">
-        <value>Mostrare le tue valutazioni negli elenchi di serie e film?
-</value>
+        <value>Mostrare le tue valutazioni negli elenchi di serie e film?</value>
     </data>
     <data name="Settings_DisplayMainListsConfigHeader" xml:space="preserve">
         <value>ELENCHI DELLE TUE SERIE TV E FILM</value>
@@ -2585,21 +2590,17 @@ Puoi farlo in qualsiasi momento più tardi nelle impostazioni dell'app.
 Vuoi farlo ora?</value>
     </data>
     <data name="Android_FixNotificationLabel" xml:space="preserve">
-        <value>Le notifiche sono disattivate per impostazione predefinita e devi abilitarle esplicitamente.
-
-</value>
+        <value>Le notifiche sono disattivate per impostazione predefinita e devi abilitarle esplicitamente.</value>
     </data>
     <data name="Android_FixNotificationActionLabel" xml:space="preserve">
-        <value>Correggi</value>
+        <value>Attiva</value>
     </data>
     <data name="Android_FixNotificationConfirmTitle" xml:space="preserve">
-        <value>Notifiche di serie TV e film
-
-</value>
+        <value>Notifiche di serie TV e film</value>
     </data>
     <data name="Donation_SubscriptionExplanation" xml:space="preserve">
         <value>Accedi a TUTTE le funzionalità elencate sopra.
-        
+
 {0}, puoi annullare in qualsiasi momento.
 
 L'abbonamento si rinnova automaticamente fino alla disdetta effettuata tramite il tuo account Google Play in qualsiasi momento prima della fine del periodo di fatturazione corrente.</value>
@@ -5310,6 +5311,9 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
   </data>
   <data name="Home_DisplayMenu_SimpleTitles" xml:space="preserve">
     <value>Titoli su una riga</value>
+  </data>
+  <data name="Calendar_DisplayMenu_EventColors" xml:space="preserve">
+    <value>Premiere e finali a colori</value>
   </data>
   <data name="Settings_HomeGroups_SimpleTitles_Subtitle" xml:space="preserve">
     <value>Il numero a grandezza normale, senza la riga grigia sotto. Serie e film.</value>

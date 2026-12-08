@@ -1843,6 +1843,12 @@ Your subscription renews automatically unless you cancel it at least 24 hours be
   <data name="Settings_Display_HideSeenEpFromPastEpisodesTab_Text" xml:space="preserve">
     <value>Hide watched episodes and movies from the calendar page.</value>
   </data>
+  <data name="Settings_Calendar_HighlightEvents_Title" xml:space="preserve">
+    <value>Highlight premieres and finales in the calendar</value>
+  </data>
+  <data name="Settings_Calendar_HighlightEvents_Subtitle" xml:space="preserve">
+    <value>New shows and the first and last episodes of a season stand out in color.</value>
+  </data>
   <data name="Settings_AppSection_Text" xml:space="preserve">
     <value>Home and tabs</value>
   </data>
@@ -5299,6 +5305,9 @@ If it is still missing after that, you can let the Trakt team know. The email is
   </data>
   <data name="Home_DisplayMenu_SimpleTitles" xml:space="preserve">
     <value>Titles on one line</value>
+  </data>
+  <data name="Calendar_DisplayMenu_EventColors" xml:space="preserve">
+    <value>Premieres and finales in color</value>
   </data>
   <data name="Settings_HomeGroups_SimpleTitles_Subtitle" xml:space="preserve">
     <value>The number at normal size, without the grey line below. Shows and movies.</value>

@@ -178,13 +178,13 @@ Estás usando la versión {0}</value>
     <value>¿Tener en cuenta los episodios especiales en el cálculo del número de episodios pendientes y las estadísticas?</value>
   </data>
     <data name="Settings_Data_EnableHomeGroupCollapsing_Text" xml:space="preserve">
-    <value>¿Habilitar la función de  expandir y contraer de los principales grupos de la lista?</value>
+    <value>¿Permitir expandir y contraer los grupos principales de la lista?</value>
   </data>
     <data name="Settings_Data_HideHiddenItems_Text" xml:space="preserve">
     <value>¿No mostrar las series abandonadas?</value>
   </data>
     <data name="Changelog_CurrentVersionFormat" xml:space="preserve">
-    <value>Está usando la versión {0} </value>
+    <value>Está usando la versión {0}</value>
   </data>
     <data name="CheckinEpisodeView_CancelAction_Content" xml:space="preserve">
     <value>CANCELAR</value>
@@ -631,7 +631,7 @@ para ver tus estadísticas.</value>
     <value>Reparto por cadena</value>
   </data>
     <data name="Home_UserStats_LastMonthEmpty_Text" xml:space="preserve">
-    <value>Ningún episodio visto en los últimos 30 días. </value>
+    <value>Ningún episodio visto en los últimos 30 días.</value>
   </data>
     <data name="Home_UserStats_LastMonthTopShow_GroupHeader_Text" xml:space="preserve">
     <value>Tu top de los últimos 30 días</value>
@@ -1226,7 +1226,7 @@ entrantes para esta serie</value>
     <value>Mira este episodio, "{0}" de "{1}": {2}</value>
   </data>
     <data name="ShowDetails_Code_Share_DiscoveredWith" xml:space="preserve">
-    <value>Descubierto mediante TV Show &amp; Movie Tracker #TVSTT </value>
+    <value>Descubierto mediante TV Show &amp; Movie Tracker #TVSTT</value>
   </data>
     <data name="ShowDetails_Code_ShowInfo_ErrorWhenHidingRecommendation" xml:space="preserve">
     <value>Se ha producido un error al ocultar esta serie de tus recomendaciones</value>
@@ -1774,6 +1774,12 @@ y tendencias mundiales!</value>
     <data name="Settings_Display_HideSeenEpFromPastEpisodesTab_Text" xml:space="preserve">
         <value>Ocultar episodios y películas vistos del calendario.</value>
     </data>
+    <data name="Settings_Calendar_HighlightEvents_Title" xml:space="preserve">
+        <value>Destacar inicios y finales de temporada en el calendario</value>
+    </data>
+    <data name="Settings_Calendar_HighlightEvents_Subtitle" xml:space="preserve">
+        <value>Las series nuevas y los primeros y últimos episodios de cada temporada se destacan en color.</value>
+    </data>
     <data name="Settings_AppSection_Text" xml:space="preserve">
     <value>Inicio y pestañas</value>
   </data>
@@ -2025,7 +2031,7 @@ y tendencias mundiales!</value>
   </data>
 
     <data name="Settings_Various_SendTokenToDev" xml:space="preserve">
-    <value>Send debug info to Jonathan!</value>
+    <value>¡Enviar información de depuración a Jonathan!</value>
   </data>
 
     <data name="Movie_Checkin_Label" xml:space="preserve">
@@ -2196,7 +2202,7 @@ y tendencias mundiales!</value>
     </data>
 
     <data name="People_Code_ActingInXEpisodeSingle" xml:space="preserve">
-    <value>{0} episodio_</value>
+    <value>{0} episodio</value>
   </data>
     <data name="People_Code_ActingInXMoviesSingle" xml:space="preserve">
     <value>{0} película en el reparto</value>
@@ -2316,8 +2322,7 @@ Si aún no puedes acceder a tu cuenta después de iniciar sesión, contáctanos 
         <value>Fecha de la última acción inverso</value>
     </data>
     <data name="UserLists_SortChoice_SortOption_Items" xml:space="preserve">
-        <value>Numero de elementos
-</value>
+        <value>Número de elementos</value>
     </data>
     <data name="UserLists_SortChoice_SortOption_ItemsReverse" xml:space="preserve">
         <value>Numero de elementos inverso</value>
@@ -2503,8 +2508,7 @@ Si aún no puedes acceder a tu cuenta después de iniciar sesión, contáctanos 
         <value>Añadir esta serie a mis favoritos</value>
     </data>
     <data name="Show_UnrecommendThis" xml:space="preserve">
-        <value>Quitar esta serie de mis favoritos
-</value>
+        <value>Quitar esta serie de mis favoritos</value>
     </data>
     <data name="Movie_RecommendThis" xml:space="preserve">
         <value>Añadir esta película a mis favoritos</value>
@@ -2528,8 +2532,7 @@ Si aún no puedes acceder a tu cuenta después de iniciar sesión, contáctanos 
         <value>Mostrar recomendaciones de películas</value>
     </data>
     <data name="Recommendations_SwitchToShows" xml:space="preserve">
-        <value>Mostrar recomendaciones de serie
-</value>
+        <value>Mostrar recomendaciones de series</value>
     </data>
     <data name="Settings_DisplayUserRatingOnMainList" xml:space="preserve">
         <value>¿Muestra sus calificaciones en las listas de series y películas?</value>
@@ -2716,21 +2719,17 @@ Puedes hacerlo en cualquier momento más tarde en la configuración de la aplica
 ¿Quieres hacerlo ahora?</value>
     </data>
     <data name="Android_FixNotificationLabel" xml:space="preserve">
-        <value>Las notificaciones están desactivadas por defecto y necesitas activarlas explícitamente.
-
-</value>
+        <value>Las notificaciones están desactivadas por defecto y necesitas activarlas explícitamente.</value>
     </data>
     <data name="Android_FixNotificationActionLabel" xml:space="preserve">
-        <value>Corregir</value>
+        <value>Activar</value>
     </data>
     <data name="Android_FixNotificationConfirmTitle" xml:space="preserve">
-        <value>Notificaciones de programas de TV y películas
-
-</value>
+        <value>Notificaciones de programas de TV y películas</value>
     </data>
     <data name="Donation_SubscriptionExplanation" xml:space="preserve">
         <value>Accede a TODAS las funciones mencionadas anteriormente.
-        
+
 {0}, puedes cancelar en cualquier momento.
 
 La suscripción se renueva automáticamente hasta que la canceles en tu cuenta de Google Play en cualquier momento antes de que finalice el período de facturación actual.</value>
@@ -2944,10 +2943,10 @@ Si desea dar un impulso adicional, el enlace de donación está aquí y siempre 
       <value>película vista en los últimos 6 meses en</value>
     </data>
     <data name="History_Filters_CurrentValue_OnlyYours" xml:space="preserve">
-        <value> El suyo solo</value>
+        <value>Solo el tuyo</value>
     </data>
     <data name="History_Filters_CurrentValue_YoursAndFriends" xml:space="preserve">
-        <value>El suyo + amigos</value>
+        <value>El tuyo + amigos</value>
     </data>
     <data name="Settings_Various_ForceAdsDisplay_Text" xml:space="preserve">
         <value>Forzar la visualización de anuncios</value>
@@ -5336,6 +5335,9 @@ Si después sigue sin aparecer, puede avisar al equipo de Trakt. El correo ya es
   </data>
   <data name="Home_DisplayMenu_SimpleTitles" xml:space="preserve">
     <value>Títulos en una línea</value>
+  </data>
+  <data name="Calendar_DisplayMenu_EventColors" xml:space="preserve">
+    <value>Estrenos y finales en color</value>
   </data>
   <data name="Settings_HomeGroups_SimpleTitles_Subtitle" xml:space="preserve">
     <value>El número en tamaño normal, sin la línea gris debajo. Series y películas.</value>

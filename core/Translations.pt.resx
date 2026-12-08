@@ -1748,7 +1748,7 @@ Regras: 5 ou mais palavras, sem solicitações de suporte, marcar spoiler!</valu
   <data
       name="Show_List_AddToAList_Label"
       xml:space="preserve">
-    <value>Adicionar  uma lista</value>
+    <value>Adicionar a uma lista</value>
   </data>
   <data
       name="Global_Validate"
@@ -2730,6 +2730,12 @@ merece ser divertida!</value>
       xml:space="preserve">
         <value>Ocultar episódios e filmes vistos da página do calendário.</value>
     </data>
+    <data name="Settings_Calendar_HighlightEvents_Title" xml:space="preserve">
+        <value>Destacar estreias e finais de temporada no calendário</value>
+    </data>
+    <data name="Settings_Calendar_HighlightEvents_Subtitle" xml:space="preserve">
+        <value>As novas séries e o primeiro e o último episódio de cada temporada aparecem destacados a cores.</value>
+    </data>
   <data
       name="Settings_AppSection_Text"
       xml:space="preserve">
@@ -3149,7 +3155,7 @@ Confirma?</value>
   <data
   name     ="Settings_Various_SendTokenToDev"
   xml:space="preserve">
-    <value>Send debug info to Jonathan!</value>
+    <value>Enviar informações de depuração ao Jonathan!</value>
   </data>
 
   <data
@@ -3419,7 +3425,7 @@ xml:space="preserve">
   <data
       name="People_Code_ActingInXEpisodeSingle"
       xml:space="preserve">
-    <value>{0} episódio </value>
+    <value>{0} episódio</value>
   </data>
   <data
       name="People_Code_ActingInXMoviesSingle"
@@ -3630,8 +3636,7 @@ Se ainda não conseguir acessar sua conta após o login, entre em contato Trakt 
     <value>Este ficheiro é uma exportação CSV. Não restaura a app, serve para importar o seu histórico para o Trakt.</value>
   </data>
   <data name="Settings_RestoreSettingsButtonTitle" xml:space="preserve">
-        <value>Restaurar um backup de configurações
-</value>
+        <value>Restaurar um backup de configurações</value>
     </data>
   <data name="Recommendations_BackToStart" xml:space="preserve">
         <value>Volte para o primeiro item</value>
@@ -4011,17 +4016,13 @@ Você pode fazer isso a qualquer momento nas configurações do aplicativo.
 Você quer fazer isso agora?</value>
     </data>
   <data name="Android_FixNotificationLabel" xml:space="preserve">
-        <value>As notificações estão desativadas por padrão e você precisa ativá-las explicitamente.
-
-</value>
+        <value>As notificações estão desativadas por padrão e você precisa ativá-las explicitamente.</value>
     </data>
   <data name="Android_FixNotificationActionLabel" xml:space="preserve">
-        <value>Corrigir</value>
+        <value>Ativar</value>
     </data>
   <data name="Android_FixNotificationConfirmTitle" xml:space="preserve">
-        <value>Notificações de programas de TV e filmes
-
-</value>
+        <value>Notificações de programas de TV e filmes</value>
     </data>
   <data name="Donation_SubscriptionExplanation" xml:space="preserve">
         <value>Tenha acesso a TODOS os recursos listados acima.
@@ -6627,6 +6628,9 @@ Se depois disso continuar a faltar, pode avisar a equipa do Trakt. O e-mail já 
   </data>
   <data name="Home_DisplayMenu_SimpleTitles" xml:space="preserve">
     <value>Títulos numa só linha</value>
+  </data>
+  <data name="Calendar_DisplayMenu_EventColors" xml:space="preserve">
+    <value>Estreias e finais a cores</value>
   </data>
   <data name="Settings_HomeGroups_SimpleTitles_Subtitle" xml:space="preserve">
     <value>O número em tamanho normal, sem a linha cinzenta por baixo. Séries e filmes.</value>
