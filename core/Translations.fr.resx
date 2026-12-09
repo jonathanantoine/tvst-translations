@@ -586,11 +586,6 @@ femme et mes enfants.</value>
     <value>Demain</value>
   </data>
   <data
-      name     ="Home_Code_MyShowPanelHeader_Default"
-      xml:space="preserve">
-    <value>VOS SÉRIES</value>
-  </data>
-  <data
       name     ="Global_NothingToDisplayHere_Text"
       xml:space="preserve">
     <value>Il n'y a rien à afficher ici pour le moment...</value>
@@ -599,16 +594,6 @@ femme et mes enfants.</value>
       name     ="Global_Loading"
       xml:space="preserve">
     <value>Chargement en cours...</value>
-  </data>
-  <data
-      name     ="Home_Code_MyShowPanelHeader_MultipleShowFormat"
-      xml:space="preserve">
-    <value>VOS {0} SÉRIES</value>
-  </data>
-  <data
-      name     ="Home_Code_MyShowPanelHeader_OneShowOnly"
-      xml:space="preserve">
-    <value>VOTRE (SEULE) SÉRIE</value>
   </data>
   <data
       name     ="Home_Code_MyShowsHiddenGroupHeader_Plural"

@@ -378,15 +378,6 @@ filhos e minha esposa.</value>
     <data name="Home_Code_Incoming_Tomorrow" xml:space="preserve">
     <value>Amanhã</value>
   </data>
-    <data name="Home_Code_MyShowPanelHeader_Default" xml:space="preserve">
-    <value>MINHAS SÉRIES</value>
-  </data>
-    <data name="Home_Code_MyShowPanelHeader_MultipleShowFormat" xml:space="preserve">
-    <value>MINHAS {0} SÉRIES</value>
-  </data>
-    <data name="Home_Code_MyShowPanelHeader_OneShowOnly" xml:space="preserve">
-    <value>MINHA (SOLITÁRIA) SÉRIE</value>
-  </data>
     <data name="Home_Code_MyShowsHiddenGroupHeader_Plural" xml:space="preserve">
     <value>{0} séries abandonadas</value>
   </data>

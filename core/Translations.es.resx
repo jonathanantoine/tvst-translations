@@ -380,15 +380,6 @@ y la felicidad de mis hijos y mi mujer.</value>
     <data name="Home_Past_PanelTitle_Header" xml:space="preserve">
     <value>ÚLTIMOS EPISODIOS</value>
   </data>
-    <data name="Home_Code_MyShowPanelHeader_Default" xml:space="preserve">
-    <value>TUS SERIES</value>
-  </data>
-    <data name="Home_Code_MyShowPanelHeader_MultipleShowFormat" xml:space="preserve">
-    <value>TUS {0} SERIES</value>
-  </data>
-    <data name="Home_Code_MyShowPanelHeader_OneShowOnly" xml:space="preserve">
-    <value>TU (ÚNICA) SERIE</value>
-  </data>
     <data name="Home_Code_MyShowsHiddenGroupHeader_Plural" xml:space="preserve">
     <value>{0} series abandonadas</value>
   </data>
