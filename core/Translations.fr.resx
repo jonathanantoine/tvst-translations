@@ -8340,4 +8340,15 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   <data name="UnmarkLastPlay_Movie_Remove" xml:space="preserve">
     <value>Le retirer de mes films</value>
   </data>
+  <data name="IncitationToDonate_YearlyTitle_Text" xml:space="preserve">
+    <value>🎉 Une année de plus ensemble !</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Title_Text" xml:space="preserve">
+    <value>Les pubs reviennent demain</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Content_Text" xml:space="preserve">
+    <value>Vos 2 semaines sans pub se terminent demain.
+
+Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
+  </data>
 </root>

@@ -7143,4 +7143,15 @@ Se depois disso ele ainda estiver faltando, você pode avisar a equipe do Trakt.
   <data name="UnmarkLastPlay_Movie_Remove" xml:space="preserve">
     <value>Remover dos meus filmes</value>
   </data>
+  <data name="IncitationToDonate_YearlyTitle_Text" xml:space="preserve">
+    <value>🎉 Mais um ano juntos!</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Title_Text" xml:space="preserve">
+    <value>Os anúncios voltam amanhã</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Content_Text" xml:space="preserve">
+    <value>Suas 2 semanas sem anúncios terminam amanhã.
+
+Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
+  </data>
 </root>

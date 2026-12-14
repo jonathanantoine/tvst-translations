@@ -7110,4 +7110,15 @@ If it is still missing after that, you can let the Trakt team know. The email is
   <data name="UnmarkLastPlay_Movie_Remove" xml:space="preserve">
     <value>Remove it from my movies</value>
   </data>
+  <data name="IncitationToDonate_YearlyTitle_Text" xml:space="preserve">
+    <value>🎉 Another year together!</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Title_Text" xml:space="preserve">
+    <value>Ads come back tomorrow</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Content_Text" xml:space="preserve">
+    <value>Your 2 weeks without ads end tomorrow.
+
+Removing them for good is also a way to support the project 💖.</value>
+  </data>
 </root>

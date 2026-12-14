@@ -8426,4 +8426,15 @@ Se depois disso continuar a faltar, pode avisar a equipa do Trakt. O e-mail já 
   <data name="UnmarkLastPlay_Movie_Remove" xml:space="preserve">
     <value>Retirá-lo dos meus filmes</value>
   </data>
+  <data name="IncitationToDonate_YearlyTitle_Text" xml:space="preserve">
+    <value>🎉 Mais um ano juntos!</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Title_Text" xml:space="preserve">
+    <value>Os anúncios voltam amanhã</value>
+  </data>
+  <data name="IncitationToDonate_LastDay_Content_Text" xml:space="preserve">
+    <value>As suas 2 semanas sem anúncios terminam amanhã.
+
+Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
+  </data>
 </root>
