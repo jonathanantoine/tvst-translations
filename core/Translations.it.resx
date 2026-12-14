@@ -3410,6 +3410,15 @@ t  <data name="Settings_Modern_Badge_Premium" xml:space="preserve">
   <data name="Search_Tab_People" xml:space="preserve">
     <value>Persone</value>
   </data>
+  <data name="Search_Tab_Studios" xml:space="preserve">
+    <value>Studi</value>
+  </data>
+  <data name="Search_PlaceHolder_Studios" xml:space="preserve">
+    <value>Pixar, A24, HBO…</value>
+  </data>
+  <data name="Search_Studios_WellKnown" xml:space="preserve">
+    <value>Studi famosi</value>
+  </data>
   <data name="Search_List_LikedConfirmationFormat" xml:space="preserve">
     <value>"{0}" aggiunta alle tue liste preferite</value>
   </data>

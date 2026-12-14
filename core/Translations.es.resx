@@ -3407,6 +3407,15 @@ Recordatorio: tu código es {0}.</value>
   <data name="Search_Tab_People" xml:space="preserve">
     <value>Personas</value>
   </data>
+  <data name="Search_Tab_Studios" xml:space="preserve">
+    <value>Estudios</value>
+  </data>
+  <data name="Search_PlaceHolder_Studios" xml:space="preserve">
+    <value>Pixar, A24, HBO…</value>
+  </data>
+  <data name="Search_Studios_WellKnown" xml:space="preserve">
+    <value>Estudios conocidos</value>
+  </data>
   <data name="Search_List_LikedConfirmationFormat" xml:space="preserve">
     <value>"{0}" añadida a tus listas favoritas</value>
   </data>

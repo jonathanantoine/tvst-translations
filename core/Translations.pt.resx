@@ -4664,6 +4664,15 @@ Lembrete: o seu código é {0}.</value>
   <data name="Search_Tab_People" xml:space="preserve">
     <value>Pessoas</value>
   </data>
+  <data name="Search_Tab_Studios" xml:space="preserve">
+    <value>Estúdios</value>
+  </data>
+  <data name="Search_PlaceHolder_Studios" xml:space="preserve">
+    <value>Pixar, A24, HBO…</value>
+  </data>
+  <data name="Search_Studios_WellKnown" xml:space="preserve">
+    <value>Estúdios conhecidos</value>
+  </data>
   <data name="Search_List_LikedConfirmationFormat" xml:space="preserve">
     <value>"{0}" adicionada às suas listas curtidas</value>
   </data>
