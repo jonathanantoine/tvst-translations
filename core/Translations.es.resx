@@ -1739,13 +1739,28 @@ y tendencias mundiales!</value>
     <value>Mostrar el número de visualizaciones</value>
   </data>
     <data name="Settings_SortCommentHeader" xml:space="preserve">
-    <value>ORDENAR EPISODIOS POR</value>
+    <value>ORDENAR COMENTARIOS POR</value>
     </data>
     <data name="Settings_SortCommentsAndEpisodesHeader" xml:space="preserve">
     <value>ORDENACIÓN DE COMENTARIOS Y EPISODIOS</value>
   </data>
     <data name="Settings_SortCommentPAGEHeader" xml:space="preserve">
-    <value>ORDEN DE LOS COMENTARIOS</value>
+    <value>COMENTARIOS</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Title" xml:space="preserve">
+    <value>Comentarios con spoilers</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Subtitle" xml:space="preserve">
+    <value>Para un episodio, basta con haber visto ese episodio. Para una serie, todos sus episodios ya emitidos.</value>
+  </data>
+  <data name="Settings_CommentSpoilers_HideUntilWatched" xml:space="preserve">
+    <value>Ocultar si no lo he visto</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysHide" xml:space="preserve">
+    <value>Ocultar siempre</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysShow" xml:space="preserve">
+    <value>Mostrar siempre</value>
   </data>
     <data name="ShowDetails_ShowInfo_TmdbRatingHeader" xml:space="preserve">
     <value>Valoración en Tmdb</value>
@@ -5836,6 +5851,15 @@ Si después sigue sin aparecer, puede avisar al equipo de Trakt. El correo ya es
   </data>
   <data name="Search_Card_InYourMovies" xml:space="preserve">
     <value>En tus películas</value>
+  </data>
+  <data name="Search_HomeLocation_Format" xml:space="preserve">
+    <value>Inicio › {0}</value>
+  </data>
+  <data name="Search_HomeLocation_CollapsedFormat" xml:space="preserve">
+    <value>Inicio › {0} (grupo cerrado)</value>
+  </data>
+  <data name="Search_HomeLocation_HiddenByFilters" xml:space="preserve">
+    <value>Oculta por los filtros de la pantalla de inicio</value>
   </data>
   <data name="Search_DisplayTip_Text" xml:space="preserve">
     <value>Cambie la vista: lista, cuadrícula o tarjetas</value>

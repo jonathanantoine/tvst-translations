@@ -1283,7 +1283,7 @@ Confermi?</value>
     <value>risposta</value>
   </data>
     <data name="ShowDetails_ShowComments_SpoilerAlertButtonText" xml:space="preserve">
-    <value>SPOILER: MOSTRA IN QUALSIASI LINGUA</value>
+    <value>SPOILER: MOSTRA COMUNQUE</value>
   </data>
     <data name="MediaItemDetails_Comments_Code_LoadingComments" xml:space="preserve">
     <value>Caricamento commenti...</value>
@@ -1705,7 +1705,22 @@ merita di essere divertente!</value>
     <value>CLASSIFICAZIONE TMDB</value>
   </data>
     <data name="Settings_SortCommentPAGEHeader" xml:space="preserve">
-    <value>CLASSIFICAZIONE DEI COMMENTI</value>
+    <value>COMMENTI</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Title" xml:space="preserve">
+    <value>Commenti con spoiler</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Subtitle" xml:space="preserve">
+    <value>Per un episodio, basta aver visto quell'episodio. Per una serie, tutti gli episodi già trasmessi.</value>
+  </data>
+  <data name="Settings_CommentSpoilers_HideUntilWatched" xml:space="preserve">
+    <value>Nascondi se non l'ho visto</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysHide" xml:space="preserve">
+    <value>Nascondi sempre</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysShow" xml:space="preserve">
+    <value>Mostra sempre</value>
   </data>
     <data name="Settings_WidgetTransparency_Header" xml:space="preserve">
     <value>OPACITÀ SFONDO DEL WIDGET</value>
@@ -5812,6 +5827,15 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
   </data>
   <data name="Search_Card_InYourMovies" xml:space="preserve">
     <value>Nei tuoi film</value>
+  </data>
+  <data name="Search_HomeLocation_Format" xml:space="preserve">
+    <value>Home › {0}</value>
+  </data>
+  <data name="Search_HomeLocation_CollapsedFormat" xml:space="preserve">
+    <value>Home › {0} (gruppo chiuso)</value>
+  </data>
+  <data name="Search_HomeLocation_HiddenByFilters" xml:space="preserve">
+    <value>Nascosta dai filtri della schermata iniziale</value>
   </data>
   <data name="Search_DisplayTip_Text" xml:space="preserve">
     <value>Cambia la visualizzazione: lista, griglia o schede</value>

@@ -1814,7 +1814,22 @@ Your subscription renews automatically unless you cancel it at least 24 hours be
     <value>COMMENTS AND EPISODES SORTING</value>
   </data>
   <data name="Settings_SortCommentPAGEHeader" xml:space="preserve">
-    <value>COMMENTS SORTING</value>
+    <value>COMMENTS</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Title" xml:space="preserve">
+    <value>Comments with spoilers</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Subtitle" xml:space="preserve">
+    <value>For an episode, watching that episode is enough. For a show, all its aired episodes.</value>
+  </data>
+  <data name="Settings_CommentSpoilers_HideUntilWatched" xml:space="preserve">
+    <value>Hide if I haven't watched it</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysHide" xml:space="preserve">
+    <value>Always hide</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysShow" xml:space="preserve">
+    <value>Always show</value>
   </data>
   <data name="ShowDetails_ShowInfo_TmdbRatingHeader" xml:space="preserve">
     <value>Tmdb user score</value>
@@ -5807,6 +5822,15 @@ If it is still missing after that, you can let the Trakt team know. The email is
   </data>
   <data name="Search_Card_InYourMovies" xml:space="preserve">
     <value>In your movies</value>
+  </data>
+  <data name="Search_HomeLocation_Format" xml:space="preserve">
+    <value>Home › {0}</value>
+  </data>
+  <data name="Search_HomeLocation_CollapsedFormat" xml:space="preserve">
+    <value>Home › {0} (closed group)</value>
+  </data>
+  <data name="Search_HomeLocation_HiddenByFilters" xml:space="preserve">
+    <value>Hidden by the Home screen filters</value>
   </data>
   <data name="Search_DisplayTip_Text" xml:space="preserve">
     <value>Change the view: list, grid or cards</value>

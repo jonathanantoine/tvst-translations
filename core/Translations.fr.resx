@@ -2711,7 +2711,22 @@ d'être pleine de surprises !</value>
   </data><data
  name     ="Settings_SortCommentPAGEHeader"
  xml:space="preserve">
-    <value>TRI DES COMMENTAIRES</value>
+    <value>COMMENTAIRES</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Title" xml:space="preserve">
+    <value>Commentaires avec spoilers</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Subtitle" xml:space="preserve">
+    <value>Pour un épisode, il suffit d'avoir vu cet épisode. Pour une série, tous ses épisodes déjà diffusés.</value>
+  </data>
+  <data name="Settings_CommentSpoilers_HideUntilWatched" xml:space="preserve">
+    <value>Masquer si je n'ai pas vu</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysHide" xml:space="preserve">
+    <value>Toujours masquer</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysShow" xml:space="preserve">
+    <value>Toujours afficher</value>
   </data><data
  name     ="ShowDetails_ShowInfo_TmdbRatingHeader"
  xml:space="preserve">
@@ -7037,6 +7052,15 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   </data>
   <data name="Search_Card_InYourMovies" xml:space="preserve">
     <value>Dans vos films</value>
+  </data>
+  <data name="Search_HomeLocation_Format" xml:space="preserve">
+    <value>Accueil › {0}</value>
+  </data>
+  <data name="Search_HomeLocation_CollapsedFormat" xml:space="preserve">
+    <value>Accueil › {0} (groupe fermé)</value>
+  </data>
+  <data name="Search_HomeLocation_HiddenByFilters" xml:space="preserve">
+    <value>Cachée par les filtres de l'accueil</value>
   </data>
   <data name="Search_DisplayTip_Text" xml:space="preserve">
     <value>Changez l'affichage : liste, grille ou cartes</value>

@@ -1644,7 +1644,22 @@ merece ser divertida!</value>
     <value>Classificação TMDB</value>
   </data>
     <data name="Settings_SortCommentPAGEHeader" xml:space="preserve">
-    <value>CLASSIFICAÇÃO DE COMENTÁRIOS</value>
+    <value>COMENTÁRIOS</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Title" xml:space="preserve">
+    <value>Comentários com spoilers</value>
+  </data>
+  <data name="Settings_CommentSpoilers_Subtitle" xml:space="preserve">
+    <value>Para um episódio, basta ter assistido a esse episódio. Para uma série, a todos os episódios já exibidos.</value>
+  </data>
+  <data name="Settings_CommentSpoilers_HideUntilWatched" xml:space="preserve">
+    <value>Ocultar se eu ainda não assisti</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysHide" xml:space="preserve">
+    <value>Sempre ocultar</value>
+  </data>
+  <data name="Settings_CommentSpoilers_AlwaysShow" xml:space="preserve">
+    <value>Sempre mostrar</value>
   </data>
     <data name="Settings_WidgetTransparency_Header" xml:space="preserve">
     <value>OPACIDADE DO FUNDO DO WIDGET</value>
@@ -5840,6 +5855,15 @@ Se depois disso ele ainda estiver faltando, você pode avisar a equipe do Trakt.
   </data>
   <data name="Search_Card_InYourMovies" xml:space="preserve">
     <value>Nos seus filmes</value>
+  </data>
+  <data name="Search_HomeLocation_Format" xml:space="preserve">
+    <value>Tela inicial › {0}</value>
+  </data>
+  <data name="Search_HomeLocation_CollapsedFormat" xml:space="preserve">
+    <value>Tela inicial › {0} (grupo fechado)</value>
+  </data>
+  <data name="Search_HomeLocation_HiddenByFilters" xml:space="preserve">
+    <value>Oculta pelos filtros da tela inicial</value>
   </data>
   <data name="Search_DisplayTip_Text" xml:space="preserve">
     <value>Mude a exibição: lista, grade ou cartões</value>
