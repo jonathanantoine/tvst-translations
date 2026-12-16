@@ -5439,6 +5439,27 @@ Se depois disso ele ainda estiver faltando, você pode avisar a equipe do Trakt.
   <data name="Home_Filter_ShowNotStartedShows" xml:space="preserve">
     <value>Mostrar séries ainda não iniciadas</value>
   </data>
+  <data name="Home_Filter_LeftOut_Plural" xml:space="preserve">
+    <value>{0} séries para continuar estão ocultas pelos seus filtros</value>
+  </data>
+  <data name="Home_Filter_LeftOut_Single" xml:space="preserve">
+    <value>{0} série para continuar está oculta pelos seus filtros</value>
+  </data>
+  <data name="Home_Filter_LeftOut_ShowPlural" xml:space="preserve">
+    <value>Mostrar</value>
+  </data>
+  <data name="Home_Filter_LeftOut_ShowSingle" xml:space="preserve">
+    <value>Mostrar</value>
+  </data>
+  <data name="Home_Filter_LeftOut_DialogContent" xml:space="preserve">
+    <value>Só serão desativados os filtros responsáveis. Você pode reativá-los quando quiser com o ícone de filtros, no topo da tela inicial.</value>
+  </data>
+  <data name="Home_Filter_LeftOut_KeepFilters" xml:space="preserve">
+    <value>Manter meus filtros</value>
+  </data>
+  <data name="Home_Menu_ContactMe_Reason_ShowsMissing" xml:space="preserve">
+    <value>Faltam séries na tela inicial</value>
+  </data>
   <data name="Notifications_StreamingAvailability_StreamingFormat" xml:space="preserve">
     <value>Agora em streaming em {0}</value>
   </data>

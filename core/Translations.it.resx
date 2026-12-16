@@ -5411,6 +5411,27 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
   <data name="Home_Filter_ShowNotStartedShows" xml:space="preserve">
     <value>Mostra le serie TV non ancora iniziate</value>
   </data>
+  <data name="Home_Filter_LeftOut_Plural" xml:space="preserve">
+    <value>{0} serie da continuare sono nascoste dai tuoi filtri</value>
+  </data>
+  <data name="Home_Filter_LeftOut_Single" xml:space="preserve">
+    <value>{0} serie da continuare è nascosta dai tuoi filtri</value>
+  </data>
+  <data name="Home_Filter_LeftOut_ShowPlural" xml:space="preserve">
+    <value>Mostrale</value>
+  </data>
+  <data name="Home_Filter_LeftOut_ShowSingle" xml:space="preserve">
+    <value>Mostrala</value>
+  </data>
+  <data name="Home_Filter_LeftOut_DialogContent" xml:space="preserve">
+    <value>Saranno disattivati solo i filtri responsabili. Puoi riattivarli quando vuoi con l'icona dei filtri, in alto nella schermata iniziale.</value>
+  </data>
+  <data name="Home_Filter_LeftOut_KeepFilters" xml:space="preserve">
+    <value>Mantieni i miei filtri</value>
+  </data>
+  <data name="Home_Menu_ContactMe_Reason_ShowsMissing" xml:space="preserve">
+    <value>Mancano delle serie nella schermata iniziale</value>
+  </data>
   <data name="Notifications_StreamingAvailability_StreamingFormat" xml:space="preserve">
     <value>Ora in streaming su {0}</value>
   </data>
