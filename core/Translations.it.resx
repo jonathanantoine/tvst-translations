@@ -5777,6 +5777,15 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
   <data name="Home_MoviesGroup_StillInTheaters_Single" xml:space="preserve">
     <value>{0} film ancora al cinema</value>
   </data>
+  <data name="Home_MoviesGroup_ToBuyOrRent_Plural" xml:space="preserve">
+    <value>{0} film da noleggiare o acquistare</value>
+  </data>
+  <data name="Home_MoviesGroup_ToBuyOrRent_Single" xml:space="preserve">
+    <value>{0} film da noleggiare o acquistare</value>
+  </data>
+  <data name="MoviesLists_PanelHeader_WatchlistToBuyOrRent" xml:space="preserve">
+    <value>Da noleggiare o acquistare</value>
+  </data>
   <data name="Home_MoviesGroup_NotOnMyServices_Plural" xml:space="preserve">
     <value>{0} film fuori dalle tue piattaforme</value>
   </data>
