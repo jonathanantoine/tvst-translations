@@ -8497,4 +8497,106 @@ Se depois disso continuar a faltar, pode avisar a equipa do Trakt. O e-mail já 
 
 Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   </data>
+  <data name="Music_Title" xml:space="preserve">
+    <value>Música</value>
+  </data>
+  <data name="Music_InThisEpisode" xml:space="preserve">
+    <value>Música deste episódio</value>
+  </data>
+  <data name="Music_InThisShow" xml:space="preserve">
+    <value>Música desta série</value>
+  </data>
+  <data name="Music_InThisMovie" xml:space="preserve">
+    <value>Música deste filme</value>
+  </data>
+  <data name="Music_Invitation_Show" xml:space="preserve">
+    <value>Encontre as músicas desta série, episódio a episódio.</value>
+  </data>
+  <data name="Music_Invitation_Movie" xml:space="preserve">
+    <value>Encontre as músicas deste filme, com o momento e a cena.</value>
+  </data>
+  <data name="Music_ShowSongs" xml:space="preserve">
+    <value>Mostrar as músicas</value>
+  </data>
+  <data name="Music_QuotaFormat" xml:space="preserve">
+    <value>Séries e filmes restantes este mês: {0} de {1}</value>
+  </data>
+  <data name="Music_LimitReached" xml:space="preserve">
+    <value>Atingiu o limite de séries e filmes deste mês.</value>
+  </data>
+  <data name="Music_LoadError" xml:space="preserve">
+    <value>Não foi possível carregar as músicas. Verifique a ligação à internet e tente novamente.</value>
+  </data>
+  <data name="Music_TryAgain" xml:space="preserve">
+    <value>Tentar novamente</value>
+  </data>
+  <data name="Music_NoSongs_Show" xml:space="preserve">
+    <value>Ainda não há músicas conhecidas para esta série.</value>
+  </data>
+  <data name="Music_NoSongs_Movie" xml:space="preserve">
+    <value>Ainda não há músicas conhecidas para este filme.</value>
+  </data>
+  <data name="Music_NoSongs_Episode" xml:space="preserve">
+    <value>Ainda não há músicas conhecidas para este episódio.</value>
+  </data>
+  <data name="Music_Section_Movie" xml:space="preserve">
+    <value>Neste filme</value>
+  </data>
+  <data name="Music_Section_Episode" xml:space="preserve">
+    <value>Neste episódio</value>
+  </data>
+  <data name="Music_Section_Theme" xml:space="preserve">
+    <value>Genérico</value>
+  </data>
+  <data name="Music_Section_Album" xml:space="preserve">
+    <value>No álbum da banda sonora</value>
+  </data>
+  <data name="Music_Section_WholeShow" xml:space="preserve">
+    <value>Toda a série</value>
+  </data>
+  <data name="Music_SongCount_Single" xml:space="preserve">
+    <value>{0} música</value>
+  </data>
+  <data name="Music_SongCount_Plural" xml:space="preserve">
+    <value>{0} músicas</value>
+  </data>
+  <data name="Music_Subscription_Subtitle" xml:space="preserve">
+    <value>Subscrição mensal</value>
+  </data>
+  <data name="Music_Subscription_Headline" xml:space="preserve">
+    <value>Que música era aquela?</value>
+  </data>
+  <data name="Music_Subscription_Lead" xml:space="preserve">
+    <value>Encontre a música das suas séries e filmes, cena a cena.</value>
+  </data>
+  <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
+    <value>As músicas de um episódio ou filme, com o momento e a cena</value>
+  </data>
+  <data name="Music_Subscription_BenefitListen" xml:space="preserve">
+    <value>Um toque para ouvir no Spotify, Apple Music ou YouTube</value>
+  </data>
+  <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
+    <value>Até {0} séries ou filmes por mês</value>
+  </data>
+  <data name="Music_Subscription_Note" xml:space="preserve">
+    <value>Algumas séries e filmes ainda não têm músicas. As cenas são descritas em inglês. O acompanhamento das suas séries e filmes continua gratuito.</value>
+  </data>
+  <data name="Music_Subscription_SeparateFromCombo" xml:space="preserve">
+    <value>Não incluído nas suas compras anteriores: o serviço de músicas é pago todos os meses.</value>
+  </data>
+  <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
+    <value>Subscrever por {0} por mês</value>
+  </data>
+  <data name="Music_Subscription_Button" xml:space="preserve">
+    <value>Subscrever</value>
+  </data>
+  <data name="Music_Subscription_Cancel" xml:space="preserve">
+    <value>Cancele a qualquer momento no Google Play</value>
+  </data>
+  <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
+    <value>Mostrar as músicas das séries e filmes</value>
+  </data>
+  <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
+    <value>Ignorar a subscrição de música</value>
+  </data>
 </root>

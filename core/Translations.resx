@@ -7181,4 +7181,106 @@ If it is still missing after that, you can let the Trakt team know. The email is
 
 Removing them for good is also a way to support the project 💖.</value>
   </data>
+  <data name="Music_Title" xml:space="preserve">
+    <value>Music</value>
+  </data>
+  <data name="Music_InThisEpisode" xml:space="preserve">
+    <value>Music in this episode</value>
+  </data>
+  <data name="Music_InThisShow" xml:space="preserve">
+    <value>Music in this show</value>
+  </data>
+  <data name="Music_InThisMovie" xml:space="preserve">
+    <value>Music in this movie</value>
+  </data>
+  <data name="Music_Invitation_Show" xml:space="preserve">
+    <value>Find the songs of this show, episode by episode.</value>
+  </data>
+  <data name="Music_Invitation_Movie" xml:space="preserve">
+    <value>Find the songs of this movie, with the moment and the scene.</value>
+  </data>
+  <data name="Music_ShowSongs" xml:space="preserve">
+    <value>Show the songs</value>
+  </data>
+  <data name="Music_QuotaFormat" xml:space="preserve">
+    <value>Shows and movies left this month: {0} of {1}</value>
+  </data>
+  <data name="Music_LimitReached" xml:space="preserve">
+    <value>You have reached the limit of shows and movies for this month.</value>
+  </data>
+  <data name="Music_LoadError" xml:space="preserve">
+    <value>The songs could not be loaded. Check your internet connection, then try again.</value>
+  </data>
+  <data name="Music_TryAgain" xml:space="preserve">
+    <value>Try again</value>
+  </data>
+  <data name="Music_NoSongs_Show" xml:space="preserve">
+    <value>No songs known for this show yet.</value>
+  </data>
+  <data name="Music_NoSongs_Movie" xml:space="preserve">
+    <value>No songs known for this movie yet.</value>
+  </data>
+  <data name="Music_NoSongs_Episode" xml:space="preserve">
+    <value>No songs known for this episode yet.</value>
+  </data>
+  <data name="Music_Section_Movie" xml:space="preserve">
+    <value>In this movie</value>
+  </data>
+  <data name="Music_Section_Episode" xml:space="preserve">
+    <value>In this episode</value>
+  </data>
+  <data name="Music_Section_Theme" xml:space="preserve">
+    <value>Theme song</value>
+  </data>
+  <data name="Music_Section_Album" xml:space="preserve">
+    <value>On the soundtrack album</value>
+  </data>
+  <data name="Music_Section_WholeShow" xml:space="preserve">
+    <value>The whole show</value>
+  </data>
+  <data name="Music_SongCount_Single" xml:space="preserve">
+    <value>{0} song</value>
+  </data>
+  <data name="Music_SongCount_Plural" xml:space="preserve">
+    <value>{0} songs</value>
+  </data>
+  <data name="Music_Subscription_Subtitle" xml:space="preserve">
+    <value>Monthly subscription</value>
+  </data>
+  <data name="Music_Subscription_Headline" xml:space="preserve">
+    <value>What was that song?</value>
+  </data>
+  <data name="Music_Subscription_Lead" xml:space="preserve">
+    <value>Find the music of your shows and movies, scene by scene.</value>
+  </data>
+  <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
+    <value>The songs of an episode or a movie, with the moment and the scene</value>
+  </data>
+  <data name="Music_Subscription_BenefitListen" xml:space="preserve">
+    <value>One tap to listen on Spotify, Apple Music or YouTube</value>
+  </data>
+  <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
+    <value>Up to {0} shows or movies each month</value>
+  </data>
+  <data name="Music_Subscription_Note" xml:space="preserve">
+    <value>Some shows and movies have no songs yet. The scenes are described in English. Tracking your shows and movies stays free.</value>
+  </data>
+  <data name="Music_Subscription_SeparateFromCombo" xml:space="preserve">
+    <value>Not included in what you already bought: the song service is paid for every month.</value>
+  </data>
+  <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
+    <value>Subscribe for {0} per month</value>
+  </data>
+  <data name="Music_Subscription_Button" xml:space="preserve">
+    <value>Subscribe</value>
+  </data>
+  <data name="Music_Subscription_Cancel" xml:space="preserve">
+    <value>Cancel any time in Google Play</value>
+  </data>
+  <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
+    <value>Show the songs of shows and movies</value>
+  </data>
+  <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
+    <value>Skip the music subscription</value>
+  </data>
 </root>
