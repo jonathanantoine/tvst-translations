@@ -6885,10 +6885,16 @@ Si después sigue sin aparecer, puede avisar al equipo de Trakt. El correo ya es
     <value>Visualización</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsMovies" xml:space="preserve">
-    <value>También separa las películas</value>
+    <value>Este ajuste también vale para las películas</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsShows" xml:space="preserve">
-    <value>También separa las series</value>
+    <value>Este ajuste también vale para las series</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToWatchDetail" xml:space="preserve">
+    <value>Incluidas en tus suscripciones o gratis</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToBuyOrRentDetail" xml:space="preserve">
+    <value>En tus plataformas, pero no incluidas en tus suscripciones</value>
   </data>
   <data name="Settings_HomeGroupOrder_MoviesIncludedFormat" xml:space="preserve">
     <value>{0} · películas incluidas</value>

@@ -6861,10 +6861,16 @@ Se dopo questo tempo manca ancora, può avvisare il team di Trakt. L'e-mail è g
     <value>Visualizzazione</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsMovies" xml:space="preserve">
-    <value>Separa anche i film</value>
+    <value>Questa impostazione vale anche per i film</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsShows" xml:space="preserve">
-    <value>Separa anche le serie</value>
+    <value>Questa impostazione vale anche per le serie</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToWatchDetail" xml:space="preserve">
+    <value>Inclusi nei tuoi abbonamenti o gratuiti</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToBuyOrRentDetail" xml:space="preserve">
+    <value>Sulle tue piattaforme, ma non inclusi nei tuoi abbonamenti</value>
   </data>
   <data name="Settings_HomeGroupOrder_MoviesIncludedFormat" xml:space="preserve">
     <value>{0} · film inclusi</value>

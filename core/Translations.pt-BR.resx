@@ -6889,10 +6889,16 @@ Se depois disso ele ainda estiver faltando, você pode avisar a equipe do Trakt.
     <value>Exibição</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsMovies" xml:space="preserve">
-    <value>Também separa os filmes</value>
+    <value>Esta configuração também vale para os filmes</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsShows" xml:space="preserve">
-    <value>Também separa as séries</value>
+    <value>Esta configuração também vale para as séries</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToWatchDetail" xml:space="preserve">
+    <value>Incluídos nas suas assinaturas ou gratuitos</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToBuyOrRentDetail" xml:space="preserve">
+    <value>Nas suas plataformas, mas não incluídos nas suas assinaturas</value>
   </data>
   <data name="Settings_HomeGroupOrder_MoviesIncludedFormat" xml:space="preserve">
     <value>{0} · filmes incluídos</value>

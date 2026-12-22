@@ -8172,10 +8172,16 @@ Se depois disso continuar a faltar, pode avisar a equipa do Trakt. O e-mail já 
     <value>Apresentação</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsMovies" xml:space="preserve">
-    <value>Também separa os filmes</value>
+    <value>Esta definição também se aplica aos filmes</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsShows" xml:space="preserve">
-    <value>Também separa as séries</value>
+    <value>Esta definição também se aplica às séries</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToWatchDetail" xml:space="preserve">
+    <value>Incluídos nas suas subscrições ou gratuitos</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToBuyOrRentDetail" xml:space="preserve">
+    <value>Nas suas plataformas, mas não incluídos nas suas subscrições</value>
   </data>
   <data name="Settings_HomeGroupOrder_MoviesIncludedFormat" xml:space="preserve">
     <value>{0} · filmes incluídos</value>

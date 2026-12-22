@@ -8086,10 +8086,16 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
     <value>Affichage</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsMovies" xml:space="preserve">
-    <value>Sépare aussi les films</value>
+    <value>Ce réglage vaut aussi pour les films</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsShows" xml:space="preserve">
-    <value>Sépare aussi les séries</value>
+    <value>Ce réglage vaut aussi pour les séries</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToWatchDetail" xml:space="preserve">
+    <value>Inclus dans vos abonnements ou gratuits</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToBuyOrRentDetail" xml:space="preserve">
+    <value>Sur vos plateformes, mais pas inclus dans vos abonnements</value>
   </data>
   <data name="Settings_HomeGroupOrder_MoviesIncludedFormat" xml:space="preserve">
     <value>{0} · films compris</value>

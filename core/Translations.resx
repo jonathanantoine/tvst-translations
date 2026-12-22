@@ -6856,10 +6856,16 @@ If it is still missing after that, you can let the Trakt team know. The email is
     <value>Display</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsMovies" xml:space="preserve">
-    <value>Also splits movies</value>
+    <value>This setting also applies to movies</value>
   </data>
   <data name="Settings_HomeGroupOrder_AlsoSplitsShows" xml:space="preserve">
-    <value>Also splits shows</value>
+    <value>This setting also applies to shows</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToWatchDetail" xml:space="preserve">
+    <value>Included in your subscriptions or free</value>
+  </data>
+  <data name="Settings_HomeGroupOrder_ToBuyOrRentDetail" xml:space="preserve">
+    <value>On your platforms, but not included in your subscriptions</value>
   </data>
   <data name="Settings_HomeGroupOrder_MoviesIncludedFormat" xml:space="preserve">
     <value>{0} · movies included</value>
