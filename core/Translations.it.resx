@@ -7199,7 +7199,7 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
     <value>Musica di questo film</value>
   </data>
   <data name="Music_Invitation_Show" xml:space="preserve">
-    <value>Trova le canzoni di questa serie, episodio per episodio.</value>
+    <value>Trova le canzoni di questa serie, stagione per stagione.</value>
   </data>
   <data name="Music_Invitation_Movie" xml:space="preserve">
     <value>Trova le canzoni di questo film, con il momento e la scena.</value>
@@ -7239,9 +7239,6 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
   </data>
   <data name="Music_Section_Album" xml:space="preserve">
     <value>Nell'album della colonna sonora</value>
-  </data>
-  <data name="Music_Section_WholeShow" xml:space="preserve">
-    <value>Tutta la serie</value>
   </data>
   <data name="Music_SongCount_Single" xml:space="preserve">
     <value>{0} canzone</value>

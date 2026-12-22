@@ -7194,7 +7194,7 @@ Removing them for good is also a way to support the project 💖.</value>
     <value>Music in this movie</value>
   </data>
   <data name="Music_Invitation_Show" xml:space="preserve">
-    <value>Find the songs of this show, episode by episode.</value>
+    <value>Find the songs of this show, season by season.</value>
   </data>
   <data name="Music_Invitation_Movie" xml:space="preserve">
     <value>Find the songs of this movie, with the moment and the scene.</value>
@@ -7234,9 +7234,6 @@ Removing them for good is also a way to support the project 💖.</value>
   </data>
   <data name="Music_Section_Album" xml:space="preserve">
     <value>On the soundtrack album</value>
-  </data>
-  <data name="Music_Section_WholeShow" xml:space="preserve">
-    <value>The whole show</value>
   </data>
   <data name="Music_SongCount_Single" xml:space="preserve">
     <value>{0} song</value>

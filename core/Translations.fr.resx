@@ -8424,7 +8424,7 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
     <value>Musiques de ce film</value>
   </data>
   <data name="Music_Invitation_Show" xml:space="preserve">
-    <value>Retrouvez les musiques de cette série, épisode par épisode.</value>
+    <value>Retrouvez les musiques de cette série, saison par saison.</value>
   </data>
   <data name="Music_Invitation_Movie" xml:space="preserve">
     <value>Retrouvez les musiques de ce film, avec le moment et la scène.</value>
@@ -8464,9 +8464,6 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   </data>
   <data name="Music_Section_Album" xml:space="preserve">
     <value>Sur l'album de la bande originale</value>
-  </data>
-  <data name="Music_Section_WholeShow" xml:space="preserve">
-    <value>Toute la série</value>
   </data>
   <data name="Music_SongCount_Single" xml:space="preserve">
     <value>{0} musique</value>

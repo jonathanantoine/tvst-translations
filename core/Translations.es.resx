@@ -7223,7 +7223,7 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
     <value>Música de esta película</value>
   </data>
   <data name="Music_Invitation_Show" xml:space="preserve">
-    <value>Encuentra las canciones de esta serie, episodio por episodio.</value>
+    <value>Encuentra las canciones de esta serie, temporada por temporada.</value>
   </data>
   <data name="Music_Invitation_Movie" xml:space="preserve">
     <value>Encuentra las canciones de esta película, con el momento y la escena.</value>
@@ -7263,9 +7263,6 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   </data>
   <data name="Music_Section_Album" xml:space="preserve">
     <value>En el álbum de la banda sonora</value>
-  </data>
-  <data name="Music_Section_WholeShow" xml:space="preserve">
-    <value>Toda la serie</value>
   </data>
   <data name="Music_SongCount_Single" xml:space="preserve">
     <value>{0} canción</value>
