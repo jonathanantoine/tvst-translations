@@ -8532,6 +8532,33 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="Music_Subscription_Cancel" xml:space="preserve">
     <value>Annulable à tout moment dans Google Play</value>
   </data>
+  <data name="Music_Check_Searching" xml:space="preserve">
+    <value>Recherche des musiques…</value>
+  </data>
+  <data name="Music_Check_NoSongsTitleFormat" xml:space="preserve">
+    <value>Pas encore de musiques pour {0}</value>
+  </data>
+  <data name="Music_Check_NoSongsTextFormat" xml:space="preserve">
+    <value>Il y en a déjà pour plus de {0:N0} séries et films. L'abonnement reste utile pour vos autres séries et films. Vous n'avez rien payé.</value>
+  </data>
+  <data name="Music_Check_NoSongsEpisodeTitle" xml:space="preserve">
+    <value>Pas encore de musiques pour cet épisode</value>
+  </data>
+  <data name="Music_Check_NoSongsEpisodeTextFormat" xml:space="preserve">
+    <value>Il y en a pour d'autres épisodes de cette série, et pour plus de {0:N0} séries et films. Vous n'avez rien payé.</value>
+  </data>
+  <data name="Music_Check_FailedTitle" xml:space="preserve">
+    <value>Impossible de vérifier pour l'instant</value>
+  </data>
+  <data name="Music_Check_FailedText" xml:space="preserve">
+    <value>Il y a peut-être des musiques, mais la recherche a échoué. Vérifiez votre connexion internet, puis réessayez. Vous n'avez rien payé.</value>
+  </data>
+  <data name="Music_Check_NotNow" xml:space="preserve">
+    <value>Pas maintenant</value>
+  </data>
+  <data name="Music_Check_SubscribeAnyway" xml:space="preserve">
+    <value>S'abonner quand même</value>
+  </data>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Afficher les musiques des séries et des films</value>
   </data>

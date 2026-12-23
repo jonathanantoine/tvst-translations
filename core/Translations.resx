@@ -7302,6 +7302,33 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_Subscription_Cancel" xml:space="preserve">
     <value>Cancel any time in Google Play</value>
   </data>
+  <data name="Music_Check_Searching" xml:space="preserve">
+    <value>Looking for songs…</value>
+  </data>
+  <data name="Music_Check_NoSongsTitleFormat" xml:space="preserve">
+    <value>No songs for {0} yet</value>
+  </data>
+  <data name="Music_Check_NoSongsTextFormat" xml:space="preserve">
+    <value>Songs are already available for more than {0:N0} shows and movies. The subscription is still useful for your other shows and movies. You haven't paid anything.</value>
+  </data>
+  <data name="Music_Check_NoSongsEpisodeTitle" xml:space="preserve">
+    <value>No songs for this episode yet</value>
+  </data>
+  <data name="Music_Check_NoSongsEpisodeTextFormat" xml:space="preserve">
+    <value>Other episodes of this show have songs, and so do more than {0:N0} shows and movies. You haven't paid anything.</value>
+  </data>
+  <data name="Music_Check_FailedTitle" xml:space="preserve">
+    <value>Unable to check right now</value>
+  </data>
+  <data name="Music_Check_FailedText" xml:space="preserve">
+    <value>There may be songs, but the search failed. Check your internet connection, then try again. You haven't paid anything.</value>
+  </data>
+  <data name="Music_Check_NotNow" xml:space="preserve">
+    <value>Not now</value>
+  </data>
+  <data name="Music_Check_SubscribeAnyway" xml:space="preserve">
+    <value>Subscribe anyway</value>
+  </data>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Show the songs of shows and movies</value>
   </data>
