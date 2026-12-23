@@ -7262,6 +7262,21 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   <data name="Music_NoSongs_Episode" xml:space="preserve">
     <value>Aún no se conocen canciones de este episodio.</value>
   </data>
+  <data name="Music_RequestSongs" xml:space="preserve">
+    <value>Pedir que se añadan por correo</value>
+  </data>
+  <data name="Music_Preview_Play" xml:space="preserve">
+    <value>Escuchar un fragmento</value>
+  </data>
+  <data name="Music_Preview_Pause" xml:space="preserve">
+    <value>Pausar el fragmento</value>
+  </data>
+  <data name="Music_Preview_None" xml:space="preserve">
+    <value>No hay ningún fragmento de esta canción.</value>
+  </data>
+  <data name="Music_Preview_Error" xml:space="preserve">
+    <value>No se pudo reproducir el fragmento. Inténtalo de nuevo en un momento.</value>
+  </data>
   <data name="Music_Section_Movie" xml:space="preserve">
     <value>En esta película</value>
   </data>
@@ -7334,6 +7349,12 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   <data name="Music_Check_Searching" xml:space="preserve">
     <value>Buscando canciones…</value>
   </data>
+  <data name="Music_Check_SearchingTextFormat" xml:space="preserve">
+    <value>Antes de cualquier pago, la app comprueba que haya canciones de {0}.</value>
+  </data>
+  <data name="Music_Check_OneMoment" xml:space="preserve">
+    <value>Un momento…</value>
+  </data>
   <data name="Music_Check_NoSongsTitleFormat" xml:space="preserve">
     <value>Aún no hay canciones de {0}</value>
   </data>
@@ -7360,6 +7381,9 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   </data>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Mostrar las canciones de series y películas</value>
+  </data>
+  <data name="Settings_Debug_ShowMusicSubscriptionPage_Text" xml:space="preserve">
+    <value>Mostrar la página de suscripción de música</value>
   </data>
   <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
     <value>Omitir la suscripción de música</value>

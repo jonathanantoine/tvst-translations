@@ -7238,6 +7238,21 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
   <data name="Music_NoSongs_Episode" xml:space="preserve">
     <value>Ancora nessuna canzone nota per questo episodio.</value>
   </data>
+  <data name="Music_RequestSongs" xml:space="preserve">
+    <value>Richiedi l'aggiunta via e-mail</value>
+  </data>
+  <data name="Music_Preview_Play" xml:space="preserve">
+    <value>Ascolta un'anteprima</value>
+  </data>
+  <data name="Music_Preview_Pause" xml:space="preserve">
+    <value>Metti in pausa l'anteprima</value>
+  </data>
+  <data name="Music_Preview_None" xml:space="preserve">
+    <value>Nessuna anteprima per questa canzone.</value>
+  </data>
+  <data name="Music_Preview_Error" xml:space="preserve">
+    <value>Impossibile riprodurre l'anteprima. Riprova tra un momento.</value>
+  </data>
   <data name="Music_Section_Movie" xml:space="preserve">
     <value>In questo film</value>
   </data>
@@ -7310,6 +7325,12 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
   <data name="Music_Check_Searching" xml:space="preserve">
     <value>Ricerca delle canzoni…</value>
   </data>
+  <data name="Music_Check_SearchingTextFormat" xml:space="preserve">
+    <value>Prima di qualsiasi pagamento, l'app verifica che ci siano canzoni per {0}.</value>
+  </data>
+  <data name="Music_Check_OneMoment" xml:space="preserve">
+    <value>Un momento…</value>
+  </data>
   <data name="Music_Check_NoSongsTitleFormat" xml:space="preserve">
     <value>Ancora nessuna canzone per {0}</value>
   </data>
@@ -7336,6 +7357,9 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
   </data>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Mostra le canzoni di serie e film</value>
+  </data>
+  <data name="Settings_Debug_ShowMusicSubscriptionPage_Text" xml:space="preserve">
+    <value>Mostra la pagina di abbonamento alla musica</value>
   </data>
   <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
     <value>Salta l'abbonamento alla musica</value>

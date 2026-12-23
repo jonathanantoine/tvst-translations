@@ -8549,6 +8549,21 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   <data name="Music_NoSongs_Episode" xml:space="preserve">
     <value>Ainda não há músicas conhecidas para este episódio.</value>
   </data>
+  <data name="Music_RequestSongs" xml:space="preserve">
+    <value>Pedir a adição por e-mail</value>
+  </data>
+  <data name="Music_Preview_Play" xml:space="preserve">
+    <value>Ouvir um excerto</value>
+  </data>
+  <data name="Music_Preview_Pause" xml:space="preserve">
+    <value>Pausar o excerto</value>
+  </data>
+  <data name="Music_Preview_None" xml:space="preserve">
+    <value>Não há excerto desta música.</value>
+  </data>
+  <data name="Music_Preview_Error" xml:space="preserve">
+    <value>Não foi possível reproduzir o excerto. Tente novamente daqui a pouco.</value>
+  </data>
   <data name="Music_Section_Movie" xml:space="preserve">
     <value>Neste filme</value>
   </data>
@@ -8621,6 +8636,12 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   <data name="Music_Check_Searching" xml:space="preserve">
     <value>A procurar as músicas…</value>
   </data>
+  <data name="Music_Check_SearchingTextFormat" xml:space="preserve">
+    <value>Antes de qualquer pagamento, a app verifica se há músicas para {0}.</value>
+  </data>
+  <data name="Music_Check_OneMoment" xml:space="preserve">
+    <value>Um momento…</value>
+  </data>
   <data name="Music_Check_NoSongsTitleFormat" xml:space="preserve">
     <value>Ainda não há músicas para {0}</value>
   </data>
@@ -8647,6 +8668,9 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   </data>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Mostrar as músicas das séries e filmes</value>
+  </data>
+  <data name="Settings_Debug_ShowMusicSubscriptionPage_Text" xml:space="preserve">
+    <value>Mostrar a página de subscrição de música</value>
   </data>
   <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
     <value>Ignorar a subscrição de música</value>

@@ -8463,6 +8463,21 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="Music_NoSongs_Episode" xml:space="preserve">
     <value>Pas encore de musique connue pour cet épisode.</value>
   </data>
+  <data name="Music_RequestSongs" xml:space="preserve">
+    <value>Demander l'ajout par e-mail</value>
+  </data>
+  <data name="Music_Preview_Play" xml:space="preserve">
+    <value>Écouter un extrait</value>
+  </data>
+  <data name="Music_Preview_Pause" xml:space="preserve">
+    <value>Mettre l'extrait en pause</value>
+  </data>
+  <data name="Music_Preview_None" xml:space="preserve">
+    <value>Pas d'extrait pour cette musique.</value>
+  </data>
+  <data name="Music_Preview_Error" xml:space="preserve">
+    <value>Impossible de lire l'extrait. Réessayez dans un instant.</value>
+  </data>
   <data name="Music_Section_Movie" xml:space="preserve">
     <value>Dans ce film</value>
   </data>
@@ -8535,6 +8550,12 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="Music_Check_Searching" xml:space="preserve">
     <value>Recherche des musiques…</value>
   </data>
+  <data name="Music_Check_SearchingTextFormat" xml:space="preserve">
+    <value>Avant tout paiement, l'app vérifie qu'il y a des musiques pour {0}.</value>
+  </data>
+  <data name="Music_Check_OneMoment" xml:space="preserve">
+    <value>Un instant…</value>
+  </data>
   <data name="Music_Check_NoSongsTitleFormat" xml:space="preserve">
     <value>Pas encore de musiques pour {0}</value>
   </data>
@@ -8561,6 +8582,9 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   </data>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Afficher les musiques des séries et des films</value>
+  </data>
+  <data name="Settings_Debug_ShowMusicSubscriptionPage_Text" xml:space="preserve">
+    <value>Afficher la page d'abonnement Musique</value>
   </data>
   <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
     <value>Se passer de l'abonnement Musique</value>

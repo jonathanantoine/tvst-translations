@@ -7233,6 +7233,21 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_NoSongs_Episode" xml:space="preserve">
     <value>No songs known for this episode yet.</value>
   </data>
+  <data name="Music_RequestSongs" xml:space="preserve">
+    <value>Request them by email</value>
+  </data>
+  <data name="Music_Preview_Play" xml:space="preserve">
+    <value>Play a preview</value>
+  </data>
+  <data name="Music_Preview_Pause" xml:space="preserve">
+    <value>Pause the preview</value>
+  </data>
+  <data name="Music_Preview_None" xml:space="preserve">
+    <value>No preview for this song.</value>
+  </data>
+  <data name="Music_Preview_Error" xml:space="preserve">
+    <value>The preview could not be played. Try again in a moment.</value>
+  </data>
   <data name="Music_Section_Movie" xml:space="preserve">
     <value>In this movie</value>
   </data>
@@ -7305,6 +7320,12 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_Check_Searching" xml:space="preserve">
     <value>Looking for songs…</value>
   </data>
+  <data name="Music_Check_SearchingTextFormat" xml:space="preserve">
+    <value>Before any payment, the app checks that there are songs for {0}.</value>
+  </data>
+  <data name="Music_Check_OneMoment" xml:space="preserve">
+    <value>One moment…</value>
+  </data>
   <data name="Music_Check_NoSongsTitleFormat" xml:space="preserve">
     <value>No songs for {0} yet</value>
   </data>
@@ -7331,6 +7352,9 @@ Removing them for good is also a way to support the project 💖.</value>
   </data>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Show the songs of shows and movies</value>
+  </data>
+  <data name="Settings_Debug_ShowMusicSubscriptionPage_Text" xml:space="preserve">
+    <value>Show the music subscription page</value>
   </data>
   <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
     <value>Skip the music subscription</value>
