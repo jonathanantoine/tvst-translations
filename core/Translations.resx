@@ -869,7 +869,17 @@ matches this search
     <value>I want to add my language</value>
   </data>
   <data name="Settings_Display_AddMyLanguage_Explanation" xml:space="preserve">
-    <value>You are about to be redirected to a website where the procedure to add a new app language is explained.</value>
+    <value>Opens an email to say which one you are missing</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailSubject" xml:space="preserve">
+    <value>TV Show Tracker in my language</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailBody" xml:space="preserve">
+    <value>Hello,
+
+I would like to use TV Show Tracker in this language:
+
+I can help with the translation (yes or no): </value>
   </data>
   <data name="Settings_Display_AppDataLanguage_Text" xml:space="preserve">
     <value>App's data language</value>
@@ -7253,17 +7263,23 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
     <value>The songs of an episode or a movie, with the moment and the scene</value>
   </data>
-  <data name="Music_Subscription_BenefitListen" xml:space="preserve">
-    <value>One tap to listen on Spotify, Apple Music or YouTube</value>
-  </data>
   <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
     <value>Up to {0} shows or movies each month</value>
   </data>
   <data name="Music_Subscription_Note" xml:space="preserve">
-    <value>Some shows and movies have no songs yet. The scenes are described in English. Tracking your shows and movies stays free.</value>
+    <value>Some shows and movies have no songs yet. The scenes are described in English.</value>
+  </data>
+  <data name="Music_Subscription_WhyTitle" xml:space="preserve">
+    <value>Why a subscription?</value>
+  </data>
+  <data name="Music_Subscription_Why" xml:space="preserve">
+    <value>I'm delighted to bring songs to the app thanks to WhatSong. Their service has costs, which I pay every month: that's why I offer a subscription rather than a one-time purchase.</value>
   </data>
   <data name="Music_Subscription_SeparateFromCombo" xml:space="preserve">
-    <value>Not included in what you already bought: the song service is paid for every month.</value>
+    <value>Your previous purchases do not include the songs.</value>
+  </data>
+  <data name="Music_Subscription_TrackingStaysFree" xml:space="preserve">
+    <value>Tracking your shows and movies stays free.</value>
   </data>
   <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
     <value>Subscribe for {0} per month</value>

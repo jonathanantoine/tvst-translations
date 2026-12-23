@@ -858,7 +858,17 @@ corrisponda a questa ricerca
     <value>Voglio aggiungere la mia lingua</value>
   </data>
     <data name="Settings_Display_AddMyLanguage_Explanation" xml:space="preserve">
-    <value>Stai per essere reindirizzato a un sito dove viene spiegata la procedura per aggiungere una nuova lingua all'applicazione.</value>
+    <value>Apre un'e-mail per dire quale ti manca</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailSubject" xml:space="preserve">
+    <value>TV Show Tracker nella mia lingua</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailBody" xml:space="preserve">
+    <value>Ciao,
+
+Vorrei usare TV Show Tracker in questa lingua:
+
+Posso aiutare con la traduzione (sì o no): </value>
   </data>
     <data name="Settings_Display_AppDataLanguage_Text" xml:space="preserve">
     <value>Lingua dei dati delle serie TV</value>
@@ -7258,17 +7268,23 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
   <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
     <value>Le canzoni di un episodio o di un film, con il momento e la scena</value>
   </data>
-  <data name="Music_Subscription_BenefitListen" xml:space="preserve">
-    <value>Un tocco per ascoltare su Spotify, Apple Music o YouTube</value>
-  </data>
   <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
     <value>Fino a {0} serie o film al mese</value>
   </data>
   <data name="Music_Subscription_Note" xml:space="preserve">
-    <value>Alcune serie e alcuni film non hanno ancora canzoni. Le scene sono descritte in inglese. Seguire le tue serie e i tuoi film resta gratuito.</value>
+    <value>Alcune serie e alcuni film non hanno ancora canzoni. Le scene sono descritte in inglese.</value>
+  </data>
+  <data name="Music_Subscription_WhyTitle" xml:space="preserve">
+    <value>Perché un abbonamento?</value>
+  </data>
+  <data name="Music_Subscription_Why" xml:space="preserve">
+    <value>Sono felice di aggiungere le canzoni all'app grazie a WhatSong. Il loro servizio ha dei costi, che pago ogni mese: per questo propongo un abbonamento invece di un acquisto unico.</value>
   </data>
   <data name="Music_Subscription_SeparateFromCombo" xml:space="preserve">
-    <value>Non incluso negli acquisti precedenti: il servizio delle canzoni si paga ogni mese.</value>
+    <value>I tuoi acquisti precedenti non includono le canzoni.</value>
+  </data>
+  <data name="Music_Subscription_TrackingStaysFree" xml:space="preserve">
+    <value>Seguire le tue serie e i tuoi film resta gratuito.</value>
   </data>
   <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
     <value>Abbonati per {0} al mese</value>

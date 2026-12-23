@@ -1347,7 +1347,17 @@ Exprimez-vous !</value>
   <data
       name     ="Settings_Display_AddMyLanguage_Explanation"
       xml:space="preserve">
-    <value>Vous allez être redirigé vers un site où la procédure pour ajouter une nouvelle langue à l'application est expliquée.</value>
+    <value>Ouvre un e-mail pour dire laquelle vous manque</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailSubject" xml:space="preserve">
+    <value>TV Show Tracker dans ma langue</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailBody" xml:space="preserve">
+    <value>Bonjour,
+
+J'aimerais utiliser TV Show Tracker dans cette langue&#160;:
+
+Je peux aider à la traduction (oui ou non)&#160;: </value>
   </data>
   <data
       name     ="Settings_Display_AppDataLanguage_Text"
@@ -8483,17 +8493,23 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
     <value>Les musiques d'un épisode ou d'un film, avec le moment et la scène</value>
   </data>
-  <data name="Music_Subscription_BenefitListen" xml:space="preserve">
-    <value>Un appui pour écouter sur Spotify, Apple Music ou YouTube</value>
-  </data>
   <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
     <value>Jusqu'à {0} séries ou films chaque mois</value>
   </data>
   <data name="Music_Subscription_Note" xml:space="preserve">
-    <value>Certaines séries et certains films n'ont pas encore de musiques. Les scènes sont décrites en anglais. Le suivi de vos séries et de vos films reste gratuit.</value>
+    <value>Certaines séries et certains films n'ont pas encore de musiques. Les scènes sont décrites en anglais.</value>
+  </data>
+  <data name="Music_Subscription_WhyTitle" xml:space="preserve">
+    <value>Pourquoi un abonnement&#160;?</value>
+  </data>
+  <data name="Music_Subscription_Why" xml:space="preserve">
+    <value>Je suis ravi d'ajouter les musiques à l'app grâce à WhatSong. Leur service a des frais, que je règle chaque mois&#160;: c'est pourquoi je propose un abonnement plutôt qu'un achat unique.</value>
   </data>
   <data name="Music_Subscription_SeparateFromCombo" xml:space="preserve">
-    <value>Non inclus dans vos achats précédents, car le service de musiques se paie chaque mois.</value>
+    <value>Vos achats précédents n'incluent pas les musiques.</value>
+  </data>
+  <data name="Music_Subscription_TrackingStaysFree" xml:space="preserve">
+    <value>Le suivi de vos séries et de vos films reste gratuit.</value>
   </data>
   <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
     <value>S'abonner pour {0} par mois</value>

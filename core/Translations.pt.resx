@@ -1288,7 +1288,17 @@ corresponde à essa pesquisa
   <data
       name="Settings_Display_AddMyLanguage_Explanation"
       xml:space="preserve">
-    <value>Você será redirecionado para um site onde o procedimento para adicionar um novo idioma ao aplicativo é explicado.</value>
+    <value>Abre um e-mail para dizer qual lhe falta</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailSubject" xml:space="preserve">
+    <value>TV Show Tracker no meu idioma</value>
+  </data>
+  <data name="Settings_Display_AddMyLanguage_MailBody" xml:space="preserve">
+    <value>Olá,
+
+Gostaria de usar o TV Show Tracker neste idioma:
+
+Posso ajudar com a tradução (sim ou não): </value>
   </data>
   <data
       name="Settings_Display_AppDataLanguage_Text"
@@ -8569,17 +8579,23 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
     <value>As músicas de um episódio ou filme, com o momento e a cena</value>
   </data>
-  <data name="Music_Subscription_BenefitListen" xml:space="preserve">
-    <value>Um toque para ouvir no Spotify, Apple Music ou YouTube</value>
-  </data>
   <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
     <value>Até {0} séries ou filmes por mês</value>
   </data>
   <data name="Music_Subscription_Note" xml:space="preserve">
-    <value>Algumas séries e filmes ainda não têm músicas. As cenas são descritas em inglês. O acompanhamento das suas séries e filmes continua gratuito.</value>
+    <value>Algumas séries e filmes ainda não têm músicas. As cenas são descritas em inglês.</value>
+  </data>
+  <data name="Music_Subscription_WhyTitle" xml:space="preserve">
+    <value>Porquê uma subscrição?</value>
+  </data>
+  <data name="Music_Subscription_Why" xml:space="preserve">
+    <value>É com muito gosto que trago as músicas para a app graças à WhatSong. O serviço deles tem custos, que pago todos os meses: é por isso que proponho uma subscrição em vez de uma compra única.</value>
   </data>
   <data name="Music_Subscription_SeparateFromCombo" xml:space="preserve">
-    <value>Não incluído nas suas compras anteriores: o serviço de músicas é pago todos os meses.</value>
+    <value>As suas compras anteriores não incluem as músicas.</value>
+  </data>
+  <data name="Music_Subscription_TrackingStaysFree" xml:space="preserve">
+    <value>O acompanhamento das suas séries e filmes continua gratuito.</value>
   </data>
   <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
     <value>Subscrever por {0} por mês</value>
