@@ -8481,20 +8481,29 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="Music_SongCount_Plural" xml:space="preserve">
     <value>{0} musiques</value>
   </data>
-  <data name="Music_Subscription_Subtitle" xml:space="preserve">
-    <value>Abonnement mensuel</value>
+  <data name="Music_Subscription_Title" xml:space="preserve">
+    <value>Nom des musiques</value>
   </data>
   <data name="Music_Subscription_Headline" xml:space="preserve">
-    <value>C'était quoi, cette musique ?</value>
+    <value>Retrouvez le nom des musiques de vos séries et de vos films</value>
   </data>
-  <data name="Music_Subscription_Lead" xml:space="preserve">
-    <value>Retrouvez les musiques de vos séries et de vos films, scène par scène.</value>
+  <data name="Music_Subscription_BenefitName" xml:space="preserve">
+    <value>Le titre et l'artiste de chaque musique</value>
   </data>
-  <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
-    <value>Les musiques d'un épisode ou d'un film, avec le moment et la scène</value>
+  <data name="Music_Subscription_BenefitScene" xml:space="preserve">
+    <value>Le moment et la scène où elle passe</value>
+  </data>
+  <data name="Music_Subscription_BenefitLinks" xml:space="preserve">
+    <value>Un lien vers Spotify, Apple Music et YouTube</value>
+  </data>
+  <data name="Music_Subscription_Example" xml:space="preserve">
+    <value>Exemple</value>
+  </data>
+  <data name="Music_Subscription_ExampleEpisode" xml:space="preserve">
+    <value>Stranger Things, saison 4, épisode 4</value>
   </data>
   <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
-    <value>Jusqu'à {0} séries ou films chaque mois</value>
+    <value>Jusqu'à {0} séries ou films par mois</value>
   </data>
   <data name="Music_Subscription_Note" xml:space="preserve">
     <value>Certaines séries et certains films n'ont pas encore de musiques. Les scènes sont décrites en anglais.</value>
@@ -8511,11 +8520,14 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="Music_Subscription_TrackingStaysFree" xml:space="preserve">
     <value>Le suivi de vos séries et de vos films reste gratuit.</value>
   </data>
-  <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
-    <value>S'abonner pour {0} par mois</value>
-  </data>
   <data name="Music_Subscription_Button" xml:space="preserve">
-    <value>S'abonner</value>
+    <value>Connaître le nom des musiques</value>
+  </data>
+  <data name="Music_Subscription_PriceFormat" xml:space="preserve">
+    <value>Abonnement de {0} par mois</value>
+  </data>
+  <data name="Music_Subscription_PriceUnknown" xml:space="preserve">
+    <value>Abonnement mensuel</value>
   </data>
   <data name="Music_Subscription_Cancel" xml:space="preserve">
     <value>Annulable à tout moment dans Google Play</value>

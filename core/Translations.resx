@@ -7251,17 +7251,26 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_SongCount_Plural" xml:space="preserve">
     <value>{0} songs</value>
   </data>
-  <data name="Music_Subscription_Subtitle" xml:space="preserve">
-    <value>Monthly subscription</value>
+  <data name="Music_Subscription_Title" xml:space="preserve">
+    <value>Song names</value>
   </data>
   <data name="Music_Subscription_Headline" xml:space="preserve">
-    <value>What was that song?</value>
+    <value>Find the names of the songs in your shows and movies</value>
   </data>
-  <data name="Music_Subscription_Lead" xml:space="preserve">
-    <value>Find the music of your shows and movies, scene by scene.</value>
+  <data name="Music_Subscription_BenefitName" xml:space="preserve">
+    <value>The title and artist of each song</value>
   </data>
-  <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
-    <value>The songs of an episode or a movie, with the moment and the scene</value>
+  <data name="Music_Subscription_BenefitScene" xml:space="preserve">
+    <value>The moment and the scene where it plays</value>
+  </data>
+  <data name="Music_Subscription_BenefitLinks" xml:space="preserve">
+    <value>A link to Spotify, Apple Music and YouTube</value>
+  </data>
+  <data name="Music_Subscription_Example" xml:space="preserve">
+    <value>Example</value>
+  </data>
+  <data name="Music_Subscription_ExampleEpisode" xml:space="preserve">
+    <value>Stranger Things, season 4, episode 4</value>
   </data>
   <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
     <value>Up to {0} shows or movies each month</value>
@@ -7281,11 +7290,14 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_Subscription_TrackingStaysFree" xml:space="preserve">
     <value>Tracking your shows and movies stays free.</value>
   </data>
-  <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
-    <value>Subscribe for {0} per month</value>
-  </data>
   <data name="Music_Subscription_Button" xml:space="preserve">
-    <value>Subscribe</value>
+    <value>Get the song names</value>
+  </data>
+  <data name="Music_Subscription_PriceFormat" xml:space="preserve">
+    <value>Subscription at {0} per month</value>
+  </data>
+  <data name="Music_Subscription_PriceUnknown" xml:space="preserve">
+    <value>Monthly subscription</value>
   </data>
   <data name="Music_Subscription_Cancel" xml:space="preserve">
     <value>Cancel any time in Google Play</value>

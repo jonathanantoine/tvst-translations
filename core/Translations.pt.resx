@@ -8567,17 +8567,26 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   <data name="Music_SongCount_Plural" xml:space="preserve">
     <value>{0} músicas</value>
   </data>
-  <data name="Music_Subscription_Subtitle" xml:space="preserve">
-    <value>Subscrição mensal</value>
+  <data name="Music_Subscription_Title" xml:space="preserve">
+    <value>Nome das músicas</value>
   </data>
   <data name="Music_Subscription_Headline" xml:space="preserve">
-    <value>Que música era aquela?</value>
+    <value>Encontre o nome das músicas das suas séries e filmes</value>
   </data>
-  <data name="Music_Subscription_Lead" xml:space="preserve">
-    <value>Encontre a música das suas séries e filmes, cena a cena.</value>
+  <data name="Music_Subscription_BenefitName" xml:space="preserve">
+    <value>O título e o artista de cada música</value>
   </data>
-  <data name="Music_Subscription_BenefitScenes" xml:space="preserve">
-    <value>As músicas de um episódio ou filme, com o momento e a cena</value>
+  <data name="Music_Subscription_BenefitScene" xml:space="preserve">
+    <value>O momento e a cena em que toca</value>
+  </data>
+  <data name="Music_Subscription_BenefitLinks" xml:space="preserve">
+    <value>Uma ligação para Spotify, Apple Music e YouTube</value>
+  </data>
+  <data name="Music_Subscription_Example" xml:space="preserve">
+    <value>Exemplo</value>
+  </data>
+  <data name="Music_Subscription_ExampleEpisode" xml:space="preserve">
+    <value>Stranger Things, temporada 4, episódio 4</value>
   </data>
   <data name="Music_Subscription_BenefitCountFormat" xml:space="preserve">
     <value>Até {0} séries ou filmes por mês</value>
@@ -8597,11 +8606,14 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   <data name="Music_Subscription_TrackingStaysFree" xml:space="preserve">
     <value>O acompanhamento das suas séries e filmes continua gratuito.</value>
   </data>
-  <data name="Music_Subscription_ButtonFormat" xml:space="preserve">
-    <value>Subscrever por {0} por mês</value>
-  </data>
   <data name="Music_Subscription_Button" xml:space="preserve">
-    <value>Subscrever</value>
+    <value>Saber o nome das músicas</value>
+  </data>
+  <data name="Music_Subscription_PriceFormat" xml:space="preserve">
+    <value>Subscrição de {0} por mês</value>
+  </data>
+  <data name="Music_Subscription_PriceUnknown" xml:space="preserve">
+    <value>Subscrição mensal</value>
   </data>
   <data name="Music_Subscription_Cancel" xml:space="preserve">
     <value>Cancele a qualquer momento no Google Play</value>
