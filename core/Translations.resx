@@ -7248,11 +7248,17 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_Preview_Error" xml:space="preserve">
     <value>The preview could not be played. Try again in a moment.</value>
   </data>
-  <data name="Music_Section_Movie" xml:space="preserve">
-    <value>In this movie</value>
+  <data name="Music_ListenOn" xml:space="preserve">
+    <value>Listen on…</value>
   </data>
-  <data name="Music_Section_Episode" xml:space="preserve">
-    <value>In this episode</value>
+  <data name="Music_ListenOn_OtherApps" xml:space="preserve">
+    <value>Other apps</value>
+  </data>
+  <data name="Music_ListenOn_WhatSong" xml:space="preserve">
+    <value>See the song on WhatSong</value>
+  </data>
+  <data name="Music_ListenOn_Hint" xml:space="preserve">
+    <value>The app you choose will then show on every song.</value>
   </data>
   <data name="Music_Section_Theme" xml:space="preserve">
     <value>Theme song</value>
@@ -7265,6 +7271,18 @@ Removing them for good is also a way to support the project 💖.</value>
   </data>
   <data name="Music_SongCount_Plural" xml:space="preserve">
     <value>{0} songs</value>
+  </data>
+  <data name="Music_Sorting_Title" xml:space="preserve">
+    <value>Sort the songs</value>
+  </data>
+  <data name="Music_Sorting_BestKnown" xml:space="preserve">
+    <value>Best known first</value>
+  </data>
+  <data name="Music_Sorting_MovieOrder" xml:space="preserve">
+    <value>In the order of the movie</value>
+  </data>
+  <data name="Music_Sorting_EpisodeOrder" xml:space="preserve">
+    <value>In the order of the episodes</value>
   </data>
   <data name="Music_Subscription_Title" xml:space="preserve">
     <value>Song names</value>
@@ -7358,5 +7376,26 @@ Removing them for good is also a way to support the project 💖.</value>
   </data>
   <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
     <value>Skip the music subscription</value>
+  </data>
+  <data name="Music_Subscription_Hide" xml:space="preserve">
+    <value>Hide the songs of shows and movies</value>
+  </data>
+  <data name="Music_Hide_Title" xml:space="preserve">
+    <value>Hide the songs?</value>
+  </data>
+  <data name="Music_Hide_TextFormat" xml:space="preserve">
+    <value>The Music tab and the links to the songs will be gone from the app. If you change your mind later, you can show them again in Settings &gt; {0} &gt; {1}.</value>
+  </data>
+  <data name="Music_Hide_Confirm" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="Music_Hide_StillSubscribed" xml:space="preserve">
+    <value>Hiding the songs does not stop your subscription. You can stop it any time in Google Play.</value>
+  </data>
+  <data name="Settings_ShowMusic_Title" xml:space="preserve">
+    <value>Show the songs of shows and movies</value>
+  </data>
+  <data name="Settings_ShowMusic_Subtitle" xml:space="preserve">
+    <value>The Music tab and the links to the songs, on the pages of shows, movies and episodes.</value>
   </data>
 </root>

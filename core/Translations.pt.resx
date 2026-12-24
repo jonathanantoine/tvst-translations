@@ -8564,11 +8564,17 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   <data name="Music_Preview_Error" xml:space="preserve">
     <value>Não foi possível reproduzir o excerto. Tente novamente daqui a pouco.</value>
   </data>
-  <data name="Music_Section_Movie" xml:space="preserve">
-    <value>Neste filme</value>
+  <data name="Music_ListenOn" xml:space="preserve">
+    <value>Ouvir em…</value>
   </data>
-  <data name="Music_Section_Episode" xml:space="preserve">
-    <value>Neste episódio</value>
+  <data name="Music_ListenOn_OtherApps" xml:space="preserve">
+    <value>Outras apps</value>
+  </data>
+  <data name="Music_ListenOn_WhatSong" xml:space="preserve">
+    <value>Ver a música na WhatSong</value>
+  </data>
+  <data name="Music_ListenOn_Hint" xml:space="preserve">
+    <value>A app que escolher aparecerá depois em cada música.</value>
   </data>
   <data name="Music_Section_Theme" xml:space="preserve">
     <value>Genérico</value>
@@ -8581,6 +8587,18 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   </data>
   <data name="Music_SongCount_Plural" xml:space="preserve">
     <value>{0} músicas</value>
+  </data>
+  <data name="Music_Sorting_Title" xml:space="preserve">
+    <value>Ordenar as músicas</value>
+  </data>
+  <data name="Music_Sorting_BestKnown" xml:space="preserve">
+    <value>As mais conhecidas primeiro</value>
+  </data>
+  <data name="Music_Sorting_MovieOrder" xml:space="preserve">
+    <value>Pela ordem do filme</value>
+  </data>
+  <data name="Music_Sorting_EpisodeOrder" xml:space="preserve">
+    <value>Pela ordem dos episódios</value>
   </data>
   <data name="Music_Subscription_Title" xml:space="preserve">
     <value>Nome das músicas</value>
@@ -8674,5 +8692,26 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   </data>
   <data name="Settings_Debug_SkipMusicSubscription_Text" xml:space="preserve">
     <value>Ignorar a subscrição de música</value>
+  </data>
+  <data name="Music_Subscription_Hide" xml:space="preserve">
+    <value>Ocultar as músicas das séries e filmes</value>
+  </data>
+  <data name="Music_Hide_Title" xml:space="preserve">
+    <value>Ocultar as músicas?</value>
+  </data>
+  <data name="Music_Hide_TextFormat" xml:space="preserve">
+    <value>O separador Música e as ligações para as músicas vão desaparecer da app. Se lhe interessarem mais tarde, pode voltar a mostrá-las em Configurações &gt; {0} &gt; {1}.</value>
+  </data>
+  <data name="Music_Hide_Confirm" xml:space="preserve">
+    <value>Ocultar</value>
+  </data>
+  <data name="Music_Hide_StillSubscribed" xml:space="preserve">
+    <value>Ocultar as músicas não termina a sua subscrição. Pode terminá-la a qualquer momento no Google Play.</value>
+  </data>
+  <data name="Settings_ShowMusic_Title" xml:space="preserve">
+    <value>Mostrar as músicas das séries e filmes</value>
+  </data>
+  <data name="Settings_ShowMusic_Subtitle" xml:space="preserve">
+    <value>O separador Música e as ligações para as músicas, nas páginas das séries, dos filmes e dos episódios.</value>
   </data>
 </root>
