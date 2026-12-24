@@ -812,7 +812,7 @@ corresponde à essa pesquisa
     <value>Idioma do aplicativo</value>
   </data>
     <data name="Settings_Display_AddMyLanguage_Text" xml:space="preserve">
-    <value>Quero adicionar meu idioma</value>
+    <value>Não encontro meu idioma</value>
   </data>
     <data name="Settings_Display_AddMyLanguage_Explanation" xml:space="preserve">
     <value>Abre um e-mail para dizer qual está faltando</value>
@@ -5860,6 +5860,15 @@ Se depois disso ele ainda estiver faltando, você pode avisar a equipe do Trakt.
   <data name="Home_MoviesGroup_Subtitle_Released_Single" xml:space="preserve">
     <value>já lançado</value>
   </data>
+  <data name="Home_MoviesGroup_Subtitle_ReleasedOnMyServices_Plural" xml:space="preserve">
+    <value>já lançados e nas suas plataformas</value>
+  </data>
+  <data name="Home_MoviesGroup_Subtitle_ReleasedOnMyServices_Single" xml:space="preserve">
+    <value>já lançado e nas suas plataformas</value>
+  </data>
+  <data name="Home_Code_GroupSubtitle_OnMyServices" xml:space="preserve">
+    <value>nas suas plataformas</value>
+  </data>
   <data name="Home_MoviesGroup_Subtitle_StillInTheaters" xml:space="preserve">
     <value>ainda não no streaming nem em vídeo</value>
   </data>
@@ -7430,5 +7439,23 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   </data>
   <data name="Settings_ShowMusic_Subtitle" xml:space="preserve">
     <value>A aba Música e os links para as músicas, nas páginas das séries, dos filmes e dos episódios.</value>
+  </data>
+  <data name="Donation_Music_Discover" xml:space="preserve">
+    <value>Ver a assinatura</value>
+  </data>
+  <data name="Donation_Music_Separate" xml:space="preserve">
+    <value>Assinatura separada, não incluída nas compras acima</value>
+  </data>
+  <data name="Donation_Music_Active" xml:space="preserve">
+    <value>Assinatura ativa</value>
+  </data>
+  <data name="Donation_Music_Stopped" xml:space="preserve">
+    <value>Assinatura encerrada</value>
+  </data>
+  <data name="Donation_Music_StoppedText" xml:space="preserve">
+    <value>Você mantém as músicas até o fim do mês pago.</value>
+  </data>
+  <data name="Donation_Music_Manage" xml:space="preserve">
+    <value>Gerenciar no Google Play</value>
   </data>
 </root>

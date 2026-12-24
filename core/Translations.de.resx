@@ -852,7 +852,7 @@ wurde nichts gefunden
     <value>Sprache der App</value>
   </data>
   <data name="Settings_Display_AddMyLanguage_Text" xml:space="preserve">
-    <value>Ich möchte meine Sprache hinzufügen</value>
+    <value>Ich finde meine Sprache nicht</value>
   </data>
   <data name="Settings_Display_AddMyLanguage_Explanation" xml:space="preserve">
     <value>Öffnet eine E-Mail, in der du sagst, welche dir fehlt</value>
@@ -5780,6 +5780,15 @@ Wenn er danach immer noch fehlt, kannst du dem Trakt-Team Bescheid geben. Die E-
   <data name="Home_MoviesGroup_Subtitle_Released_Single" xml:space="preserve">
     <value>schon erschienen</value>
   </data>
+  <data name="Home_MoviesGroup_Subtitle_ReleasedOnMyServices_Plural" xml:space="preserve">
+    <value>schon erschienen und auf deinen Plattformen</value>
+  </data>
+  <data name="Home_MoviesGroup_Subtitle_ReleasedOnMyServices_Single" xml:space="preserve">
+    <value>schon erschienen und auf deinen Plattformen</value>
+  </data>
+  <data name="Home_Code_GroupSubtitle_OnMyServices" xml:space="preserve">
+    <value>auf deinen Plattformen</value>
+  </data>
   <data name="Home_MoviesGroup_Subtitle_StillInTheaters" xml:space="preserve">
     <value>noch nicht im Streaming oder auf Video</value>
   </data>
@@ -7350,5 +7359,23 @@ Wenn du sie dauerhaft entfernst, unterstützt du damit auch das Projekt 💖.</v
   </data>
   <data name="Settings_ShowMusic_Subtitle" xml:space="preserve">
     <value>Der Tab „Musik“ und die Links zu den Songs, auf den Seiten von Serien, Filmen und Folgen.</value>
+  </data>
+  <data name="Donation_Music_Discover" xml:space="preserve">
+    <value>Abo ansehen</value>
+  </data>
+  <data name="Donation_Music_Separate" xml:space="preserve">
+    <value>Separates Abo, in den Käufen oben nicht enthalten</value>
+  </data>
+  <data name="Donation_Music_Active" xml:space="preserve">
+    <value>Abo aktiv</value>
+  </data>
+  <data name="Donation_Music_Stopped" xml:space="preserve">
+    <value>Abo gekündigt</value>
+  </data>
+  <data name="Donation_Music_StoppedText" xml:space="preserve">
+    <value>Du behältst die Songs bis zum Ende des bezahlten Monats.</value>
+  </data>
+  <data name="Donation_Music_Manage" xml:space="preserve">
+    <value>In Google Play verwalten</value>
   </data>
 </root>
