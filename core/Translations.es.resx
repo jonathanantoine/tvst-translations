@@ -1811,6 +1811,12 @@ y tendencias mundiales!</value>
   <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons" xml:space="preserve">
     <value>No volver a preguntar para las próximas temporadas: usar la fecha y hora actuales (se puede cambiar en cualquier momento en ajustes)</value>
   </data>
+  <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons_AirDates" xml:space="preserve">
+    <value>No volver a preguntar para las próximas temporadas: usar la fecha de estreno de cada episodio (se puede cambiar en cualquier momento en ajustes)</value>
+  </data>
+  <data name="SetAsSeenAtAGivenDate_EachEpisodeAirDate" xml:space="preserve">
+    <value>Fecha de estreno de cada episodio</value>
+  </data>
   <data name="Settings_SeasonSetAsSeenBehavior_Text" xml:space="preserve">
     <value>Cuando marque una temporada entera como vista</value>
   </data>
@@ -7453,5 +7459,11 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   </data>
   <data name="Donation_Music_Manage" xml:space="preserve">
     <value>Gestionar en Google Play</value>
+  </data>
+  <data name="Music_QuotaResetFormat" xml:space="preserve">
+    <value>El contador vuelve a {0} el {1}</value>
+  </data>
+  <data name="Donation_Music_UntilFormat" xml:space="preserve">
+    <value>Canciones disponibles hasta el {0}</value>
   </data>
 </root>

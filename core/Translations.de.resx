@@ -1844,6 +1844,12 @@ Dein Abo verlängert sich automatisch, wenn du es nicht mindestens 24 Stunden vo
   <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons" xml:space="preserve">
     <value>Bei den nächsten Staffeln nicht mehr fragen: aktuelles Datum und Uhrzeit verwenden (jederzeit in den Einstellungen änderbar)</value>
   </data>
+  <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons_AirDates" xml:space="preserve">
+    <value>Bei den nächsten Staffeln nicht mehr fragen: Erscheinungsdatum jeder Folge verwenden (jederzeit in den Einstellungen änderbar)</value>
+  </data>
+  <data name="SetAsSeenAtAGivenDate_EachEpisodeAirDate" xml:space="preserve">
+    <value>Erscheinungsdatum jeder Folge</value>
+  </data>
   <data name="Settings_SeasonSetAsSeenBehavior_Text" xml:space="preserve">
     <value>Wenn ich eine ganze Staffel als gesehen markiere</value>
   </data>
@@ -7377,5 +7383,11 @@ Wenn du sie dauerhaft entfernst, unterstützt du damit auch das Projekt 💖.</v
   </data>
   <data name="Donation_Music_Manage" xml:space="preserve">
     <value>In Google Play verwalten</value>
+  </data>
+  <data name="Music_QuotaResetFormat" xml:space="preserve">
+    <value>Ab dem {1} sind es wieder {0}</value>
+  </data>
+  <data name="Donation_Music_UntilFormat" xml:space="preserve">
+    <value>Songs verfügbar bis zum {0}</value>
   </data>
 </root>

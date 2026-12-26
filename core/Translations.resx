@@ -1880,6 +1880,12 @@ Your subscription renews automatically unless you cancel it at least 24 hours be
   <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons" xml:space="preserve">
     <value>Don't ask again for next seasons: use current date and time (can be changed at any time in settings)</value>
   </data>
+  <data name="SetAsSeenAtAGivenDate_NeverAskAgainForSeasons_AirDates" xml:space="preserve">
+    <value>Don't ask again for next seasons: use the release date of each episode (can be changed at any time in settings)</value>
+  </data>
+  <data name="SetAsSeenAtAGivenDate_EachEpisodeAirDate" xml:space="preserve">
+    <value>Release date of each episode</value>
+  </data>
   <data name="Settings_SeasonSetAsSeenBehavior_Text" xml:space="preserve">
     <value>When I set a whole season as watched</value>
   </data>
@@ -7424,5 +7430,11 @@ Removing them for good is also a way to support the project 💖.</value>
   </data>
   <data name="Donation_Music_Manage" xml:space="preserve">
     <value>Manage in Google Play</value>
+  </data>
+  <data name="Music_QuotaResetFormat" xml:space="preserve">
+    <value>The count goes back to {0} on {1}</value>
+  </data>
+  <data name="Donation_Music_UntilFormat" xml:space="preserve">
+    <value>Songs available until {0}</value>
   </data>
 </root>
