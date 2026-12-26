@@ -7390,4 +7390,25 @@ Wenn du sie dauerhaft entfernst, unterstützt du damit auch das Projekt 💖.</v
   <data name="Donation_Music_UntilFormat" xml:space="preserve">
     <value>Songs verfügbar bis zum {0}</value>
   </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodesPluralFormat" xml:space="preserve">
+    <value>{0} nicht gesehene Folgen</value>
+  </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
+    <value>{0} nicht gesehene Folge</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
+    <value>Abgebrochene Serie</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Text" xml:space="preserve">
+    <value>Du hast diese Serie abgebrochen: Sie steht nicht mehr bei deinen Serien zum Weiterschauen. Dein Verlauf bleibt erhalten.</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Show_Journal_Dropped" xml:space="preserve">
+    <value>Du hast diese Serie abgebrochen.</value>
+  </data>
+  <data name="Music_Check_LimitText" xml:space="preserve">
+    <value>Vielleicht gibt es Songs, aber die App kann pro Monat nur einige Serien und Filme kostenlos prüfen, und das Limit ist erreicht. Du hast nichts bezahlt.</value>
+  </data>
 </root>

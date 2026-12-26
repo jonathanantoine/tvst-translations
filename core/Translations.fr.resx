@@ -8667,4 +8667,25 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="Donation_Music_UntilFormat" xml:space="preserve">
     <value>Musiques disponibles jusqu'au {0}</value>
   </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodesPluralFormat" xml:space="preserve">
+    <value>{0} épisodes non vus</value>
+  </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
+    <value>{0} épisode non vu</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
+    <value>Série abandonnée</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Text" xml:space="preserve">
+    <value>Vous avez abandonné cette série : elle n'est plus dans vos séries à continuer. Votre historique est conservé.</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Close" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="Show_Journal_Dropped" xml:space="preserve">
+    <value>Vous avez abandonné cette série.</value>
+  </data>
+  <data name="Music_Check_LimitText" xml:space="preserve">
+    <value>Il y a peut-être des musiques, mais l'app ne peut vérifier gratuitement que quelques séries et films par mois, et la limite est atteinte. Vous n'avez rien payé.</value>
+  </data>
 </root>

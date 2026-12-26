@@ -7437,4 +7437,25 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Donation_Music_UntilFormat" xml:space="preserve">
     <value>Songs available until {0}</value>
   </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodesPluralFormat" xml:space="preserve">
+    <value>{0} unseen episodes</value>
+  </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
+    <value>{0} unseen episode</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
+    <value>Dropped show</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Text" xml:space="preserve">
+    <value>You dropped this show: it is no longer among your shows to keep watching. Your history is kept.</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Show_Journal_Dropped" xml:space="preserve">
+    <value>You dropped this show.</value>
+  </data>
+  <data name="Music_Check_LimitText" xml:space="preserve">
+    <value>There may be songs, but the app can only check a few shows and movies a month for free, and the limit has been reached. You haven't paid anything.</value>
+  </data>
 </root>

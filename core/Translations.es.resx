@@ -7466,4 +7466,25 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   <data name="Donation_Music_UntilFormat" xml:space="preserve">
     <value>Canciones disponibles hasta el {0}</value>
   </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodesPluralFormat" xml:space="preserve">
+    <value>{0} episodios no vistos</value>
+  </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
+    <value>{0} episodio no visto</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
+    <value>Serie abandonada</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Text" xml:space="preserve">
+    <value>Abandonaste esta serie: ya no está entre tus series por continuar. Tu historial se conserva.</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Show_Journal_Dropped" xml:space="preserve">
+    <value>Abandonaste esta serie.</value>
+  </data>
+  <data name="Music_Check_LimitText" xml:space="preserve">
+    <value>Puede que haya canciones, pero la app solo puede comprobar gratis unas pocas series y películas al mes, y se ha alcanzado el límite. No has pagado nada.</value>
+  </data>
 </root>

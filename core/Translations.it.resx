@@ -7442,4 +7442,25 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
   <data name="Donation_Music_UntilFormat" xml:space="preserve">
     <value>Ultimo giorno per le canzoni: {0}</value>
   </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodesPluralFormat" xml:space="preserve">
+    <value>{0} episodi non visti</value>
+  </data>
+  <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
+    <value>{0} episodio non visto</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
+    <value>Serie abbandonata</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Text" xml:space="preserve">
+    <value>Hai abbandonato questa serie: non è più tra le tue serie da continuare. La tua cronologia resta salvata.</value>
+  </data>
+  <data name="ShowDetails_DroppedDialog_Close" xml:space="preserve">
+    <value>Chiudi</value>
+  </data>
+  <data name="Show_Journal_Dropped" xml:space="preserve">
+    <value>Hai abbandonato questa serie.</value>
+  </data>
+  <data name="Music_Check_LimitText" xml:space="preserve">
+    <value>Potrebbero esserci canzoni, ma l'app può verificare gratis solo poche serie e pochi film al mese, e il limite è stato raggiunto. Non hai pagato nulla.</value>
+  </data>
 </root>
