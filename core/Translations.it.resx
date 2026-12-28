@@ -7260,7 +7260,10 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
     <value>Ancora nessuna canzone nota per questo episodio.</value>
   </data>
   <data name="Music_RequestSongs" xml:space="preserve">
-    <value>Richiedi l'aggiunta via e-mail</value>
+    <value>Invia un'e-mail a WhatSong</value>
+  </data>
+  <data name="Music_RequestSongs_Explanation" xml:space="preserve">
+    <value>Le canzoni vengono dal sito WhatSong. Puoi chiedere al suo team di aggiungere quelle che mancano.</value>
   </data>
   <data name="Music_Preview_Play" xml:space="preserve">
     <value>Ascolta un'anteprima</value>

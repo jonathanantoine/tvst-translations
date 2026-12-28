@@ -7284,7 +7284,10 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
     <value>Aún no se conocen canciones de este episodio.</value>
   </data>
   <data name="Music_RequestSongs" xml:space="preserve">
-    <value>Pedir que se añadan por correo</value>
+    <value>Enviar un correo a WhatSong</value>
+  </data>
+  <data name="Music_RequestSongs_Explanation" xml:space="preserve">
+    <value>Las canciones vienen del sitio web WhatSong. Puedes pedir a su equipo que añada las que faltan.</value>
   </data>
   <data name="Music_Preview_Play" xml:space="preserve">
     <value>Escuchar un fragmento</value>

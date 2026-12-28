@@ -7208,7 +7208,10 @@ Wenn du sie dauerhaft entfernst, unterstützt du damit auch das Projekt 💖.</v
     <value>Für diese Folge sind noch keine Songs bekannt.</value>
   </data>
   <data name="Music_RequestSongs" xml:space="preserve">
-    <value>Per E-Mail anfragen</value>
+    <value>E-Mail an WhatSong</value>
+  </data>
+  <data name="Music_RequestSongs_Explanation" xml:space="preserve">
+    <value>Die Songs stammen von der Website WhatSong. Du kannst das Team von WhatSong bitten, fehlende Songs hinzuzufügen.</value>
   </data>
   <data name="Music_Preview_Play" xml:space="preserve">
     <value>Hörprobe abspielen</value>

@@ -7255,7 +7255,10 @@ Removing them for good is also a way to support the project 💖.</value>
     <value>No songs known for this episode yet.</value>
   </data>
   <data name="Music_RequestSongs" xml:space="preserve">
-    <value>Request them by email</value>
+    <value>Email WhatSong</value>
+  </data>
+  <data name="Music_RequestSongs_Explanation" xml:space="preserve">
+    <value>The songs come from the WhatSong website. You can ask its team to add the missing ones.</value>
   </data>
   <data name="Music_Preview_Play" xml:space="preserve">
     <value>Play a preview</value>

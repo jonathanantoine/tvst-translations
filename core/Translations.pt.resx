@@ -8571,7 +8571,10 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
     <value>Ainda não há músicas conhecidas para este episódio.</value>
   </data>
   <data name="Music_RequestSongs" xml:space="preserve">
-    <value>Pedir a adição por e-mail</value>
+    <value>Enviar um e-mail à WhatSong</value>
+  </data>
+  <data name="Music_RequestSongs_Explanation" xml:space="preserve">
+    <value>As músicas vêm do site WhatSong. Pode pedir à equipa da WhatSong que adicione as que faltam.</value>
   </data>
   <data name="Music_Preview_Play" xml:space="preserve">
     <value>Ouvir um excerto</value>
