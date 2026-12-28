@@ -2197,7 +2197,13 @@ Einverstanden?</value>
     <value>Staffelstarts kennzeichnen?</value>
   </data>
   <data name="Settings_DisplayShowSeasonPremiereOnHomePage_Subtitle" xml:space="preserve">
-    <value>Zeigt eine Markierung, wenn die nächste offene Folge ein Staffelstart ist.</value>
+    <value>Zeigt eine Markierung, wenn die nächste offene Folge ein Staffelstart ist, aber erst nach der Ausstrahlung.</value>
+  </data>
+  <data name="Settings_DisplayFinaleOnHomePage" xml:space="preserve">
+    <value>Letzte Folgen kennzeichnen?</value>
+  </data>
+  <data name="Settings_DisplayFinaleOnHomePage_Subtitle" xml:space="preserve">
+    <value>Zeigt eine Markierung, wenn die nächste offene Folge die letzte einer Staffel oder der Serie ist, auch schon vor der Ausstrahlung.</value>
   </data>
   <data name="Settings_DisplayShowSeasonReadyOnHomePage" xml:space="preserve">
     <value>Vollständig verfügbare Staffeln anzeigen</value>

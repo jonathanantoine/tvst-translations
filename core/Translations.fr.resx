@@ -4302,7 +4302,13 @@ Confirmez-vous ?</value>
       <value>Afficher l'étiquette de première de saison ?</value>
   </data>
   <data name="Settings_DisplayShowSeasonPremiereOnHomePage_Subtitle" xml:space="preserve">
-      <value>Affiche un badge lorsque le prochain épisode à regarder est la première de saison.</value>
+      <value>Affiche un badge quand le prochain épisode à regarder est le premier d'une saison, seulement une fois qu'il est diffusé.</value>
+  </data>
+  <data name="Settings_DisplayFinaleOnHomePage" xml:space="preserve">
+      <value>Afficher l'étiquette de dernier épisode ?</value>
+  </data>
+  <data name="Settings_DisplayFinaleOnHomePage_Subtitle" xml:space="preserve">
+      <value>Affiche un badge quand le prochain épisode à regarder est le dernier d'une saison ou de la série, même s'il n'est pas encore diffusé.</value>
   </data>
   <data name="Settings_DisplayShowSeasonReadyOnHomePage" xml:space="preserve">
       <value>Afficher les saisons déjà disponibles</value>

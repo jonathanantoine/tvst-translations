@@ -3059,7 +3059,13 @@ Si desea dar un impulso adicional, el enlace de donación está aquí y siempre 
         <value>¿Mostrar etiqueta de estreno de temporada?</value>
     </data>
     <data name="Settings_DisplayShowSeasonPremiereOnHomePage_Subtitle" xml:space="preserve">
-        <value>Muestra una insignia cuando el próximo episodio a ver es el estreno de temporada.</value>
+        <value>Muestra una insignia cuando el próximo episodio a ver es el estreno de una temporada, solo una vez emitido.</value>
+    </data>
+    <data name="Settings_DisplayFinaleOnHomePage" xml:space="preserve">
+        <value>¿Mostrar etiqueta de último episodio?</value>
+    </data>
+    <data name="Settings_DisplayFinaleOnHomePage_Subtitle" xml:space="preserve">
+        <value>Muestra una insignia cuando el próximo episodio a ver es el último de una temporada o de la serie, incluso antes de su emisión.</value>
     </data>
     <data name="Settings_DisplayShowSeasonReadyOnHomePage" xml:space="preserve">
         <value>Mostrar temporadas ya disponibles</value>

@@ -3030,7 +3030,13 @@ Confirma?</value>
         <value>Exibir etiqueta de estreia de temporada?</value>
     </data>
     <data name="Settings_DisplayShowSeasonPremiereOnHomePage_Subtitle" xml:space="preserve">
-        <value>Exibe um selo quando o próximo episódio a assistir é a estreia da temporada.</value>
+        <value>Exibe um selo quando o próximo episódio a assistir é a estreia de uma temporada, só depois de ir ao ar.</value>
+    </data>
+    <data name="Settings_DisplayFinaleOnHomePage" xml:space="preserve">
+        <value>Exibir etiqueta de último episódio?</value>
+    </data>
+    <data name="Settings_DisplayFinaleOnHomePage_Subtitle" xml:space="preserve">
+        <value>Exibe um selo quando o próximo episódio a assistir é o último de uma temporada ou da série, mesmo antes de ir ao ar.</value>
     </data>
     <data name="Settings_DisplayShowSeasonReadyOnHomePage" xml:space="preserve">
         <value>Mostrar temporadas já disponíveis</value>

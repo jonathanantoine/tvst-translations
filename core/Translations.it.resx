@@ -3035,7 +3035,13 @@ Confermi?</value>
         <value>Mostrare l’etichetta premiere di stagione?</value>
     </data>
     <data name="Settings_DisplayShowSeasonPremiereOnHomePage_Subtitle" xml:space="preserve">
-        <value>Mostra un badge quando il prossimo episodio da vedere u{00E8} la premiere della stagione.</value>
+        <value>Mostra un badge quando il prossimo episodio da vedere è il primo di una stagione, solo dopo la messa in onda.</value>
+    </data>
+    <data name="Settings_DisplayFinaleOnHomePage" xml:space="preserve">
+        <value>Mostrare l’etichetta ultimo episodio?</value>
+    </data>
+    <data name="Settings_DisplayFinaleOnHomePage_Subtitle" xml:space="preserve">
+        <value>Mostra un badge quando il prossimo episodio da vedere è l’ultimo di una stagione o della serie, anche prima della messa in onda.</value>
     </data>
     <data name="Settings_DisplayShowSeasonReadyOnHomePage" xml:space="preserve">
         <value>Mostra le stagioni già disponibili</value>

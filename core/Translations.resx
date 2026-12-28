@@ -2233,7 +2233,13 @@ Do you confirm?</value>
     <value>Display season premiere tag?</value>
   </data>
     <data name="Settings_DisplayShowSeasonPremiereOnHomePage_Subtitle" xml:space="preserve">
-    <value>Shows a badge when the next episode to watch is the season premiere.</value>
+    <value>Shows a badge when the next episode to watch is a season premiere, only once it has aired.</value>
+  </data>
+  <data name="Settings_DisplayFinaleOnHomePage" xml:space="preserve">
+    <value>Display season finale tag?</value>
+  </data>
+  <data name="Settings_DisplayFinaleOnHomePage_Subtitle" xml:space="preserve">
+    <value>Shows a badge when the next episode to watch is the last of a season or of the show, even before it airs.</value>
   </data>
 
   <data name="Settings_DisplayShowSeasonReadyOnHomePage" xml:space="preserve">
