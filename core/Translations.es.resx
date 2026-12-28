@@ -7493,4 +7493,13 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   <data name="Music_Check_LimitText" xml:space="preserve">
     <value>Puede que haya canciones, pero la app solo puede comprobar gratis unas pocas series y películas al mes, y se ha alcanzado el límite. No has pagado nada.</value>
   </data>
+  <data name="Music_Subscription_Cancel_iOS" xml:space="preserve">
+    <value>Cancela cuando quieras en el App Store</value>
+  </data>
+  <data name="Music_Hide_StillSubscribed_iOS" xml:space="preserve">
+    <value>Ocultar las canciones no detiene tu suscripción. Puedes detenerla cuando quieras en el App Store.</value>
+  </data>
+  <data name="Donation_Music_Manage_iOS" xml:space="preserve">
+    <value>Gestionar en el App Store</value>
+  </data>
 </root>

@@ -7464,4 +7464,13 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_Check_LimitText" xml:space="preserve">
     <value>There may be songs, but the app can only check a few shows and movies a month for free, and the limit has been reached. You haven't paid anything.</value>
   </data>
+  <data name="Music_Subscription_Cancel_iOS" xml:space="preserve">
+    <value>Cancel any time in the App Store</value>
+  </data>
+  <data name="Music_Hide_StillSubscribed_iOS" xml:space="preserve">
+    <value>Hiding the songs does not stop your subscription. You can stop it any time in the App Store.</value>
+  </data>
+  <data name="Donation_Music_Manage_iOS" xml:space="preserve">
+    <value>Manage in the App Store</value>
+  </data>
 </root>

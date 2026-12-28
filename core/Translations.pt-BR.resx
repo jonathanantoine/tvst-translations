@@ -7497,4 +7497,13 @@ Removê-los de vez também é uma forma de apoiar o projeto 💖.</value>
   <data name="Music_Check_LimitText" xml:space="preserve">
     <value>Pode haver músicas, mas o app só pode verificar de graça algumas séries e filmes por mês, e o limite foi atingido. Você não pagou nada.</value>
   </data>
+  <data name="Music_Subscription_Cancel_iOS" xml:space="preserve">
+    <value>Cancele quando quiser na App Store</value>
+  </data>
+  <data name="Music_Hide_StillSubscribed_iOS" xml:space="preserve">
+    <value>Ocultar as músicas não encerra sua assinatura. Você pode encerrá-la quando quiser na App Store.</value>
+  </data>
+  <data name="Donation_Music_Manage_iOS" xml:space="preserve">
+    <value>Gerenciar na App Store</value>
+  </data>
 </root>

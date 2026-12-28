@@ -7469,4 +7469,13 @@ Rimuoverla per sempre è anche un modo per sostenere il progetto 💖.</value>
   <data name="Music_Check_LimitText" xml:space="preserve">
     <value>Potrebbero esserci canzoni, ma l'app può verificare gratis solo poche serie e pochi film al mese, e il limite è stato raggiunto. Non hai pagato nulla.</value>
   </data>
+  <data name="Music_Subscription_Cancel_iOS" xml:space="preserve">
+    <value>Si può annullare in qualsiasi momento su App Store</value>
+  </data>
+  <data name="Music_Hide_StillSubscribed_iOS" xml:space="preserve">
+    <value>Nascondere le canzoni non interrompe il tuo abbonamento. Puoi interromperlo in qualsiasi momento su App Store.</value>
+  </data>
+  <data name="Donation_Music_Manage_iOS" xml:space="preserve">
+    <value>Gestisci su App Store</value>
+  </data>
 </root>
