@@ -8682,6 +8682,9 @@ Les enlever pour de bon, c’est aussi soutenir le projet 💖.</value>
   <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
     <value>{0} épisode non vu</value>
   </data>
+  <data name="ShowDetails_HeroSubtitle_LeftInSeasonAndTotalFormat" xml:space="preserve">
+    <value>{0} à voir · {1} cette saison · {2} en tout</value>
+  </data>
   <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
     <value>Série abandonnée</value>
   </data>

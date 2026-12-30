@@ -7452,6 +7452,9 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
     <value>{0} unseen episode</value>
   </data>
+  <data name="ShowDetails_HeroSubtitle_LeftInSeasonAndTotalFormat" xml:space="preserve">
+    <value>Up next: {0} · {1} left this season · {2} in all</value>
+  </data>
   <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
     <value>Dropped show</value>
   </data>

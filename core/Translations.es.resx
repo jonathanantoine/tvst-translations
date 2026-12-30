@@ -7481,6 +7481,9 @@ Quitarlos para siempre también es una forma de apoyar el proyecto 💖.</value>
   <data name="ShowDetails_Dropped_UnseenEpisodeSingleFormat" xml:space="preserve">
     <value>{0} episodio no visto</value>
   </data>
+  <data name="ShowDetails_HeroSubtitle_LeftInSeasonAndTotalFormat" xml:space="preserve">
+    <value>Siguiente: {0} · {1} por ver esta temporada · {2} en total</value>
+  </data>
   <data name="ShowDetails_DroppedDialog_Title" xml:space="preserve">
     <value>Serie abandonada</value>
   </data>
