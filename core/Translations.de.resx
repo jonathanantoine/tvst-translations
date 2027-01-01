@@ -1420,31 +1420,6 @@ Einverstanden?</value>
     <value>Wir sind mit trakt.tv verbunden und
 brauchen nur noch ein paar Sekunden.</value>
   </data>
-  <data name="Startup_FlipViewItem2_Content_Text" xml:space="preserve">
-    <value>... jede Serie,
-die du schaust!</value>
-  </data>
-  <data name="Startup_FlipViewItem2_Title_Text" xml:space="preserve">
-    <value>Behalte im Blick ...</value>
-  </data>
-  <data name="Startup_FlipViewItem3_Content_Text" xml:space="preserve">
-    <value>... neue Serien
-nach deinem Geschmack
-und den Trends weltweit!</value>
-  </data>
-  <data name="Startup_FlipViewItem3_Title_Text" xml:space="preserve">
-    <value>Entdecke ...</value>
-  </data>
-  <data name="Startup_FlipViewItem4_Content_Text" xml:space="preserve">
-    <value>... einfach, weil das Leben ..
-Spaß machen soll!</value>
-  </data>
-  <data name="Startup_FlipViewItem4_Title_Text" xml:space="preserve">
-    <value>Genieße ...</value>
-  </data>
-  <data name="Startup_Register_Text" xml:space="preserve">
-    <value>Registrieren</value>
-  </data>
   <data name="Startup_SignIn_Text" xml:space="preserve">
     <value>Anmelden</value>
   </data>
@@ -1858,9 +1833,6 @@ Dein Abo verlängert sich automatisch, wenn du es nicht mindestens 24 Stunden vo
   </data>
   <data name="Settings_DisplayLockRotation_Text" xml:space="preserve">
     <value>Anzeige im Hochformat sperren?</value>
-  </data>
-  <data name="Startup_Demo_Text" xml:space="preserve">
-    <value>App im Demomodus testen</value>
   </data>
   <data name="Settings_Various_DisplayAppFullScreen_Text" xml:space="preserve">
     <value>App im Vollbild anzeigen und Statusleiste ausblenden?</value>
@@ -7213,6 +7185,18 @@ Wenn du sie dauerhaft entfernst, unterstützt du damit auch das Projekt 💖.</v
   <data name="Music_RequestSongs_Explanation" xml:space="preserve">
     <value>Die Songs stammen von der Website WhatSong. Du kannst das Team von WhatSong bitten, fehlende Songs hinzuzufügen.</value>
   </data>
+  <data name="Music_Report" xml:space="preserve">
+    <value>Fehlenden Song oder Fehler melden</value>
+  </data>
+  <data name="Music_Report_Explanation" xml:space="preserve">
+    <value>Die Songs stammen von der Website WhatSong. Das Team von WhatSong kann Songs hinzufügen oder korrigieren.</value>
+  </data>
+  <data name="Music_Report_OnSite" xml:space="preserve">
+    <value>Auf WhatSong selbst hinzufügen</value>
+  </data>
+  <data name="Music_Report_AccountNeeded" xml:space="preserve">
+    <value>Dafür brauchst du dort ein Konto</value>
+  </data>
   <data name="Music_Preview_Play" xml:space="preserve">
     <value>Hörprobe abspielen</value>
   </data>
@@ -7324,6 +7308,9 @@ Wenn du sie dauerhaft entfernst, unterstützt du damit auch das Projekt 💖.</v
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Songs von Serien und Filmen anzeigen</value>
   </data>
+  <data name="Settings_Debug_ShowStartupPage_Text" xml:space="preserve">
+    <value>Anmeldebildschirm anzeigen</value>
+  </data>
   <data name="Settings_Debug_ShowMusicSubscriptionPage_Text" xml:space="preserve">
     <value>Seite des Musik-Abos anzeigen</value>
   </data>
@@ -7431,5 +7418,70 @@ Wenn du sie dauerhaft entfernst, unterstützt du damit auch das Projekt 💖.</v
   </data>
   <data name="Donation_Music_Manage_iOS" xml:space="preserve">
     <value>Im App Store verwalten</value>
+  </data>
+  <data name="DemoMode_Bar_Text" xml:space="preserve">
+    <value>Demo: Diese Serien und Filme sind Beispiele</value>
+  </data>
+  <data name="DemoMode_CreateAccount" xml:space="preserve">
+    <value>Konto erstellen</value>
+  </data>
+  <data name="DemoMode_Invitation_Title" xml:space="preserve">
+    <value>In der Demo wird nichts gespeichert</value>
+  </data>
+  <data name="DemoMode_Invitation_Content" xml:space="preserve">
+    <value>Um deine eigenen Serien und Filme zu verfolgen, erstelle ein kostenloses Konto bei Trakt, der Website, auf der die App speichert, was du siehst.
+
+Die Website wird geöffnet: Gib deine E-Mail-Adresse ein oder mach mit Google weiter und komm dann in die App zurück.</value>
+  </data>
+  <data name="DemoMode_Invitation_Continue" xml:space="preserve">
+    <value>Demo fortsetzen</value>
+  </data>
+  <data name="Startup_Promise_Title" xml:space="preserve">
+    <value>Verliere bei deinen Serien nie den Faden</value>
+  </data>
+  <data name="Startup_Promise_Lead" xml:space="preserve">
+    <value>Ganz einfach:</value>
+  </data>
+  <data name="Startup_Promise_Text" xml:space="preserve">
+    <value>Hake ab, was du gesehen hast. Die App macht den Rest.</value>
+  </data>
+  <data name="Startup_Feature_Reminder_Title" xml:space="preserve">
+    <value>Erinnerung bei jeder neuen Folge</value>
+  </data>
+  <data name="Startup_Feature_Reminder_Text" xml:space="preserve">
+    <value>Und ein Kalender der nächsten Termine</value>
+  </data>
+  <data name="Startup_Feature_Resume_Title" xml:space="preserve">
+    <value>Mach bei der richtigen Folge weiter</value>
+  </data>
+  <data name="Startup_Feature_Resume_Text" xml:space="preserve">
+    <value>Die App merkt sich, wo du bei jeder Serie bist</value>
+  </data>
+  <data name="Startup_Feature_Sorted_Title" xml:space="preserve">
+    <value>Alles für dich sortiert</value>
+  </data>
+  <data name="Startup_Feature_Sorted_Text" xml:space="preserve">
+    <value>Angefangene Serien zuerst, dann die neuen</value>
+  </data>
+  <data name="Startup_Feature_Movies_Title" xml:space="preserve">
+    <value>Deine Filme auch</value>
+  </data>
+  <data name="Startup_Feature_Movies_Text" xml:space="preserve">
+    <value>Und wo du jeden Film und jede Serie siehst</value>
+  </data>
+  <data name="Startup_Trakt_Lead" xml:space="preserve">
+    <value>Kostenlos.</value>
+  </data>
+  <data name="Startup_Trakt_Text" xml:space="preserve">
+    <value>Trakt ist die Website, die deine Liste behält, auch auf einem neuen Handy.</value>
+  </data>
+  <data name="Startup_CreateAccount" xml:space="preserve">
+    <value>Mein Trakt-Konto erstellen</value>
+  </data>
+  <data name="Startup_ExploreWithoutAccount" xml:space="preserve">
+    <value>App ohne Konto entdecken</value>
+  </data>
+  <data name="Startup_AlreadyHaveAccount" xml:space="preserve">
+    <value>Ich habe schon ein Trakt-Konto</value>
   </data>
 </root>

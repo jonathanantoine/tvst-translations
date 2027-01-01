@@ -1454,31 +1454,6 @@ Do you confirm?</value>
 we just need a few more seconds.</value>
   </data>
 
-  <data name="Startup_FlipViewItem2_Content_Text" xml:space="preserve">
-    <value>... every TV Show
-you watch!</value>
-  </data>
-  <data name="Startup_FlipViewItem2_Title_Text" xml:space="preserve">
-    <value>Track...</value>
-  </data>
-  <data name="Startup_FlipViewItem3_Content_Text" xml:space="preserve">
-    <value>... new TV Shows
-based on your taste
-and world trends!</value>
-  </data>
-  <data name="Startup_FlipViewItem3_Title_Text" xml:space="preserve">
-    <value>Discover...</value>
-  </data>
-  <data name="Startup_FlipViewItem4_Content_Text" xml:space="preserve">
-    <value>... just because life..
-deserves to be funny!</value>
-  </data>
-  <data name="Startup_FlipViewItem4_Title_Text" xml:space="preserve">
-    <value>Enjoy...</value>
-  </data>
-  <data name="Startup_Register_Text" xml:space="preserve">
-    <value>REGISTER</value>
-  </data>
   <data name="Startup_SignIn_Text" xml:space="preserve">
     <value>LOG IN</value>
   </data>
@@ -1894,9 +1869,6 @@ Your subscription renews automatically unless you cancel it at least 24 hours be
   </data>
   <data name="Settings_DisplayLockRotation_Text" xml:space="preserve">
     <value>Lock the display in portrait mode?</value>
-  </data>
-  <data name="Startup_Demo_Text" xml:space="preserve">
-    <value>Try the app in DEMO mode</value>
   </data>
   <data name="Settings_Various_DisplayAppFullScreen_Text" xml:space="preserve">
     <value>Display app in fullscreen by hiding the status bar ?</value>
@@ -7260,6 +7232,18 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Music_RequestSongs_Explanation" xml:space="preserve">
     <value>The songs come from the WhatSong website. You can ask its team to add the missing ones.</value>
   </data>
+  <data name="Music_Report" xml:space="preserve">
+    <value>Report a missing song or a mistake</value>
+  </data>
+  <data name="Music_Report_Explanation" xml:space="preserve">
+    <value>The songs come from the WhatSong website. Its team can add or correct a song.</value>
+  </data>
+  <data name="Music_Report_OnSite" xml:space="preserve">
+    <value>Add it on the WhatSong website</value>
+  </data>
+  <data name="Music_Report_AccountNeeded" xml:space="preserve">
+    <value>You need to create an account there</value>
+  </data>
   <data name="Music_Preview_Play" xml:space="preserve">
     <value>Play a preview</value>
   </data>
@@ -7395,6 +7379,9 @@ Removing them for good is also a way to support the project 💖.</value>
   <data name="Settings_Debug_MusicEnabled_Text" xml:space="preserve">
     <value>Show the songs of shows and movies</value>
   </data>
+  <data name="Settings_Debug_ShowStartupPage_Text" xml:space="preserve">
+    <value>Show the sign-in screen</value>
+  </data>
   <data name="Settings_Debug_ShowMusicSubscriptionPage_Text" xml:space="preserve">
     <value>Show the music subscription page</value>
   </data>
@@ -7478,5 +7465,70 @@ Removing them for good is also a way to support the project 💖.</value>
   </data>
   <data name="Donation_Music_Manage_iOS" xml:space="preserve">
     <value>Manage in the App Store</value>
+  </data>
+  <data name="DemoMode_Bar_Text" xml:space="preserve">
+    <value>Demo: these shows and movies are examples</value>
+  </data>
+  <data name="DemoMode_CreateAccount" xml:space="preserve">
+    <value>Create my account</value>
+  </data>
+  <data name="DemoMode_Invitation_Title" xml:space="preserve">
+    <value>Nothing is saved in the demo</value>
+  </data>
+  <data name="DemoMode_Invitation_Content" xml:space="preserve">
+    <value>To keep track of your own shows and movies, create a free account on Trakt, the website where the app saves what you watch.
+
+The website will open: enter your email address or continue with Google, then come back to the app.</value>
+  </data>
+  <data name="DemoMode_Invitation_Continue" xml:space="preserve">
+    <value>Continue the demo</value>
+  </data>
+  <data name="Startup_Promise_Title" xml:space="preserve">
+    <value>Never lose track of your shows</value>
+  </data>
+  <data name="Startup_Promise_Lead" xml:space="preserve">
+    <value>It's simple:</value>
+  </data>
+  <data name="Startup_Promise_Text" xml:space="preserve">
+    <value>check off what you've watched, the app takes care of the rest.</value>
+  </data>
+  <data name="Startup_Feature_Reminder_Title" xml:space="preserve">
+    <value>A reminder for every new episode</value>
+  </data>
+  <data name="Startup_Feature_Reminder_Text" xml:space="preserve">
+    <value>And a calendar of what's coming up</value>
+  </data>
+  <data name="Startup_Feature_Resume_Title" xml:space="preserve">
+    <value>Pick up at the right episode</value>
+  </data>
+  <data name="Startup_Feature_Resume_Text" xml:space="preserve">
+    <value>The app remembers where you are in each show</value>
+  </data>
+  <data name="Startup_Feature_Sorted_Title" xml:space="preserve">
+    <value>Everything sorted for you</value>
+  </data>
+  <data name="Startup_Feature_Sorted_Text" xml:space="preserve">
+    <value>Shows in progress first, then the ones to start</value>
+  </data>
+  <data name="Startup_Feature_Movies_Title" xml:space="preserve">
+    <value>Your movies too</value>
+  </data>
+  <data name="Startup_Feature_Movies_Text" xml:space="preserve">
+    <value>And where to watch each movie and show</value>
+  </data>
+  <data name="Startup_Trakt_Lead" xml:space="preserve">
+    <value>Free.</value>
+  </data>
+  <data name="Startup_Trakt_Text" xml:space="preserve">
+    <value>Trakt is the website that keeps your list, even if you change phones.</value>
+  </data>
+  <data name="Startup_CreateAccount" xml:space="preserve">
+    <value>Create my Trakt account</value>
+  </data>
+  <data name="Startup_ExploreWithoutAccount" xml:space="preserve">
+    <value>Explore the app without an account</value>
+  </data>
+  <data name="Startup_AlreadyHaveAccount" xml:space="preserve">
+    <value>I already have a Trakt account</value>
   </data>
 </root>
