@@ -7526,22 +7526,22 @@ O site vai abrir: digite seu e-mail ou continue com o Google e depois volte ao a
     <value>marque o que você já viu e o app cuida do resto.</value>
   </data>
   <data name="Startup_Feature_Reminder_Title" xml:space="preserve">
-    <value>Um lembrete a cada novo episódio</value>
+    <value>Lembretes de novos episódios</value>
   </data>
   <data name="Startup_Feature_Reminder_Text" xml:space="preserve">
-    <value>E um calendário dos próximos lançamentos</value>
+    <value>E um calendário dos lançamentos</value>
   </data>
   <data name="Startup_Feature_Resume_Title" xml:space="preserve">
     <value>Continue no episódio certo</value>
   </data>
   <data name="Startup_Feature_Resume_Text" xml:space="preserve">
-    <value>O app lembra onde você parou em cada série</value>
+    <value>O app lembra onde você parou</value>
   </data>
   <data name="Startup_Feature_Sorted_Title" xml:space="preserve">
     <value>Tudo organizado para você</value>
   </data>
   <data name="Startup_Feature_Sorted_Text" xml:space="preserve">
-    <value>Primeiro as que você já começou, depois as novas</value>
+    <value>Primeiro as séries em andamento</value>
   </data>
   <data name="Startup_Feature_Movies_Title" xml:space="preserve">
     <value>Seus filmes também</value>

@@ -7446,28 +7446,28 @@ Die Website wird geöffnet: Gib deine E-Mail-Adresse ein oder mach mit Google we
     <value>Hake ab, was du gesehen hast. Die App macht den Rest.</value>
   </data>
   <data name="Startup_Feature_Reminder_Title" xml:space="preserve">
-    <value>Erinnerung bei jeder neuen Folge</value>
+    <value>Erinnerung an neue Folgen</value>
   </data>
   <data name="Startup_Feature_Reminder_Text" xml:space="preserve">
-    <value>Und ein Kalender der nächsten Termine</value>
+    <value>Und ein Kalender der nächsten Folgen</value>
   </data>
   <data name="Startup_Feature_Resume_Title" xml:space="preserve">
-    <value>Mach bei der richtigen Folge weiter</value>
+    <value>Weiter bei der richtigen Folge</value>
   </data>
   <data name="Startup_Feature_Resume_Text" xml:space="preserve">
-    <value>Die App merkt sich, wo du bei jeder Serie bist</value>
+    <value>Die App merkt sich, wo du bist</value>
   </data>
   <data name="Startup_Feature_Sorted_Title" xml:space="preserve">
     <value>Alles für dich sortiert</value>
   </data>
   <data name="Startup_Feature_Sorted_Text" xml:space="preserve">
-    <value>Angefangene Serien zuerst, dann die neuen</value>
+    <value>Angefangene Serien zuerst</value>
   </data>
   <data name="Startup_Feature_Movies_Title" xml:space="preserve">
     <value>Deine Filme auch</value>
   </data>
   <data name="Startup_Feature_Movies_Text" xml:space="preserve">
-    <value>Und wo du jeden Film und jede Serie siehst</value>
+    <value>Und wo du Filme und Serien siehst</value>
   </data>
   <data name="Startup_Trakt_Lead" xml:space="preserve">
     <value>Kostenlos.</value>

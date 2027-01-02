@@ -7493,7 +7493,7 @@ The website will open: enter your email address or continue with Google, then co
     <value>check off what you've watched, the app takes care of the rest.</value>
   </data>
   <data name="Startup_Feature_Reminder_Title" xml:space="preserve">
-    <value>A reminder for every new episode</value>
+    <value>Reminders for new episodes</value>
   </data>
   <data name="Startup_Feature_Reminder_Text" xml:space="preserve">
     <value>And a calendar of what's coming up</value>
@@ -7502,19 +7502,19 @@ The website will open: enter your email address or continue with Google, then co
     <value>Pick up at the right episode</value>
   </data>
   <data name="Startup_Feature_Resume_Text" xml:space="preserve">
-    <value>The app remembers where you are in each show</value>
+    <value>The app remembers where you are</value>
   </data>
   <data name="Startup_Feature_Sorted_Title" xml:space="preserve">
     <value>Everything sorted for you</value>
   </data>
   <data name="Startup_Feature_Sorted_Text" xml:space="preserve">
-    <value>Shows in progress first, then the ones to start</value>
+    <value>Shows in progress come first</value>
   </data>
   <data name="Startup_Feature_Movies_Title" xml:space="preserve">
     <value>Your movies too</value>
   </data>
   <data name="Startup_Feature_Movies_Text" xml:space="preserve">
-    <value>And where to watch each movie and show</value>
+    <value>And where to watch movies and shows</value>
   </data>
   <data name="Startup_Trakt_Lead" xml:space="preserve">
     <value>Free.</value>

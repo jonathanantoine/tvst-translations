@@ -7498,7 +7498,7 @@ Si aprirà il sito: inserisci il tuo indirizzo e-mail o continua con Google, poi
     <value>segna ciò che hai visto, l'app pensa a tutto il resto.</value>
   </data>
   <data name="Startup_Feature_Reminder_Title" xml:space="preserve">
-    <value>Un promemoria per ogni nuovo episodio</value>
+    <value>Promemoria dei nuovi episodi</value>
   </data>
   <data name="Startup_Feature_Reminder_Text" xml:space="preserve">
     <value>E un calendario delle prossime uscite</value>
@@ -7507,13 +7507,13 @@ Si aprirà il sito: inserisci il tuo indirizzo e-mail o continua con Google, poi
     <value>Riprendi dall'episodio giusto</value>
   </data>
   <data name="Startup_Feature_Resume_Text" xml:space="preserve">
-    <value>L'app ricorda a che punto sei in ogni serie</value>
+    <value>L'app ricorda a che punto sei</value>
   </data>
   <data name="Startup_Feature_Sorted_Title" xml:space="preserve">
     <value>Tutto in ordine per te</value>
   </data>
   <data name="Startup_Feature_Sorted_Text" xml:space="preserve">
-    <value>Prima le serie in corso, poi quelle da iniziare</value>
+    <value>Prima le serie in corso</value>
   </data>
   <data name="Startup_Feature_Movies_Title" xml:space="preserve">
     <value>Anche i tuoi film</value>

@@ -8793,7 +8793,7 @@ O site vai abrir: introduza o seu e-mail ou continue com o Google e depois volte
     <value>marque o que já viu, a app trata do resto.</value>
   </data>
   <data name="Startup_Feature_Reminder_Title" xml:space="preserve">
-    <value>Um lembrete a cada novo episódio</value>
+    <value>Lembretes de novos episódios</value>
   </data>
   <data name="Startup_Feature_Reminder_Text" xml:space="preserve">
     <value>E um calendário das próximas estreias</value>
@@ -8802,13 +8802,13 @@ O site vai abrir: introduza o seu e-mail ou continue com o Google e depois volte
     <value>Retome no episódio certo</value>
   </data>
   <data name="Startup_Feature_Resume_Text" xml:space="preserve">
-    <value>A app lembra-se de onde ficou em cada série</value>
+    <value>A app lembra-se de onde ficou</value>
   </data>
   <data name="Startup_Feature_Sorted_Title" xml:space="preserve">
     <value>Tudo organizado para si</value>
   </data>
   <data name="Startup_Feature_Sorted_Text" xml:space="preserve">
-    <value>Primeiro as séries em curso, depois as novas</value>
+    <value>Primeiro as séries em curso</value>
   </data>
   <data name="Startup_Feature_Movies_Title" xml:space="preserve">
     <value>Os seus filmes também</value>
