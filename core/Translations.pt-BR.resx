@@ -2517,14 +2517,8 @@ Se ainda não conseguir acessar sua conta após o login, entre em contato Trakt 
     <data name="ShowDetails_Info_Creator_Plural" xml:space="preserve">
         <value>Criadores</value>
     </data>
-    <data name="Show_RecommendThis" xml:space="preserve">
-        <value>Adicionar esta série aos favoritos</value>
-    </data>
     <data name="Show_UnrecommendThis" xml:space="preserve">
         <value>Remover esta série dos favoritos</value>
-    </data>
-    <data name="Movie_RecommendThis" xml:space="preserve">
-        <value>Adicionar este filme aos favoritos</value>
     </data>
     <data name="Movie_UnrecommendThis" xml:space="preserve">
         <value>Remover este filme dos favoritos</value>
@@ -5574,8 +5568,11 @@ Se depois disso ele ainda estiver faltando, você pode avisar a equipe do Trakt.
   <data name="PhotoGallery_RemoveAddedImage" xml:space="preserve">
     <value>Remover esta imagem</value>
   </data>
-  <data name="RateAnItem_Favorite_Description" xml:space="preserve">
-    <value>Entra na sua lista “Meus favoritos” e ajuda a sugerir títulos de que você vai gostar.</value>
+  <data name="RateAnItem_Favorite_Add" xml:space="preserve">
+    <value>Adicionar aos meus favoritos</value>
+  </data>
+  <data name="RateAnItem_Favorite_Selected" xml:space="preserve">
+    <value>Ficará nos meus favoritos</value>
   </data>
   <data name="EpisodeDetails_MarkAsWatched" xml:space="preserve">
     <value>Marcar como assistido</value>

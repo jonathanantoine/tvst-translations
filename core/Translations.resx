@@ -171,7 +171,7 @@ You are using version {0}</value>
     <value>See</value>
   </data>
   <data name="AdCrossPromo_Cta" xml:space="preserve">
-    <value>See</value>
+    <value>View</value>
   </data>
   <data name="AdCrossPromo_PodcastTracker_Title" xml:space="preserve">
     <value>Do you listen to podcasts?</value>
@@ -2675,14 +2675,8 @@ Reminder: your code is {0}.</value>
   <data name="Settings_BackupAndRestoreTabHeader" xml:space="preserve">
     <value>Backup &amp; restore</value>
   </data>
-  <data name="Show_RecommendThis" xml:space="preserve">
-    <value>Add this show to my favorites</value>
-  </data>
   <data name="Show_UnrecommendThis" xml:space="preserve">
     <value>Remove this show from my favorites</value>
-  </data>
-  <data name="Movie_RecommendThis" xml:space="preserve">
-    <value>Add this movie to my favorites</value>
   </data>
   <data name="Movie_UnrecommendThis" xml:space="preserve">
     <value>Remove this movie from my favorites</value>
@@ -5530,8 +5524,11 @@ If it is still missing after that, you can let the Trakt team know. The email is
   <data name="PhotoGallery_RemoveAddedImage" xml:space="preserve">
     <value>Remove this image</value>
   </data>
-  <data name="RateAnItem_Favorite_Description" xml:space="preserve">
-    <value>Adds it to your “My Favorites” list and helps suggest titles you'll like.</value>
+  <data name="RateAnItem_Favorite_Add" xml:space="preserve">
+    <value>Add to my favorites</value>
+  </data>
+  <data name="RateAnItem_Favorite_Selected" xml:space="preserve">
+    <value>Will be added to my favorites</value>
   </data>
   <data name="EpisodeDetails_MarkAsWatched" xml:space="preserve">
     <value>Mark as watched</value>

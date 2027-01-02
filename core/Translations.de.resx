@@ -2634,14 +2634,8 @@ Zur Erinnerung: Dein Code ist {0}.</value>
   <data name="Settings_BackupAndRestoreTabHeader" xml:space="preserve">
     <value>Sichern &amp; Wiederherstellen</value>
   </data>
-  <data name="Show_RecommendThis" xml:space="preserve">
-    <value>Diese Serie zu meinen Favoriten hinzufügen</value>
-  </data>
   <data name="Show_UnrecommendThis" xml:space="preserve">
     <value>Diese Serie aus meinen Favoriten entfernen</value>
-  </data>
-  <data name="Movie_RecommendThis" xml:space="preserve">
-    <value>Diesen Film zu meinen Favoriten hinzufügen</value>
   </data>
   <data name="Movie_UnrecommendThis" xml:space="preserve">
     <value>Diesen Film aus meinen Favoriten entfernen</value>
@@ -5484,8 +5478,11 @@ Wenn er danach immer noch fehlt, kannst du dem Trakt-Team Bescheid geben. Die E-
   <data name="PhotoGallery_RemoveAddedImage" xml:space="preserve">
     <value>Dieses Bild entfernen</value>
   </data>
-  <data name="RateAnItem_Favorite_Description" xml:space="preserve">
-    <value>Der Titel kommt auf deine Liste „Meine Favoriten“ und hilft dabei, dir passende Titel vorzuschlagen.</value>
+  <data name="RateAnItem_Favorite_Add" xml:space="preserve">
+    <value>Zu meinen Favoriten hinzufügen</value>
+  </data>
+  <data name="RateAnItem_Favorite_Selected" xml:space="preserve">
+    <value>Kommt zu meinen Favoriten</value>
   </data>
   <data name="EpisodeDetails_MarkAsWatched" xml:space="preserve">
     <value>Als gesehen markieren</value>

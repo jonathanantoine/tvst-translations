@@ -3761,14 +3761,8 @@ Si vous ne pouvez toujours pas accéder à votre compte après la connexion, veu
   <data name="Settings_BackupAndRestoreTabHeader" xml:space="preserve">
         <value>Sauvegarde et restauration</value>
     </data>
-  <data name="Show_RecommendThis" xml:space="preserve">
-        <value>Ajouter cette série à mes favoris</value>
-    </data>
   <data name="Show_UnrecommendThis" xml:space="preserve">
         <value>Retirer cette série de mes favoris</value>
-    </data>
-  <data name="Movie_RecommendThis" xml:space="preserve">
-        <value>Ajouter ce film à mes favoris</value>
     </data>
   <data name="Movie_UnrecommendThis" xml:space="preserve">
         <value>Retirer ce film de mes favoris</value>
@@ -6766,8 +6760,11 @@ S'il manque toujours après ce délai, vous pouvez prévenir l'équipe de Trakt.
   <data name="PhotoGallery_RemoveAddedImage" xml:space="preserve">
     <value>Retirer cette image</value>
   </data>
-  <data name="RateAnItem_Favorite_Description" xml:space="preserve">
-    <value>L'ajoute à votre liste « Mes favoris » et aide à vous proposer des titres qui vous plairont.</value>
+  <data name="RateAnItem_Favorite_Add" xml:space="preserve">
+    <value>Ajouter à mes favoris</value>
+  </data>
+  <data name="RateAnItem_Favorite_Selected" xml:space="preserve">
+    <value>Sera dans mes favoris</value>
   </data>
   <data name="EpisodeDetails_MarkAsWatched" xml:space="preserve">
     <value>Marquer comme vu</value>
