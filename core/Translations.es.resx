@@ -131,15 +131,44 @@ a través de la página de donación.
 
 Estás usando la versión {0}</value>
   </data>
-    <data name="AdDisplayControl_Placeholder_Text" xml:space="preserve">
-    <value>¿Quieres dar las gracias o eliminar la publicidad?
-¡Click aquí para hacer una donación!</value>
+  <data name="HouseCard_RemoveAds_Title" xml:space="preserve">
+    <value>Sin más anuncios</value>
+  </data>
+  <data name="HouseCard_PaidOnce" xml:space="preserve">
+    <value>Un solo pago, sin suscripción</value>
+  </data>
+  <data name="HouseCard_PaidOnce_WithPrice" xml:space="preserve">
+    <value>{0} una sola vez, sin suscripción</value>
+  </data>
+  <data name="HouseCard_AccentColor_Title" xml:space="preserve">
+    <value>Elige el color de la app</value>
+  </data>
+  <data name="HouseCard_Music_Title" xml:space="preserve">
+    <value>¿Qué canción era esa?</value>
+  </data>
+  <data name="HouseCard_Music_Subtitle" xml:space="preserve">
+    <value>De series y películas · suscripción</value>
+  </data>
+  <data name="HouseCard_Music_Subtitle_WithPrice" xml:space="preserve">
+    <value>Series y películas · {0} al mes</value>
+  </data>
+  <data name="PaidFeatureOffer_RemoveAds_Content" xml:space="preserve">
+    <value>{0}, un solo pago. No es una suscripción. Los anuncios desaparecen de toda la app.</value>
+  </data>
+  <data name="PaidFeatureOffer_Customize_Title" xml:space="preserve">
+    <value>Todos los colores y fuentes</value>
+  </data>
+  <data name="PaidFeatureOffer_Customize_Content" xml:space="preserve">
+    <value>{0}, un solo pago. No es una suscripción. Desbloqueas todos los colores, todas las fuentes y el tamaño del texto.</value>
+  </data>
+  <data name="PaidFeatureOffer_Buy" xml:space="preserve">
+    <value>Comprar</value>
   </data>
     <data name="AdCrossPromo_BooksTracker_Title" xml:space="preserve">
-    <value>Books Tracker · del mismo creador</value>
+    <value>¿También lees libros?</value>
   </data>
     <data name="AdCrossPromo_BooksTracker_Subtitle" xml:space="preserve">
-    <value>Sigue tus libros, como tus series</value>
+    <value>Sigue tus libros con Books Tracker</value>
   </data>
     <data name="AdCrossPromo_BooksTracker_Cta" xml:space="preserve">
     <value>Ver</value>
@@ -148,10 +177,10 @@ Estás usando la versión {0}</value>
     <value>Ver</value>
   </data>
     <data name="AdCrossPromo_PodcastTracker_Title" xml:space="preserve">
-    <value>Podcast Tracker · del mismo creador</value>
+    <value>¿Escuchas podcasts?</value>
   </data>
     <data name="AdCrossPromo_PodcastTracker_Subtitle" xml:space="preserve">
-    <value>Escucha y sigue tus podcasts. Como con tus series.</value>
+    <value>Podcast Tracker, del mismo creador</value>
   </data>
     <data name="AdCrossPromo_PodcastTracker_Cta" xml:space="preserve">
     <value>Ver</value>

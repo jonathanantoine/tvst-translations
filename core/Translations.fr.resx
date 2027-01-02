@@ -194,20 +194,69 @@ Vous utilisez la version {0}</value>
     <value>Nouvelle version installée !</value>
   </data>
   <data
-      name     ="AdDisplayControl_Placeholder_Text"
+      name     ="HouseCard_RemoveAds_Title"
       xml:space="preserve">
-    <value>Vous voulez dire merci ou enlever les pubs?
-Cliquez-ici pour faire une donation !</value>
+    <value>Plus aucune publicité</value>
+  </data>
+  <data
+      name     ="HouseCard_PaidOnce"
+      xml:space="preserve">
+    <value>Un seul paiement, sans abonnement</value>
+  </data>
+  <data
+      name     ="HouseCard_PaidOnce_WithPrice"
+      xml:space="preserve">
+    <value>{0} une fois, pas d'abonnement</value>
+  </data>
+  <data
+      name     ="HouseCard_AccentColor_Title"
+      xml:space="preserve">
+    <value>Choisissez la couleur de l'app</value>
+  </data>
+  <data
+      name     ="HouseCard_Music_Title"
+      xml:space="preserve">
+    <value>C'était quoi, cette musique&#160;?</value>
+  </data>
+  <data
+      name     ="HouseCard_Music_Subtitle"
+      xml:space="preserve">
+    <value>De vos séries et films · abonnement</value>
+  </data>
+  <data
+      name     ="HouseCard_Music_Subtitle_WithPrice"
+      xml:space="preserve">
+    <value>Séries et films · {0} par mois</value>
+  </data>
+  <data
+      name     ="PaidFeatureOffer_RemoveAds_Content"
+      xml:space="preserve">
+    <value>{0}, payé une seule fois. Ce n'est pas un abonnement. Les publicités disparaissent de toute l'app.</value>
+  </data>
+  <data
+      name     ="PaidFeatureOffer_Customize_Title"
+      xml:space="preserve">
+    <value>Toutes les couleurs et polices</value>
+  </data>
+  <data
+      name     ="PaidFeatureOffer_Customize_Content"
+      xml:space="preserve">
+    <value>{0}, payé une seule fois. Ce n'est pas un abonnement. Vous débloquez toutes les couleurs, toutes les polices et la taille du texte.</value>
+  </data>
+  <data
+      name     ="PaidFeatureOffer_Buy"
+      xml:space="preserve">
+    <value>Acheter</value>
   </data>
   <data
       name     ="AdCrossPromo_BooksTracker_Title"
       xml:space="preserve">
-    <value>Books Tracker · du même créateur</value>
+    <value>Vous lisez aussi&#160;?</value>
   </data>
   <data
       name     ="AdCrossPromo_BooksTracker_Subtitle"
       xml:space="preserve">
-    <value>Suis tes livres, comme tes séries</value>
+    <value>Suivez vos livres avec Books Tracker</value>
   </data>
   <data
       name     ="AdCrossPromo_BooksTracker_Cta"
@@ -222,12 +271,12 @@ Cliquez-ici pour faire une donation !</value>
   <data
       name     ="AdCrossPromo_PodcastTracker_Title"
       xml:space="preserve">
-    <value>Podcast Tracker · du même créateur</value>
+    <value>Vous écoutez des podcasts&#160;?</value>
   </data>
   <data
       name     ="AdCrossPromo_PodcastTracker_Subtitle"
       xml:space="preserve">
-    <value>Écoute et suis tes podcasts. Comme pour tes séries.</value>
+    <value>Podcast Tracker, par le même créateur</value>
   </data>
   <data
       name     ="AdCrossPromo_PodcastTracker_Cta"

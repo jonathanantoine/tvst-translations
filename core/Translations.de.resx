@@ -128,15 +128,44 @@ geht das über die Spendenseite.
 
 Du verwendest Version {0}</value>
   </data>
-  <data name="AdDisplayControl_Placeholder_Text" xml:space="preserve">
-    <value>Möchtest du Danke sagen oder die Werbung entfernen?
-Tippe hier und spende!</value>
+  <data name="HouseCard_RemoveAds_Title" xml:space="preserve">
+    <value>Keine Werbung mehr</value>
+  </data>
+  <data name="HouseCard_PaidOnce" xml:space="preserve">
+    <value>Einmal zahlen, kein Abo</value>
+  </data>
+  <data name="HouseCard_PaidOnce_WithPrice" xml:space="preserve">
+    <value>Einmalig {0}, kein Abo</value>
+  </data>
+  <data name="HouseCard_AccentColor_Title" xml:space="preserve">
+    <value>Wähle die Farbe der App</value>
+  </data>
+  <data name="HouseCard_Music_Title" xml:space="preserve">
+    <value>Was war das für ein Song?</value>
+  </data>
+  <data name="HouseCard_Music_Subtitle" xml:space="preserve">
+    <value>Aus Serien und Filmen · Abo</value>
+  </data>
+  <data name="HouseCard_Music_Subtitle_WithPrice" xml:space="preserve">
+    <value>Serien und Filme · {0} pro Monat</value>
+  </data>
+  <data name="PaidFeatureOffer_RemoveAds_Content" xml:space="preserve">
+    <value>{0}, einmalig bezahlt. Das ist kein Abo. Die Werbung verschwindet aus der ganzen App.</value>
+  </data>
+  <data name="PaidFeatureOffer_Customize_Title" xml:space="preserve">
+    <value>Alle Farben und Schriften</value>
+  </data>
+  <data name="PaidFeatureOffer_Customize_Content" xml:space="preserve">
+    <value>{0}, einmalig bezahlt. Das ist kein Abo. Du schaltest alle Farben, alle Schriften und die Schriftgröße frei.</value>
+  </data>
+  <data name="PaidFeatureOffer_Buy" xml:space="preserve">
+    <value>Kaufen</value>
   </data>
   <data name="AdCrossPromo_BooksTracker_Title" xml:space="preserve">
-    <value>Books Tracker · vom selben Entwickler</value>
+    <value>Liest du auch Bücher?</value>
   </data>
   <data name="AdCrossPromo_BooksTracker_Subtitle" xml:space="preserve">
-    <value>Behalte deine Bücher im Blick, genau wie deine Serien</value>
+    <value>Behalte sie mit Books Tracker im Blick</value>
   </data>
   <data name="AdCrossPromo_BooksTracker_Cta" xml:space="preserve">
     <value>Ansehen</value>
@@ -145,10 +174,10 @@ Tippe hier und spende!</value>
     <value>Ansehen</value>
   </data>
   <data name="AdCrossPromo_PodcastTracker_Title" xml:space="preserve">
-    <value>Podcast Tracker · vom selben Entwickler</value>
+    <value>Hörst du Podcasts?</value>
   </data>
   <data name="AdCrossPromo_PodcastTracker_Subtitle" xml:space="preserve">
-    <value>Höre und verwalte deine Podcasts, genau wie deine Serien.</value>
+    <value>Podcast Tracker, vom selben Entwickler</value>
   </data>
   <data name="AdCrossPromo_PodcastTracker_Cta" xml:space="preserve">
     <value>Ansehen</value>

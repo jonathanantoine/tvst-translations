@@ -128,15 +128,44 @@ using the donation page.
 
 You are using version {0}</value>
   </data>
-  <data name="AdDisplayControl_Placeholder_Text" xml:space="preserve">
-    <value>Do you want to say 'Thank You' or remove the Ads?
-Click here and make donation!</value>
+  <data name="HouseCard_RemoveAds_Title" xml:space="preserve">
+    <value>No more ads</value>
+  </data>
+  <data name="HouseCard_PaidOnce" xml:space="preserve">
+    <value>One payment, no subscription</value>
+  </data>
+  <data name="HouseCard_PaidOnce_WithPrice" xml:space="preserve">
+    <value>{0} once, no subscription</value>
+  </data>
+  <data name="HouseCard_AccentColor_Title" xml:space="preserve">
+    <value>Choose the color of the app</value>
+  </data>
+  <data name="HouseCard_Music_Title" xml:space="preserve">
+    <value>What was that song?</value>
+  </data>
+  <data name="HouseCard_Music_Subtitle" xml:space="preserve">
+    <value>In shows and movies · subscription</value>
+  </data>
+  <data name="HouseCard_Music_Subtitle_WithPrice" xml:space="preserve">
+    <value>Shows and movies · {0} per month</value>
+  </data>
+  <data name="PaidFeatureOffer_RemoveAds_Content" xml:space="preserve">
+    <value>{0}, paid only once. This is not a subscription. Ads disappear from the whole app.</value>
+  </data>
+  <data name="PaidFeatureOffer_Customize_Title" xml:space="preserve">
+    <value>All the colors and fonts</value>
+  </data>
+  <data name="PaidFeatureOffer_Customize_Content" xml:space="preserve">
+    <value>{0}, paid only once. This is not a subscription. You unlock all the colors, all the fonts and the text size.</value>
+  </data>
+  <data name="PaidFeatureOffer_Buy" xml:space="preserve">
+    <value>Buy</value>
   </data>
   <data name="AdCrossPromo_BooksTracker_Title" xml:space="preserve">
-    <value>Books Tracker · by the same maker</value>
+    <value>Do you read too?</value>
   </data>
   <data name="AdCrossPromo_BooksTracker_Subtitle" xml:space="preserve">
-    <value>Track your books, just like your TV shows</value>
+    <value>Track your books with Books Tracker</value>
   </data>
   <data name="AdCrossPromo_BooksTracker_Cta" xml:space="preserve">
     <value>See</value>
@@ -145,10 +174,10 @@ Click here and make donation!</value>
     <value>See</value>
   </data>
   <data name="AdCrossPromo_PodcastTracker_Title" xml:space="preserve">
-    <value>Podcast Tracker · by the same maker</value>
+    <value>Do you listen to podcasts?</value>
   </data>
   <data name="AdCrossPromo_PodcastTracker_Subtitle" xml:space="preserve">
-    <value>Listen &amp; track your podcasts. Just like your shows.</value>
+    <value>Podcast Tracker, by the same maker</value>
   </data>
   <data name="AdCrossPromo_PodcastTracker_Cta" xml:space="preserve">
     <value>See</value>
